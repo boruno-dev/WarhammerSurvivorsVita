@@ -1,0 +1,38 @@
+{
+  "WS_40K_VALKYRIE_AIRSTRIKE": {
+    "name": "Valkyrie Airstrike",
+    "description": "PLACEHOLDER",
+    "placeholder": true,
+    "tips": "PLACEHOLDER",
+    "texture": "Axe",
+    "frameName": "Axe_0",
+    "pickedupAmount": 0,
+    "rarity": 1,
+    "unlocksAt": 100000,
+    "value": 300,
+    "isRare": true,
+    "sealable": true,
+    "contentGroup": "BASE",
+    "silos": [
+      "WH_40K"
+    ]
+  },
+  "WS_AOS_AETHERVOID_PENDULUM": {
+    "name": "Aethervoid Pendulum",
+    "description": "PLACEHOLDER",
+    "placeholder": true,
+    "tips": "PLACEHOLDER",
+    "texture": "Axe",
+    "frameName": "Axe_0",
+    "pickedupAmount": 0,
+    "rarity": 1,
+    "unlocksAt": 100000,
+    "value": 300,
+    "isRare": true,
+    "sealable": true,
+    "contentGroup": "BASE",
+    "silos": [
+      "WH_AOS"
+    ]
+  }
+}

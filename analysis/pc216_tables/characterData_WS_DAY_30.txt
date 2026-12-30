@@ -1,0 +1,657 @@
+{
+  "WS_40K_BIOLOGIS": [
+    {
+      "placeholder": true,
+      "hidden": true,
+      "secret": true,
+      "level": 1,
+      "startingWeapon": "WS_40K_NARTHECIUM",
+      "prefix": "Apothecary",
+      "charName": "Biologis",
+      "surname": "",
+      "spriteName": "C_ApothecaryBiologis_01.png",
+      "textureName": "character_apothecary_biologis",
+      "charSelTexture": "character_apothecary_biologis",
+      "charSelFrame": "Portrait_ApothecaryBiologis.png",
+      "walkingFrames": 4,
+      "description": "Placeholder. Starts with 1 extra level. Gains +20 Wounds every 10 levels (Max +100).",
+      "price": 3000,
+      "completedStages": [],
+      "survivedMinutes": 0,
+      "currentSkin": "DEFAULT",
+      "spriteOffset": {
+        "x": 2,
+        "y": 0
+      },
+      "maxHp": 100,
+      "armor": 1,
+      "regen": 0,
+      "moveSpeed": 1,
+      "power": 1,
+      "cooldown": 1,
+      "area": 1,
+      "speed": 1,
+      "duration": 1,
+      "amount": 0,
+      "luck": 1.3,
+      "growth": 1,
+      "greed": 1,
+      "curse": 1,
+      "magnet": 0,
+      "revivals": 0,
+      "rerolls": 0,
+      "skips": 0,
+      "banish": 0,
+      "exLevels": 1,
+      "showcase": [
+        "WS_40K_NARTHECIUM",
+        "WS_40K_NARTHECIUM",
+        "WS_40K_NARTHECIUM",
+        "WS_40K_NARTHECIUM",
+        "WS_40K_NARTHECIUM",
+        "WS_40K_NARTHECIUM",
+        "WS_40K_NARTHECIUM",
+        "WS_STRENGTH",
+        "WS_STRENGTH",
+        "WS_STRENGTH",
+        "WS_STRENGTH",
+        "WS_STRENGTH",
+        "WS_RELOAD",
+        "WS_RELOAD",
+        "WS_RELOAD",
+        "WS_RELOAD",
+        "WS_RELOAD",
+        "WS_ATTACKS",
+        "WS_ATTACKS",
+        "WS_RANGE",
+        "WS_RANGE",
+        "WS_RANGE",
+        "WS_RANGE",
+        "WS_RANGE",
+        "WS_SKILL",
+        "WS_SKILL",
+        "WS_SKILL",
+        "WS_SKILL",
+        "WS_SKILL"
+      ],
+      "enemiesKilled": 0,
+      "stageData": [],
+      "silos": [
+        "WH_40K"
+      ],
+      "factionKeywords": [
+        "ADEPTUS_ASTARTES",
+        "IMPERIUM"
+      ],
+      "keywords": [
+        "INFANTRY",
+        "CHARACTER",
+        "APOTHECARY",
+        "GRAVIS",
+        "BIOLOGIS"
+      ]
+    },
+    {
+      "maxHp": 20,
+      "level": 10
+    },
+    {
+      "growth": 1,
+      "maxHp": 20,
+      "level": 20
+    },
+    {
+      "level": 21,
+      "growth": -1
+    },
+    {
+      "level": 30,
+      "maxHp": 20
+    },
+    {
+      "growth": 1,
+      "maxHp": 20,
+      "level": 40
+    },
+    {
+      "level": 41,
+      "growth": -1
+    },
+    {
+      "level": 50,
+      "maxHp": 20
+    }
+  ],
+
+  "WS_40K_EVERSOR_ASSASSIN": [
+    {
+      "placeholder": true,
+      "hidden": true,
+      "secret": true,
+      "level": 1,
+      "startingWeapon": "WS_40K_NEURO_GAUNTLET",
+      "prefix": "",
+      "charName": "Eversor Assassin",
+      "surname": "",
+      "spriteName": "C_EversorAssassin_01.png",
+      "textureName": "character_eversor_assassin",
+      "charSelTexture": "character_eversor_assassin",
+      "charSelFrame": "Portrait_EversorAssassin.png",
+      "walkingFrames": 4,
+      "description": "Placeholder.",
+      "price": 3000,
+      "completedStages": [],
+      "survivedMinutes": 0,
+      "currentSkin": "DEFAULT",
+      "spriteOffset": {
+        "x": 2,
+        "y": 0
+      },
+      "maxHp": 100,
+      "armor": 1,
+      "regen": 0,
+      "moveSpeed": 1.5,
+      "power": 1,
+      "cooldown": 1,
+      "area": 1,
+      "speed": 1,
+      "duration": 1,
+      "amount": 0,
+      "luck": 1.3,
+      "growth": 1,
+      "greed": 1,
+      "curse": 1,
+      "magnet": 0,
+      "revivals": 0,
+      "rerolls": 0,
+      "skips": 0,
+      "banish": 0,
+      "itemWeightMultipliers": {
+        "WS_40K_FRENZON" : 25
+      },
+      "showcase": [
+        "WS_40K_NEURO_GAUNTLET",
+        "WS_40K_NEURO_GAUNTLET",
+        "WS_40K_NEURO_GAUNTLET",
+        "WS_40K_NEURO_GAUNTLET",
+        "WS_40K_NEURO_GAUNTLET",
+        "WS_40K_NEURO_GAUNTLET",
+        "WS_40K_NEURO_GAUNTLET",
+        "WS_STRENGTH",
+        "WS_STRENGTH",
+        "WS_STRENGTH",
+        "WS_STRENGTH",
+        "WS_STRENGTH",
+        "WS_RELOAD",
+        "WS_RELOAD",
+        "WS_RELOAD",
+        "WS_RELOAD",
+        "WS_RELOAD",
+        "WS_ATTACKS",
+        "WS_ATTACKS",
+        "WS_RANGE",
+        "WS_RANGE",
+        "WS_RANGE",
+        "WS_RANGE",
+        "WS_RANGE",
+        "WS_SKILL",
+        "WS_SKILL",
+        "WS_SKILL",
+        "WS_SKILL",
+        "WS_SKILL"
+      ],
+      "enemiesKilled": 0,
+      "stageData": [],
+      "silos": [
+        "WH_40K"
+      ],
+      "factionKeywords": [
+        "AGENTS_OF_THE_IMPERIUM",
+        "IMPERIUM",
+        "OFFICIO_ASSASSINORUM"
+      ],
+      "keywords": [
+        "INFANTRY",
+        "CHARACTER",
+        "EPIC_HERO",
+        "GRENADES",
+        "EVERSOR_ASSASSIN"
+      ]
+    },
+    {
+      "growth": 1,
+      "level": 20
+    },
+    {
+      "growth": 1,
+      "level": 40
+    },
+    {
+      "level": 21,
+      "growth": -1
+    },
+    {
+      "level": 41,
+      "growth": -1
+    }
+  ],
+  "WS_40K_INQUISITOR_GREYFAX": [
+    {
+      "placeholder": true,
+      "hidden": true,
+      "secret": true,
+      "level": 1,
+      "startingWeapon": "WS_40K_CONDEMNOR_BOLTGUN",
+      "prefix": "Inquisitor",
+      "charName": "Greyfax",
+      "surname": "",
+      "spriteName": "C_InquisitorGreyfax_01.png",
+      "textureName": "character_greyfax",
+      "charSelTexture": "character_greyfax",
+      "charSelFrame": "Portrait_InquisitorGreyfax.png",
+      "walkingFrames": 4,
+      "description": "PLACEHOLDER. Gains +10% xp every 5 levels. Maximum +30%.",
+      "price": 3000,
+      "completedStages": [],
+      "survivedMinutes": 0,
+      "currentSkin": "DEFAULT",
+      "spriteOffset": {
+        "x": 2,
+        "y": 0
+      },
+      "maxHp": 100,
+      "armor": 1,
+      "regen": 0,
+      "moveSpeed": 1,
+      "power": 1,
+      "cooldown": 1,
+      "area": 1,
+      "speed": 1,
+      "duration": 1,
+      "amount": 0,
+      "luck": 1,
+      "growth": 1,
+      "greed": 1,
+      "curse": 1,
+      "magnet": 0,
+      "revivals": 0,
+      "rerolls": 0,
+      "skips": 0,
+      "banish": 0,
+      "showcase": [
+        "WS_40K_CONDEMNOR_BOLTGUN",
+        "WS_40K_CONDEMNOR_BOLTGUN",
+        "WS_40K_CONDEMNOR_BOLTGUN",
+        "WS_40K_CONDEMNOR_BOLTGUN",
+        "WS_40K_CONDEMNOR_BOLTGUN",
+        "WS_40K_CONDEMNOR_BOLTGUN",
+        "WS_40K_CONDEMNOR_BOLTGUN",
+        "WS_STRENGTH",
+        "WS_STRENGTH",
+        "WS_STRENGTH",
+        "WS_STRENGTH",
+        "WS_STRENGTH",
+        "WS_RELOAD",
+        "WS_RELOAD",
+        "WS_RELOAD",
+        "WS_RELOAD",
+        "WS_RELOAD",
+        "WS_ATTACKS",
+        "WS_ATTACKS",
+        "WS_RANGE",
+        "WS_RANGE",
+        "WS_RANGE",
+        "WS_RANGE",
+        "WS_RANGE",
+        "WS_SKILL",
+        "WS_SKILL",
+        "WS_SKILL",
+        "WS_SKILL",
+        "WS_SKILL"
+      ],
+      "enemiesKilled": 0,
+      "stageData": [],
+      "silos": [
+        "WH_40K"
+      ],
+      "factionKeywords": [
+        "IMPERIUM",
+        "AGENTS_OF_THE_IMPERIUM",
+        "ORDO_HERETICUS"
+      ],
+      "keywords": [
+        "INQUISITOR",
+        "INFANTRY",
+        "CHARACTER",
+        "EPIC_HERO",
+        "PSYKER",
+        "GRENADES",
+        "GREYFAX"
+      ]
+    },
+    {
+      "growth": 0.1,
+      "level": 5
+    },
+    {
+      "growth": 0.1,
+      "level": 10
+    },
+    {
+      "growth": 0.1,
+      "level": 15
+    },
+    {
+      "growth": 1,
+      "level": 20
+    },
+    {
+      "growth": 1,
+      "level": 40
+    },
+    {
+      "level": 21,
+      "growth": -1
+    },
+    {
+      "level": 41,
+      "growth": -1
+    }
+  ],
+  
+  "WS_AOS_KYRAE": [
+    {
+      "hidden": true,
+      "secret": true,
+      "level": 1,
+      "startingWeapon": "WS_AOS_HEARTSEEKER_BOW",
+      "charName": "Kyrae",
+      "surname": "",
+      "spriteName": "C_Kyrae_01.png",
+      "textureName": "character_kyrae",
+      "charSelTexture": "character_kyrae",
+      "charSelFrame": "Portrait_Kyrae.png",
+      "walkingFrames": 4,
+      "description": "Placeholder.",
+      "price": 3000,
+      "completedStages": [],
+      "survivedMinutes": 0,
+      "currentSkin": "DEFAULT",
+      "spriteOffset": {
+        "x": -2,
+        "y": 0
+      },
+      "maxHp": 1000,
+      "armor": 0,
+      "regen": 0,
+      "moveSpeed": 1,
+      "power": 1,
+      "cooldown": 0.9,
+      "area": 1,
+      "speed": 1.1,
+      "duration": 1,
+      "amount": 0,
+      "luck": 1.1,
+      "growth": 1,
+      "greed": 1,
+      "curse": 1,
+      "magnet": 0,
+      "revivals": 0,
+      "rerolls": 0,
+      "skips": 0,
+      "banish": 0,
+      "showcase": [
+        "WS_AOS_HEARTSEEKER_BOW",
+        "WS_AOS_HEARTSEEKER_BOW",
+        "WS_AOS_HEARTSEEKER_BOW",
+        "WS_AOS_HEARTSEEKER_BOW",
+        "WS_AOS_HEARTSEEKER_BOW",
+        "WS_AOS_HEARTSEEKER_BOW",
+        "WS_AOS_HEARTSEEKER_BOW",
+        "WS_STRENGTH",
+        "WS_STRENGTH",
+        "WS_STRENGTH",
+        "WS_STRENGTH",
+        "WS_STRENGTH",
+        "WS_RELOAD",
+        "WS_RELOAD",
+        "WS_RELOAD",
+        "WS_RELOAD",
+        "WS_RELOAD",
+        "WS_ATTACKS",
+        "WS_ATTACKS",
+        "WS_RANGE",
+        "WS_RANGE",
+        "WS_RANGE",
+        "WS_RANGE",
+        "WS_RANGE",
+        "WS_SKILL",
+        "WS_SKILL",
+        "WS_SKILL",
+        "WS_SKILL",
+        "WS_SKILL"
+      ],
+      "onEveryLevelUp": {
+        "greed": 0.01
+      },
+      "enemiesKilled": 0,
+      "stageData": [],
+      "silos": [
+        "WH_AOS"
+      ],
+      "factionKeywords": [
+        "ORDER",
+        "DAUGHTERS_OF_KHAINE",
+        "MORGWAETHS_BLADECOVEN",
+        "AELF"
+      ],
+      "keywords": [
+        "UNIQUE",
+        "INFANTRY",
+        "CHAMPION",
+        "WARD",
+        "ALEF"
+      ]
+    },
+    {
+      "growth": 1,
+      "level": 20
+    },
+    {
+      "growth": 1,
+      "level": 40
+    },
+    {
+      "level": 21,
+      "growth": -1
+    },
+    {
+      "level": 41,
+      "growth": -1
+    }
+  ],
+  "WS_AOS_MORGWAETH": [
+    {
+      "hidden": true,
+      "secret": true,
+      "level": 1,
+      "startingWeapon": "WS_AOS_SACRIFICIAL_WEAPON",
+      "charName": "Morgwaeth",
+      "surname": "the Bloodied",
+      "textureName": "character_morgwaeth",
+      "spriteName": "C_Morgwaeth_01.png",
+      "charSelTexture": "character_morgwaeth",
+      "charSelFrame": "Portrait_Morgwaeth.png",
+      "walkingFrames": 4,
+      "description": "",
+      "price": 1000,
+      "completedStages": [],
+      "survivedMinutes": 0,
+      "currentSkin": "DEFAULT",
+      "maxHp": 100,
+      "armor": 0,
+      "regen": 0,
+      "moveSpeed": 1,
+      "power": 1,
+      "cooldown": 1,
+      "area": 1,
+      "speed": 1.2,
+      "duration": 1,
+      "amount": 1,
+      "luck": 1,
+      "growth": 1,
+      "greed": 1,
+      "curse": 1,
+      "magnet": 0,
+      "revivals": 0,
+      "rerolls": 0,
+      "skips": 0,
+      "banish": 0,
+      "showcase": [
+        "WS_AOS_SACRIFICIAL_WEAPON",
+        "WS_AOS_SACRIFICIAL_WEAPON",
+        "WS_AOS_SACRIFICIAL_WEAPON",
+        "WS_AOS_SACRIFICIAL_WEAPON",
+        "WS_AOS_SACRIFICIAL_WEAPON",
+        "WS_AOS_SACRIFICIAL_WEAPON",
+        "WS_AOS_SACRIFICIAL_WEAPON",
+        "WS_STRENGTH",
+        "WS_STRENGTH",
+        "WS_STRENGTH",
+        "WS_STRENGTH",
+        "WS_STRENGTH",
+        "WS_RELOAD",
+        "WS_RELOAD",
+        "WS_RELOAD",
+        "WS_RELOAD",
+        "WS_RELOAD",
+        "WS_ATTACKS",
+        "WS_ATTACKS",
+        "WS_RANGE",
+        "WS_RANGE",
+        "WS_RANGE",
+        "WS_RANGE",
+        "WS_RANGE",
+        "WS_SKILL",
+        "WS_SKILL",
+        "WS_SKILL",
+        "WS_SKILL",
+        "WS_SKILL"
+      ],
+      "enemiesKilled": 0,
+      "stageData": [],
+      "silos": [
+        "WH_AOS"
+      ],
+      "factionKeywords": [
+        "ORDER",
+        "DAUGHTERS_OF_KHAINE",
+        "MORGWAETHS_BLADECOVEN",
+        "AELF"
+      ],
+      "keywords": [
+        "UNIQUE",
+        "HERO",
+        "PRIEST",
+        "HAG_QUEEN"
+      ]
+    },
+    {
+      "luck": 0.1,
+      "level": 5
+    },
+    {
+      "luck": 0.1,
+      "level": 10
+    },
+    {
+      "luck": 0.1,
+      "level": 15
+    },
+    {
+      "growth": 1,
+      "level": 20
+    },
+    {
+      "growth": 1,
+      "level": 40
+    },
+    {
+      "level": 21,
+      "growth": -1
+    },
+    {
+      "level": 41,
+      "growth": -1
+    }
+  ],
+  "WS_AOS_KRETHUSA_THE_CRONESEER": [
+    {
+      "hidden": true,
+      "secret": true,
+      "level": 1,
+      "exLevels": 1,
+      "startingWeapon": "WS_AOS_BLOOD_RITUAL",
+      "cooldown": 1,
+      "charName": "Krethusa the Croneseer",
+      "textureName": "character_krethusa",
+      "spriteName": "C_Krethusa_01.png",
+      "charSelTexture": "character_krethusa",
+      "charSelFrame": "Portrait_Krethusa.png",
+      "currentSkin": "DEFAULT",
+      "walkingFrames": 4,
+      "autoGenIdleAnim": false,
+      "description": "PLACEHOLDER",
+      "price": 0,
+      "completedStages": [],
+      "survivedMinutes": 0,
+      "enemiesKilled": 0,
+      "stageData": [],
+      "maxHp": 50,
+      "armor": 0,
+      "regen": 0,
+      "moveSpeed": 1.3,
+      "power": 1,
+      "area": 1,
+      "speed": 1,
+      "duration": 1,
+      "amount": 0,
+      "luck": 1,
+      "growth": 1,
+      "greed": 1,
+      "curse": 1,
+      "magnet": 0,
+      "revivals": 0,
+      "rerolls": 0,
+      "skips": 0,
+      "banish": 0,
+      "showcase": [
+        "WS_AOS_BLOOD_RITUAL",
+        "WS_AOS_BLOOD_RITUAL",
+        "WS_AOS_BLOOD_RITUAL",
+        "WS_AOS_BLOOD_RITUAL",
+        "WS_AOS_BLOOD_RITUAL",
+        "WS_AOS_BLOOD_RITUAL",
+        "WS_AOS_BLOOD_RITUAL"
+      ],
+      "silos": [
+        "WH_AOS"
+      ],
+      "factionKeywords": [
+        "ORDER",
+        "DAUGHTERS_OF_KHAINE",
+        "AELF"
+      ],
+      "keywords": [
+        "HERO",
+        "INFANTRY",
+        "UNIQUE",
+        "PRIEST",
+        "FLY",
+        "WARD",
+        "KRETHUSA_THE_CRONESEER"
+      ],
+      "allowFootstepAudio": false
+    }
+  ]
+}

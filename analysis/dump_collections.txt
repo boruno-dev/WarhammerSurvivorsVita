@@ -1,0 +1,172 @@
+# objects: 14081  gameobjects: 2568  recttransforms: 2514
+
+## hit View - Collections WS - NEW [name:View - Collections WS - NEW]
+## path: Canvas - App > Safe Area > RestrictToMaxWidth > RestrictedWidthContainer > View - Collections WS - NEW
+View - Collections WS - NEW an=(0,0)..(1,1) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+  WS Layout Root - Full Screen Page an=(0,0)..(1,1) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+    WSUISiloBackground an=(0,0)..(1,1) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+      ExtendBeyondSafeArea an=(0,0)..(1,1) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+        40k an=(0,0)..(1,1) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+          Decals an=(0,0)..(1,1) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+            Scanlines an=(0,0)..(1,1) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+            Cracks an=(0,0.5)..(0.5,1) pos=(-17.2373,21.2936) size=(0,0) piv=(0,1)
+        AoS an=(0,0)..(1,1) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+      AoS Entire Screen an=(0,0)..(1,1) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+        Skulls Background an=(0,0)..(1,1) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+      AoS Within Safe Area an=(0,0)..(1,1) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+        BGTexture an=(0,0)..(1,1) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+        Decals an=(0,0)..(1,1) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+          Astral Map an=(0,0)..(1,1) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+    Mobile - Landscape an=(0,0)..(1,1) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+      Left Vertical Panel Group an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+        Panel - Collected an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+          Total Collected Group an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+            Text - Collected Label an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5) text=['Collected:', 'lang/ws_collection_collected_text']
+            Text - Collected Value an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5) text=['100 of 240', '-']
+          SealedTotalGroup an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+            Text - Sealed Label an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5) text=['Sealed:', 'lang/ws_collection_sealed_text']
+            Text - Sealed Value an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5) text=['1/60', '-']
+        Divider - Basic an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+        WSUICollectionDetailsPanel an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+          ItemNameRow an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+            Text - ItemName an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5) text=['Item Name', '-']
+            SealedStateGroup an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+              Text - Statistics an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5) text=['SEALED', 'lang/ws_collection_sealed_state']
+          ItemDescriptionRow an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+            Icon Frame an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+              IconUnderlay an=(0,0)..(1,1) pos=(0,0) size=(-24,-24) piv=(0.5,0.5)
+              Icon an=(0,0)..(1,1) pos=(0,0) size=(-24,-24) piv=(0.5,0.5)
+              SealIcon an=(0,1)..(0,1) pos=(12.5,-16.8) size=(50,50) piv=(0.5,0.5)
+            Text - Description an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5) text=['Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras dapibus malesuada dolor a faucibus. Nulla nibh urna, dictum sit amet tellus sed, blandit sodales turpis.', '-']
+          MiscInfo an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+            Text - Inline Header an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5) text=['Information', 'lang/ws_collection_info']
+            Text - Description an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5) text=['Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras dapibus malesuada dolor a faucibus. Nulla nibh urna, dictum sit amet tellus sed, blandit sodales turpis. Morbi rutrum rhoncus tortor.', '-']
+          Evolutions an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+            Text - Inline Header an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5) text=['Evolution Requirements', 'lang/ws_collection_evolution_requirements']
+            EvolutionGroups an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+              WSEvolutionItemUI an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+                EncompassingFrame an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0,1)
+                  WSEvolutionWeaponIcon an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0,0.5)
+                    Text - Statistics - Desktop an=(0.5,1)..(0.5,1) pos=(0,0) size=(54.01,22.51) piv=(0.5,0) text=['MAX.', 'lang/ws_collection_evolution_max']
+                    WSEvolutionWeaponIcon an=(0.5,0)..(0.5,0) pos=(0,0) size=(64,64) piv=(0.5,0)
+                      WeaponIcon an=(0,0)..(1,1) pos=(0,0) size=(-18,-18) piv=(0.5,0.5)
+                  WSEvolutionTextCharacter an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5) text='+'
+                  WSEvolutionWeaponIcon (1) an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0,0.5)
+                    Text - Statistics - Desktop an=(0.5,1)..(0.5,1) pos=(0,0) size=(0,0) piv=(0.5,0) text=['MAX', 'lang/ws_collection_evolution_max']
+                    WSEvolutionWeaponIcon an=(0.5,0)..(0.5,0) pos=(0,0) size=(64,64) piv=(0.5,0)
+                      WeaponIcon an=(0,0)..(1,1) pos=(0,0) size=(-18,-18) piv=(0.5,0.5)
+                  WSEvolutionTextCharacter (1) an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5) text='+'
+                  WSEvolutionWeaponIcon (2) an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0,0.5)
+                    Text - Statistics - Desktop an=(0.5,1)..(0.5,1) pos=(0,0) size=(54.01,22.51) piv=(0.5,0) text=['MAX.', 'lang/ws_collection_evolution_max']
+                    WSEvolutionWeaponIcon an=(0.5,0)..(0.5,0) pos=(0,0) size=(64,64) piv=(0.5,0)
+                      WeaponIcon an=(0,0)..(1,1) pos=(0,0) size=(-18,-18) piv=(0.5,0.5)
+          More Info an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+            LowerRight an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+              Button - Secondary - Text - Mobile an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+                Spacer an=(0,1)..(0,1) pos=(133.748,-79) size=(207.495,0) piv=(0.5,0.5)
+                Spacer an=(0,1)..(0,1) pos=(455.005,-79) size=(429.99,0) piv=(0.5,0.5)
+                Image an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+              Glyph BASE an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+              Text - Statistics - Mobile an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5) text=['More Info', 'lang/ws_infoModal_moreInfoPrompt']
+      NoResizeHorizontal an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+        Right Panel Group an=(0,0)..(1,1) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+          WSUICollectionGridPanel an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+            Panel - CollectionList an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+              Content an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+                Scroll View - Vertical an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+                  Background an=(0,0)..(1,1) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+                  Viewport an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0,1)
+                    Mask an=(0,0)..(1,1) pos=(0,0) size=(-20,-20) piv=(0.5,0.5)
+                      Content an=(0,0)..(1,1) pos=(0,10) size=(0,0) piv=(0,1)
+                  Scrollbar Vertical an=(1,0)..(1,1) pos=(-22,-25) size=(20,-50) piv=(1,1)
+                    Sliding Area an=(0,0)..(1,1) pos=(0,0) size=(-20,-20) piv=(0.5,0.5)
+                      Handle an=(0,0)..(0,0) pos=(0,0) size=(20,20) piv=(0.5,0.5)
+                Buttons an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+                  Button - Unseal an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+                    Glyph BASE an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+                    Text an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5) text=['Unseal All', 'lang/ws_collection_button_unseal_all']
+                  Button - Seal an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+                    Glyph BASE an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+                    Text an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5) text=['Seal', 'lang/ws_collection_button_seal']
+          LandscapeBackButtonGroup an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+            Bottom Background an=(0,0)..(1,1) pos=(0,0) size=(0,0) piv=(0.5,0)
+            Button - Back an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,1)
+              Glyph BASE an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+              Text an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5) text=['Back', 'lang/ws_menu_back']
+    Mobile - Portrait an=(0,0)..(1,1) pos=(0,0) size=(-0.00927734,0.382324) piv=(0.5,0.5)
+      Total Collected Group an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+        Text - Collected Label an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5) text=['Collected:', 'lang/ws_collection_collected_text']
+        Text - Collected Value an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5) text=['100 of 240', '-']
+      SealedTotalGroup an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+        Text - Sealed Label an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5) text=['Sealed:', 'lang/ws_collection_sealed_text']
+        Text - Sealed Value an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5) text=['1/60', '-']
+      Divider - Basic an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+      WSUICollectionDetailsPanel an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+        ItemNameRow an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+          Text - ItemName an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5) text=['Item Name', '-']
+          SealedStateGroup an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+            Text - Statistics an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5) text=['SEALED', 'lang/ws_collection_sealed_state']
+        ItemDescriptionRow an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+          Icon Frame an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+            IconUnderlay an=(0,0)..(1,1) pos=(0,0) size=(-30,-30) piv=(0.5,0.5)
+            IconUnderlay an=(0,0)..(1,1) pos=(0,0) size=(-24,-24) piv=(0.5,0.5)
+            Icon an=(0,0)..(1,1) pos=(0,0) size=(-24,-24) piv=(0.5,0.5)
+            SealIcon an=(0,1)..(0,1) pos=(12.5,-16.8) size=(50,50) piv=(0.5,0.5)
+            SealIcon an=(0,1)..(0,1) pos=(12.1,-14.4) size=(50,50) piv=(0.5,0.5)
+          Text - Description an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5) text=['Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras dapibus malesuada dolor a faucibus. Nulla nibh urna, dictum sit amet tellus sed, blandit sodales turpis.', '-']
+        MiscInfo an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+          Text - Inline Header an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5) text=['Information', 'lang/ws_collection_info']
+          Text - Description an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5) text=['Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras dapibus malesuada dolor a faucibus. Nulla nibh urna, dictum sit amet tellus sed, blandit sodales turpis.', '-']
+        Evolutions an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+          Text - Inline Header an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5) text=['Evolution Requirements', 'lang/ws_collection_evolution_requirements']
+          EvolutionGroups an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+            WSEvolutionItemUI an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+              EncompassingFrame an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0,1)
+                WSEvolutionWeaponIcon an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0,0.5)
+                  Text - Statistics - Desktop an=(0.5,1)..(0.5,1) pos=(0,0) size=(54.01,22.51) piv=(0.5,0) text=['MAX.', 'lang/ws_collection_evolution_max']
+                  WSEvolutionWeaponIcon an=(0.5,0)..(0.5,0) pos=(0,0) size=(64,64) piv=(0.5,0)
+                    WeaponIcon an=(0,0)..(1,1) pos=(0,0) size=(-18,-18) piv=(0.5,0.5)
+                WSEvolutionTextCharacter an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5) text='+'
+                WSEvolutionWeaponIcon (1) an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0,0.5)
+                  Text - Statistics - Desktop an=(0.5,1)..(0.5,1) pos=(0,0) size=(0,0) piv=(0.5,0) text=['MAX', 'lang/ws_collection_evolution_max']
+                  WSEvolutionWeaponIcon an=(0.5,0)..(0.5,0) pos=(0,0) size=(64,64) piv=(0.5,0)
+                    WeaponIcon an=(0,0)..(1,1) pos=(0,0) size=(-18,-18) piv=(0.5,0.5)
+                WSEvolutionTextCharacter (1) an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5) text='+'
+                WSEvolutionWeaponIcon (2) an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0,0.5)
+                  Text - Statistics - Desktop an=(0.5,1)..(0.5,1) pos=(0,0) size=(54.01,22.51) piv=(0.5,0) text=['MAX.', 'lang/ws_collection_evolution_max']
+                  WSEvolutionWeaponIcon an=(0.5,0)..(0.5,0) pos=(0,0) size=(64,64) piv=(0.5,0)
+                    WeaponIcon an=(0,0)..(1,1) pos=(0,0) size=(-18,-18) piv=(0.5,0.5)
+            WSEvolutionItemUI an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+              EncompassingFrame an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0,1)
+        More Info an=(1,0)..(1,0) pos=(0,0) size=(1019.99,100) piv=(1,0)
+          LowerRight an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(1,0)
+            Button - Secondary - Text - Mobile an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+              Spacer an=(0,1)..(0,1) pos=(133.748,-79) size=(207.495,0) piv=(0.5,0.5)
+              Spacer an=(0,1)..(0,1) pos=(455.005,-79) size=(429.99,0) piv=(0.5,0.5)
+              Image an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+            Glyph BASE an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+            Text - Statistics - Mobile an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5) text=['More Info', 'lang/ws_infoModal_moreInfoPrompt']
+      BottomContent (Flexible) an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+        WSUICollectionGridPanel an=(0,0)..(1,1) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+          Panel - CollectionList an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+            Content an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+              Scroll View - Vertical an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+                Background an=(0,0)..(1,1) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+                Viewport an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0,1)
+                  Mask an=(0,0)..(1,1) pos=(0,0) size=(-20,-20) piv=(0.5,0.5)
+                    Content an=(0,0)..(1,1) pos=(0,10) size=(0,0) piv=(0,1)
+                Scrollbar Vertical an=(1,0)..(1,1) pos=(-22,-25) size=(20,-50) piv=(1,1)
+                  Sliding Area an=(0,0)..(1,1) pos=(0,0) size=(-20,-20) piv=(0.5,0.5)
+                    Handle an=(0,0)..(0,0) pos=(0,0) size=(20,20) piv=(0.5,0.5)
+              GameObject an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+                Button - Unseal an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+                  Glyph BASE an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+                  Text an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5) text=['Unseal All', 'lang/ws_collection_button_unseal_all']
+                Button - Seal an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+                  Glyph BASE an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+                  Text an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5) text=['Seal', 'lang/ws_collection_button_seal']
+      PortraitBackButtonGroup an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+        Bottom Background an=(0,0)..(1,1) pos=(0,0) size=(0,0) piv=(0.5,0)
+        Button - Back an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,1)
+          Glyph BASE an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+          Text an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5) text=['Back', 'lang/ws_menu_back']

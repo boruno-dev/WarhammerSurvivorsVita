@@ -1,0 +1,488 @@
+
+===== enum WeaponType (line 304660) =====
+public enum WeaponType // TypeDefIndex: 5536
+  VOID
+  MAGIC_MISSILE
+  HOLY_MISSILE
+  WHIP
+  VAMPIRICA
+  AXE
+  SCYTHE
+  KNIFE
+  THOUSAND
+  HOLYWATER
+  BORA
+  DIAMOND
+  FIREBALL
+  HELLFIRE
+  HOLYBOOK
+  VESPERS
+  CROSS
+  HEAVENSWORD
+  GARLIC
+  VORTEX
+  LAUREL
+  THORNS
+  LIGHTNING
+  LOOP
+  PENTAGRAM
+  ROSARY
+  SIRE
+  SILF
+  SILF2
+  SILF3
+  BONE
+  LANCET
+  SONG
+  MANNAGGIA
+  CHERRY
+  CART
+  CART2
+  GATTI
+  STIGRANGATTI
+  GATTI_SCRATCH
+  GATTI_SCUFFLE
+  FLOWER
+  GUNS
+  GUNS2
+  GUNS3
+  TRAPANO
+  TRAPANO2
+  SARABANDE
+  FIREEXPLOSION
+  NDUJA
+  POWER
+  AREA
+  SPEED
+  COOLDOWN
+  DURATION
+  AMOUNT
+  MAXHEALTH
+  ARMOR
+  MOVESPEED
+  MAGNET
+  GROWTH
+  LUCK
+  GREED
+  REVIVAL
+  SHIELD
+  REGEN
+  CURSE
+  SILVER
+  GOLD
+  ROCHER
+  ROCHEREXP
+  LEFT
+  RIGHT
+  CORRIDOR
+  SHROUD
+  COLDEXPLOSION
+  WINDOW
+  PANDORA
+  VENTO
+  VENTO2
+  VENTO2_EXPLO
+  VENTO2_EXTRA
+  ROBBA
+  WINDOW2
+  SILF_COUNTER
+  SILF2_COUNTER
+  RAYEXPLOSION
+  CANDYBOX
+  GUNS_COUNTER
+  GUNS2_COUNTER
+  JUBILEE
+  VICTORY
+  SOLES
+  GATTI_COUNTER
+  NDUJA_COUNTER
+  TRIASSO1
+  TRIASSO2
+  TRIASSO3
+  BLOODLINE
+  CANDYBOX2
+  BUBBLES
+  ASTRONOMIA
+  BLOOD_GARLIC
+  BLOOD_SONG
+  BLOOD_PENTAGRAM
+  BLOOD_LANCET
+  BLOOD_LAUREL
+  JUBILEE_RAYS
+  MISSPELL
+  MISSPELL2
+  SILVERWIND
+  SILVERWIND2
+  FOURSEASONS
+  FOURSEASONS2
+  SUMMONNIGHT
+  SUMMONNIGHT2
+  MIRAGEROBE
+  MIRAGEROBE2
+  BUBBLES2
+  NIGHTSWORD
+  NIGHTSWORD2
+  BOCCE
+  BOCCE_COUNTER
+  SPELL_STRING
+  SPELL_STREAM
+  SPELL_STRIKE
+  SPELL_STROM
+  BONE2
+  BONE_ARM
+  TETRAFORCE
+  SHADOWSERVANT
+  SHADOWSERVANT2
+  PRISMATICMISS
+  PRISMATICMISS2
+  FLASHARROW
+  FLASHARROW2
+  SEC_MILLIONAIRE
+  SWORD
+  SWORD2
+  PARTY
+  SWORD_FINISHER
+  LEGIONNAIRE
+  PHASER
+  SHADOWSERVANT_COUNTER
+  PARTY_COUNTER
+  ACADEMYBADGE
+  INSATIABLE
+  CHERRY2
+  CHERRY_STAR_EXPLO
+  CHERRY_STAR
+  ICELANCE
+  ICELANCE2
+  ZODIAC
+  CART2EVO
+  FLOWER2
+  LAROBBA2
+  ULTIMAX
+  ARMADIO
+  BOOMBALL
+  PHASER2
+  BATTILIA
+  BATTILIA2
+  MAGISTONE
+  MAGISTONE2
+  STARRYHEAVENDAMAGE
+  C1_REPORT1
+  C1_REPORT2
+  C1_SWIPECARD1
+  C1_SWIPECARD2
+  C1_MEDICAL1
+  C1_MEDICAL2
+  C1_VENT1
+  C1_VENT2
+  C1_GARBA1
+  C1_GARBA2
+  C1_TONGUE1
+  C1_TONGUE2
+  C1_SAMPLES1
+  C1_SAMPLES2
+  C1_HATCOLLECTION1
+  C1_HATCOLLECTION_EXPLO
+  C1_SHRINK_CREWMA
+  C1_SHRINK_ENGINE
+  C1_SHRINK_GHOSTT
+  C1_SHRINK_SHAPES
+  C1_SHRINK_GUARDI
+  C1_SHRINK_IMPOST
+  C1_SHRINK_SCIENT
+  C1_SHRINK_HORSEE
+  C1_SWIPECARD1_SPARK
+  C1_TONGUE1_COUNTER
+  C1_SAMPLES1_EXPLOSION
+  C1_SAMPLES2_EXPLOSION
+  C1_SAMPLES2_REACTOR
+  PARMA
+  DOMINION
+  NOVA_FIRE
+  NOVA_ICEE
+  NOVA_FEAR
+  FLIK
+  FLIK2
+  TRAINHAZARD
+  SANTAJAVELIN
+  SANTAJAVELIN2
+  PURIFYWEIRDSOULS
+  SANTAJAVELINCOUNTER
+  SANTAJAVELIN2EXPLO
+  CONEOFCOLD
+  FLOOD
+  CONEOFCOLD_COUNTER
+  FOLLOWER_GARLIC
+  FB_FULLAUTO
+  FB_RAPIDFIRE
+  FB_SPREAD
+  FB_SONIC
+  FB_BLADECROSSBOW
+  FB_WAVE
+  FB_LASER
+  FB_FIREARM
+  FB_METALCLAW
+  FB_CRUSH
+  FB_HOMING
+  FB_PRISMCUTLASS
+  FB_PROTOTYPE
+  FB_PROTONBEAM
+  FB_FIREWALL
+  FB_BIGFUZZYFIST
+  FB_MULTISTAGE
+  FB_TIMEWARP
+  FB_DEATHRAY
+  FB_SOLAR
+  FB_CROSSBOT
+  FB_PROTOTYPE_B
+  FB_PROTOTYPE_B_PLANE
+  FB_PROTOTYPE_B_EXPLOSION
+  FB_PROTOTYPE_A
+  FB_PROTOTYPE_C
+  FB_PROTOTYPE_C_EXPLOSION
+  FB_CROSSBOWCRASH
+  FB_CROSSBOWCRASH_SWORD
+  FB_DIVERMINES
+  FB_PLANES
+  FB_FIREEXPLOSION
+  FB_WEAPONPU
+  FB_EXPLOCARHAZARD
+  FB_EXPLOBARRELHAZARD
+  FB_PRISMCUTLASS_COUNTER
+  EME_RAPIER1
+  EME_RAPIER2
+  EME_RAPIER3
+  EME_DUAL1
+  EME_DUAL2
+  EME_PUNCH1
+  EME_PUNCH2
+  EME_PUNCH3
+  EME_KICK1
+  EME_KICK2
+  EME_CANNON1
+  EME_CANNON2
+  EME_CANNON3
+  EME_PISTOL1
+  EME_PISTOL2
+  EME_MAGIC1
+  EME_MAGIC2
+  EME_MAGIC3
+  EME_MAGIC4
+  EME_MAGIC5
+  EME_MAGIC6
+  EME_MECH1
+  EME_MECH2
+  EME_MECH3
+  EME_KATANA1
+  EME_KATANA2
+  EME_LONGSWORD1
+  EME_LONGSWORD2
+  EME_LONGSWORD3
+  EME_BLOOD1
+  EME_BLOOD2
+  EME_KNIFE1
+  EME_KNIFE2
+  EME_KNIFE3
+  EME_AXE1
+  EME_AXE2
+  EME_AXE3
+  EME_SPEAR1
+  EME_SPEAR2
+  EME_SPEAR3
+  EME_GREATSWORD1
+  EME_GREATSWORD2
+  EME_GREATSWORD3
+  EME_SELECTOR
+  EME_WAVE
+  EME_WAVE2
+  EME_RING_WOOD
+  EME_RING_METAL
+  EME_RING_FIRE
+  EME_RING_WATER
+  EME_RING_EARTH
+  EME_RING_CHAOS
+  EME_SWORD_SWALLOW
+  EME_AXE_HELLFURY
+  EME_MECH_RAVE
+  EME_MECH_BALLMISS
+  EME_BLOOD_BLOODRAGE
+  EME_SWORD_GALE
+  EME_RAPIER_TECH_01
+  EME_RAPIER_TECH_02
+  EME_RAPIER_TECH_03
+  EME_DUAL_TECH_01
+  EME_DUAL_TECH_02
+  EME_PUNCH_TECH_01
+  EME_PUNCH_TECH_02
+  EME_PUNCH_TECH_03
+  EME_KICK_TECH_01
+  EME_KICK_TECH_02
+  EME_CANNON_TECH_01
+  EME_CANNON_TECH_02
+  EME_CANNON_TECH_03
+  EME_PISTOL_TECH_01
+  EME_PISTOL_TECH_02
+  EME_MECH_TECH_01
+  EME_MECH_TECH_02
+  EME_MECH_TECH_03
+  EME_KATANA_TECH_01
+  EME_KATANA_TECH_02
+  EME_LONGSWORD_TECH_01
+  EME_LONGSWORD_TECH_02
+  EME_LONGSWORD_TECH_03
+  EME_BLOOD_TECH_01
+  EME_BLOOD_TECH_02
+  EME_SPEAR_TECH_01
+  EME_SPEAR_TECH_02
+  EME_SPEAR_TECH_03
+  EME_AXE_TECH_01
+  EME_AXE_TECH_02
+  EME_KNIFE_TECH_01
+  EME_KNIFE_TECH_02
+  EME_GREATSWORD_TECH_01
+  EME_GREATSWORD_TECH_02
+  EME_GREATSWORD_TECH_03
+  EME_MAGIC_TECH_01
+  EME_MAGIC_TECH_02
+  EME_MAGIC_TECH_03
+  EME_MAGIC_TECH_04
+  EME_MAGIC_TECH_05
+  EME_MAGIC_TECH_06
+  BLOOD_STREAM
+  D20_JETBLACK
+  D20_JETBLACK_EXPLOSION
+  EX_GAEA1
+  EX_GAEA2
+  EX_SUMM1
+  EX_SUMM2
+  TP_EVANESCERE
+  TP_CONFODERE1
+  TP_CONFODERE2
+  TP_CONFODERE3
+  TP_ALCHEMYWHIP1
+  TP_ALCHEMYWHIP2
+  TP_COATOFARMS
+  TP_MORNINGSTAR
+  TP_SPELLBOOK
+  TP_DIABOLOGUE
+  TP_ALUCARDSWORD1
+  TP_ALUCARDSWORD2
+  TP_IRONBALL1
+  TP_IRONBALL2
+  TP_ALUCARDSPEAR1
+  TP_ALUCARDSPEAR2
+  TP_MACE1
+  TP_MACE2
+  TP_CHAUVE1
+  TP_CHAUVE2
+  TP_JAVELIN1
+  TP_JAVELIN2
+  TP_BWAKA1
+  TP_BWAKA2
+  TP_SHURIKEN1
+  TP_SHURIKEN2
+  TP_LIGHT1
+  TP_LIGHT2
+  TP_DARK1
+  TP_DARK2
+  TP_DISCUS1
+  TP_DISCUS2
+  TP_WINEGLASS1
+  TP_WINEGLASS2
+  TP_MARTIALWHIP1
+  TP_MARTIALWHIP2
+  TP_CUSTOS1
+  TP_CUSTOS2
+  TP_CUSTOS3
+  TP_CUSTOS4
+  TP_WINDWHIP1
+  TP_WINDWHIP2
+  TP_PLATINUMWHIP1
+
+===== class EnemyData (line 309023) =====
+public class EnemyData // TypeDefIndex: 5555
+  placeholder;  // private bool <placeholder>k__BackingField;
+  silos;  // private List<SiloType> <silos>k__BackingField;
+  factionKeywords;  // private HashSet<FactionKeywordType> <factionKeywords>k__BackingField;
+  keywords;  // private HashSet<KeywordType> <keywords>k__BackingField;
+  level;  // private int <level>k__BackingField;
+  maxHp;  // private float <maxHp>k__BackingField;
+  minHp;  // private Nullable<float> <minHp>k__BackingField;
+  selfHealingRate;  // private float <selfHealingRate>k__BackingField;
+  speed;  // private float <speed>k__BackingField;
+  maxSpeed;  // private float <maxSpeed>k__BackingField;
+  power;  // private float <power>k__BackingField;
+  damageType;  // private DamageType <damageType>k__BackingField;
+  skills;  // private List<EnemySkillType> <skills>k__BackingField;
+  shieldDuration;  // private float <shieldDuration>k__BackingField;
+  knockback;  // private float <knockback>k__BackingField;
+  maxKnockback;  // private float <maxKnockback>k__BackingField;
+  immuneToKnockback;  // private bool <immuneToKnockback>k__BackingField;
+  deathKB;  // private float <deathKB>k__BackingField;
+  tint;  // private Nullable<uint> <tint>k__BackingField;
+  xp;  // private float <xp>k__BackingField;
+  minXp;  // private float <minXp>k__BackingField;
+  moreX;  // private int <moreX>k__BackingField;
+  moreY;  // private int <moreY>k__BackingField;
+  alpha;  // private float <alpha>k__BackingField;
+  scale;  // private Nullable<float> <scale>k__BackingField;
+  res_Freeze;  // private Nullable<float> <res_Freeze>k__BackingField;
+  res_Rosary;  // private Nullable<float> <res_Rosary>k__BackingField;
+  res_Debuffs;  // private Nullable<float> <res_Debuffs>k__BackingField;
+  res_Knockback;  // private Nullable<float> <res_Knockback>k__BackingField;
+  res_Corridor;  // private Nullable<float> <res_Corridor>k__BackingField;
+  res_Defang;  // private Nullable<float> <res_Defang>k__BackingField;
+  weak_Fire;  // private Nullable<float> <weak_Fire>k__BackingField;
+  statusEffectResistances;  // private Dictionary<StatusEffectType, float> <statusEffectResistances>k__BackingField;
+  damageTypeResistances;  // private Dictionary<DamageType, float> <damageTypeResistances>k__BackingField;
+  passThroughWalls;  // private bool <passThroughWalls>k__BackingField;
+  CannotBeFollower;  // private bool <CannotBeFollower>k__BackingField;
+  colliderOverride;  // private ColliderOverride <colliderOverride>k__BackingField;
+  skipCredits;  // private bool <skipCredits>k__BackingField;
+  frameNames;  // private List<string> <frameNames>k__BackingField;
+  idleFrameCount;  // private int <idleFrameCount>k__BackingField;
+  idleAnimationFPS;  // private int <idleAnimationFPS>k__BackingField;
+  textureName;  // private string <textureName>k__BackingField;
+  deathTextureSuffix;  // private string <deathTextureSuffix>k__BackingField;
+  ignoreDeathTextureSuffix;  // private bool <ignoreDeathTextureSuffix>k__BackingField;
+  end;  // private int <end>k__BackingField;
+  deathAnimationFPS;  // private int <deathAnimationFPS>k__BackingField;
+  killedAmount;  // private float <killedAmount>k__BackingField;
+  patrolDuration;  // private float <patrolDuration>k__BackingField;
+  fireDelay;  // private Nullable<float> <fireDelay>k__BackingField;
+  fireDelayRandomness;  // private Nullable<float> <fireDelayRandomness>k__BackingField;
+  fireAmount;  // private Nullable<int> <fireAmount>k__BackingField;
+  fireInterval;  // private Nullable<float> <fireInterval>k__BackingField;
+  onlyFireWhenInRange;  // private Nullable<bool> <onlyFireWhenInRange>k__BackingField;
+  bulletType;  // private Nullable<EnemyType> <bulletType>k__BackingField;
+  projectileOriginOffset;  // private Vector2 <projectileOriginOffset>k__BackingField;
+  fixedMovementRangeMin;  // private Nullable<float> <fixedMovementRangeMin>k__BackingField;
+  fixedMovementRangeMax;  // private Nullable<float> <fixedMovementRangeMax>k__BackingField;
+  fixedMovementStopThreshold;  // private Nullable<float> <fixedMovementStopThreshold>k__BackingField;
+  stopMovingWhenInFixedRange;  // private Nullable<bool> <stopMovingWhenInFixedRange>k__BackingField;
+  isProjectile;  // private bool <isProjectile>k__BackingField;
+  faceDirectionOfTravel;  // private Nullable<bool> <faceDirectionOfTravel>k__BackingField;
+  disableAlertSprite;  // private Nullable<bool> <disableAlertSprite>k__BackingField;
+  lives;  // private Nullable<int> <lives>k__BackingField;
+  flagName;  // private string <flagName>k__BackingField;
+  alias;  // private EnemyData <alias>k__BackingField;
+  feverValue;  // private float <feverValue>k__BackingField;
+  bName;  // private string <bName>k__BackingField;
+  bDesc;  // private string <bDesc>k__BackingField;
+  bPlaces;  // private List<StageType> <bPlaces>k__BackingField;
+  bInclude;  // private bool <bInclude>k__BackingField;
+  bIgnore;  // private bool <bIgnore>k__BackingField;
+  bHighlight;  // private bool <bHighlight>k__BackingField;
+  bVariants;  // private HashSet<EnemyType> <bVariants>k__BackingField;
+  bIncludeColorVariants;  // private bool <bIncludeColorVariants>k__BackingField;
+  materialType;  // private MaterialType <materialType>k__BackingField;
+  customMaterialProps;  // private CustomMaterialProps <customMaterialProps>k__BackingField;
+  hitFlashThrottling;  // private HitFlashThrottling <hitFlashThrottling>k__BackingField;
+  public bool doWiggle;
+  wiggleScale;  // private Nullable<float> <wiggleScale>k__BackingField;
+  extremisCountermeasures;  // private List<WeaponType> <extremisCountermeasures>k__BackingField;
+  erraticChangeTimeMin;  // private float <erraticChangeTimeMin>k__BackingField;
+  erraticChangeTimeMax;  // private float <erraticChangeTimeMax>k__BackingField;
+  erraticOffsetSpeedMultiplier;  // private float <erraticOffsetSpeedMultiplier>k__BackingField;
+  public List<string> Internal_FrameNamesAnim;
+  public List<List<string>> Internal_IdleAnimFrameNames;
+  public List<List<string>> Internal_DeathAnimFrameNames;

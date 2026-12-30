@@ -1,0 +1,79 @@
+  SiloBackground [0,0 960x544] 
+   ExtendBeyondSafeArea [0,0 960x544] 
+    40k [0,0 960x544] ONLY[1] | IMG Frame_Main_BG t1 s1.00 c0.06,0.07,0.06,1.00
+      Scanlines [0,0 960x544] IMG Frame_Main_Scanlines t2 s1.00
+      Cracks [-9,-11 480x272] IMG Frame_Main_Cracks t0 s1.40
+    AoS [0,0 960x544] ONLY[2] | IMG - t1 c0.10,0.10,0.12,1.00
+    Skulls Background [0,0 960x544] IMG Tile_Skulls t2 s1.00 c0.42,0.42,0.42,1.00
+   AoS Within Safe Area [0,0 960x544] IMG Frame_Main_BG t1 s1.00 | ONLY[2]
+    BGTexture [0,0 960x544] IMG Frame_Main_BGTexture t0 s2.00
+    Decals [0,0 960x544] 
+     Astral Map [0,0 960x544] IMG Decal_AstralMap t0 s1.38 c1.00,1.00,1.00,0.05
+  Desktop [0,0 960x544] 
+   PageContents [20,68 920x426] 
+       T-Discovered Label [20,68 118x20] TXT 'Discovered: ' 21 al1 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:2a281f
+       T-Discovered Value [146,68 99x20] TXT '100 of 240' 21 al1 c1.00,0.87,0.00,1.00 | COL 0:ffffff 40K:ffdd00 AOS:9a7600
+        Background [20,95 260x399] IMG Frame_Filled t1 s1.00
+         Mask [25,499 -10x-10] IMG UIMask t1 s0.25
+           Bestiary - EnemyListItem [38,506 -35x30] IMG Frame_Content_Default t1 s1.00
+            T-Statistics [50,506 -60x30] TXT '001 Clan Rat' 16 al1 c0.00,0.97,0.36,1.00 | COL 0:ffffff 40K:01f75d AOS:0050aa
+           Bestiary - EnemyListItem ( [38,544 -35x30] IMG Frame_Content_Default t1 s1.00
+            T-Statistics [50,544 -60x30] TXT '001 Clan Rat' 16 al1 c0.00,0.97,0.36,1.00 | COL 0:ffffff 40K:01f75d AOS:0050aa
+           Bestiary - EnemyListItem ( [38,582 -35x30] IMG Frame_Content_Default t1 s1.00
+            T-Statistics [50,582 -60x30] TXT '001 Clan Rat' 16 al1 c0.00,0.97,0.36,1.00 | COL 0:ffffff 40K:01f75d AOS:0050aa
+           Bestiary - EnemyListItem ( [38,619 -35x30] IMG Frame_Content_Default t1 s1.00
+            T-Statistics [50,619 -60x30] TXT '001 Clan Rat' 16 al1 c0.00,0.97,0.36,1.00 | COL 0:ffffff 40K:01f75d AOS:0050aa
+           Bestiary - EnemyListItem ( [38,656 -35x30] IMG Frame_Content_Default t1 s1.00
+            T-Statistics [50,656 -60x30] TXT '001 Clan Rat' 16 al1 c0.00,0.97,0.36,1.00 | COL 0:ffffff 40K:01f75d AOS:0050aa
+           Bestiary - EnemyListItem ( [38,694 -35x30] IMG Frame_Content_Default t1 s1.00
+            T-Statistics [50,694 -60x30] TXT '001 Clan Rat' 16 al1 c0.00,0.97,0.36,1.00 | COL 0:ffffff 40K:01f75d AOS:0050aa
+           Bestiary - EnemyListItem ( [38,732 -35x30] IMG Frame_Content_Default t1 s1.00
+            T-Statistics [50,732 -60x30] TXT '001 Clan Rat' 16 al1 c0.00,0.97,0.36,1.00 | COL 0:ffffff 40K:01f75d AOS:0050aa
+           Bestiary - EnemyListItem ( [38,769 -35x30] IMG Frame_Content_Default t1 s1.00
+            T-Statistics [50,769 -60x30] TXT '001 Clan Rat' 16 al1 c0.00,0.97,0.36,1.00 | COL 0:ffffff 40K:01f75d AOS:0050aa
+           Bestiary - EnemyListItem ( [38,806 -35x30] IMG Frame_Content_Default t1 s1.00
+            T-Statistics [50,806 -60x30] TXT '001 Clan Rat' 16 al1 c0.00,0.97,0.36,1.00 | COL 0:ffffff 40K:01f75d AOS:0050aa
+           Bestiary - EnemyListItem ( [38,844 -35x30] IMG Frame_Content_Default t1 s1.00
+            T-Statistics [50,844 -60x30] TXT '001 Clan Rat' 16 al1 c0.00,0.97,0.36,1.00 | COL 0:ffffff 40K:01f75d AOS:0050aa
+           Bestiary - EnemyListItem ( [38,882 -35x30] IMG Frame_Content_Default t1 s1.00
+            T-Statistics [50,882 -60x30] TXT '001 Clan Rat' 16 al1 c0.00,0.97,0.36,1.00 | COL 0:ffffff 40K:01f75d AOS:0050aa
+        Scrollbar Vertical [259,108 10x374] IMG Element_Scrollbar t1 s1.00
+          Handle [259,472 10x10] IMG Element_Slider t1 s1.00
+       T-Page  Header [292,68 353x20] TXT 'Enemy Name' 36~9 al1 c0.00,0.97,0.36,1.00 | COL 0:ffffff 40K:01f75d AOS:0050aa
+        Background [292,95 353x399] IMG Frame_Filled t1 s1.00
+         Mask [298,499 -10x-10] IMG UIMask t1 s0.25
+           T-Enemy Description [310,506 -35x18] TXT 'Lorem ipsum dolor sit amet, consectetur adipiscing' 16 al1 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:2a281f
+           Divider - Horizontal Short [310,535 -35x6] IMG Element_Divider_HorizontalShort t0 s-0.49 | COL 40K:ebefda AOS:91581f
+            Icon [310,553 0x15] IMG Passive_Wounds t0 s0.00
+            T-Label [320,551 0x18] TXT 'HP:' 16 al1 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:2a281f
+            T-Value [330,551 0x18] TXT '00000' 16 al1 c1.00,0.87,0.00,1.00 | COL 0:ffffff 40K:ffdd00 AOS:9c7805
+            Icon [310,581 0x15] IMG Passive_Strength t0 s0.00
+            T-Label [320,579 0x18] TXT 'Power:' 16 al1 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:2a281f
+            T-Value [330,579 0x18] TXT '00000' 16 al1 c1.00,0.87,0.00,1.00 | COL 0:ffffff 40K:ffdd00 AOS:9c7805
+            Icon [310,609 0x15] IMG Passive_Move t0 s0.00
+            T-Label [320,608 0x18] TXT 'Speed:' 16 al1 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:2a281f
+            T-Value [330,608 0x18] TXT '00000' 16 al1 c1.00,0.87,0.00,1.00 | COL 0:ffffff 40K:ffdd00 AOS:9c7805
+           Divider - Horizontal Short [310,636 -35x6] IMG Element_Divider_HorizontalShort t0 s-0.49 | COL 40K:ebefda AOS:91581f
+            T-Weaknesses Label [310,652 -35x18] TXT 'Weaknesses:' 16 al1 c0.00,0.97,0.36,1.00 | COL 0:ffffff 40K:01f75d AOS:0050aa
+            T-Weaknesses Value [310,673 -35x18] TXT 'Lorem, ipsum, dolor, sit, amet' 16 al1 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:2a281f
+            T-Resistances Label [310,704 -35x18] TXT 'Resistances:' 16 al1 c0.00,0.97,0.36,1.00 | COL 0:ffffff 40K:01f75d AOS:0050aa
+            T-Resistances Value [310,725 -35x18] TXT 'Lorem, ipsum, dolor, sit, amet' 16 al1 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:2a281f
+            T-Immunities Label [310,756 -35x18] TXT 'Immunities:' 16 al1 c0.00,0.97,0.36,1.00 | COL 0:ffffff 40K:01f75d AOS:0050aa
+            T-Immunities Value [310,777 -35x18] TXT 'Lorem, ipsum, dolor, sit, amet' 16 al1 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:2a281f
+            T-Skills Label [310,807 -35x18] TXT 'Skills:' 16 al1 c0.00,0.97,0.36,1.00 | COL 0:ffffff 40K:01f75d AOS:0050aa
+            T-Skills Value [310,828 -35x18] TXT 'Lorem, ipsum, dolor, sit, amet' 16 al1 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:2a281f
+            T-Found In Label [310,859 -35x18] TXT 'Found in:' 16 al1 c0.00,0.97,0.36,1.00 | COL 0:ffffff 40K:01f75d AOS:0050aa
+            T-Found In Value [310,880 -35x18] TXT 'Lorem ipsum dolor sit amet' 16 al1 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:2a281f
+        Scrollbar Vertical [623,105 10x379] IMG Element_Scrollbar t1 s1.00
+          Handle [623,474 10x10] IMG Element_Slider t1 s1.00
+       T-Defeated Label [787,68 89x24] TXT 'Defeated:' 21 al1 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:2a281f
+       T-Defeated Value [881,68 59x24] TXT '40,000' 21 al1 c1.00,0.87,0.00,1.00 | COL 0:ffffff 40K:ffdd00 AOS:9a7600
+       EnemyEnvironmentBackground [662,100 275x390] IMG background_desert_wasteland t2 s1.00
+        QuestionMark [780,277 38x38] IMG Element_QuestionMark t0 s1.29
+       Frame [658,97 282x397] IMG Frame_Mini_Transparent t1 s1.00
+   BottomBorderButtonRow [20,504 920x40] 
+    LeftButtons [20,512 498x30] 
+     B-Back [20,512 88x30] IMG Button_Dataslate_Destructive t1 s1.00
+      Glyph BASE [35,516 20x20] IMG Glyph_XBox_A t0 s0.16
+      Text [62,519 30x15] TXT 'Back' 16 al2 c1.00,1.00,1.00,1.00 | COL  {hover AOS:000000@0.00 40K:000000@0.00}
+    RightButtons [530,526 410x0] 

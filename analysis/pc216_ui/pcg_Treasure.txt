@@ -1,0 +1,104 @@
+ Background [0,0 960x544] 
+  ShadowedBackground [0,0 960x544] IMG white t0 s240.00 | COL 40K:691300 AOS:004669
+  PFX_40K [0,508 960x50] ONLY[1]
+  PFX_AOS [0,508 960x50] ONLY[2]
+  PFX_40K_Burst [0,508 960x50] ONLY[1]
+  PFX_AOS_Burst [0,508 960x50] ONLY[2]
+ Container [255,12 450x448] 
+  Decals [255,12 450x448] 
+   40k [255,12 450x448] ONLY[1]
+    Wires [265,446 430x40] IMG Decal_Frame_Bottom t0 s0.96
+   AOS [255,12 450x448] ONLY[2]
+    Chains [509,450 189x44] IMG Decal_Frame_Chain t0 s1.22
+    Chains (2) [265,447 129x31] IMG Decal_Frame_Chain t0 s0.87
+    Chains (1) [469,447 165x36] IMG Decal_Frame_Chain t0 s1.01
+  LevelUpPanel [255,12 450x448] IMG Frame_Mini_Treasure t1 s1.00
+   Treasure [410,258 139x135] 
+    Mask [269,25 422x311] IMG - t0 OFF
+      Reel [451,338 58x410] IMG - t0 c0.00,0.56,1.00,0.35
+       FlashBG [451,338 58x410] IMG - t0 c1.00,1.00,1.00,0.50 OFF
+      Reel [451,349 58x410] IMG - t0 c0.54,0.22,0.83,0.50
+       FlashBG [451,349 58x410] IMG - t0 OFF
+      Reel (2) [261,321 58x410] IMG - t0 c0.85,0.19,0.88,0.50
+       FlashBG [261,321 58x410] IMG - t0 OFF
+      Reel (1) [641,321 58x410] IMG - t0 c0.85,0.19,0.88,0.50
+       FlashBG [641,321 58x410] IMG - t0 OFF
+      Reel [451,353 58x410] IMG - t0 c1.00,0.65,0.00,0.47
+       FlashBG [451,353 58x410] IMG - t0 OFF
+      Reel (2) [281,329 58x410] IMG - t0 c1.00,0.65,0.00,0.47
+       FlashBG [281,329 58x410] IMG - t0 OFF
+      Reel (1) [621,328 58x410] IMG - t0 c1.00,0.65,0.00,0.47
+       FlashBG [621,328 58x410] IMG - t0 OFF
+      Reel (3) [737,286 58x410] IMG - t0 c1.00,0.65,0.00,0.47
+       FlashBG [737,286 58x410] IMG - t0 OFF
+      Reel (4) [167,284 58x410] IMG - t0 c1.00,0.65,0.00,0.47
+       FlashBG [167,284 58x410] IMG - t0 OFF
+    Coins_Rarity_1 [455,279 50x50] 
+    Coins_Rarity_2 [455,279 50x50] 
+    Coins_Rarity_3 [455,279 50x50] 
+    ReelsIconsContainer [410,258 139x135] 
+   Reels3StartPosition [455,462 50x50] 
+   Decals [255,12 450x448] 
+    40k [255,12 450x448] ONLY[1]
+     SkullsHeader [432,-20 97x56] IMG Decal_Frame_Header t0 s1.00
+     WiresL [257,-4 151x65] IMG Decal_Frame_TopL t0 s1.09
+     WiresR [553,-4 151x65] IMG Decal_Frame_TopR t0 s1.10
+     Seal1 [232,26 50x50] IMG Decal_Seal1 t0 s0.83
+     Seal2 [236,37 50x65] IMG Decal_Seal2 t0 s0.65
+     Seal3 [659,44 76x99] IMG Decal_Seal3 t0 s0.94
+     Seal4 [252,442 65x81] IMG Decal_Seal5 t0 s0.84
+     Seal5 [276,439 43x65] IMG Decal_Seal4 t0 s0.79
+     Seal6 [306,450 18x47] IMG Decal_Seal1 t0 s0.75
+     Seal7 [683,439 29x69] IMG Decal_Seal4 t0 s0.84
+     Seal8 [673,448 18x47] IMG Decal_Seal1 t0 s0.75
+    AOS [255,12 450x448] ONLY[2]
+     SkullsHeader [422,-22 116x60] IMG Decal_Frame_Header t0 s0.80
+     ChainL [304,10 130x31] IMG Decal_Frame_Chain t0 s0.87
+     ChainR [526,10 130x31] s-1.00 IMG Decal_Frame_Chain t0 s0.87
+     Sword [230,332 78x155] IMG Decal_Sword t0 s0.96
+  Transform_Chest [405,227 150x150] 
+   Renderer_Glow_Level3Antici [284,-75 400x329] s2.09 IMG UISprite t0 s12.50
+    Renderer_Glow_Level3Antici [281,84 400x329] s0.31 IMG VFX_Glow_32 t0 s6.25 c1.00,0.72,0.00,0.00
+   Renderer_Chest [408,283 144x99] IMG VFX_Chest_Open_1 t0 s4.12
+   Renderer_Glow [280,-148 400x329] s2.75 IMG UISprite t0 s12.50
+   Renderer_ChestBurst [280,-42 400x329] s0.41 IMG UISprite t0 s10.28
+   Renderer_ChestFront [401,328 148x54] IMG TreasureOpenFront_01 t0 s18.00 OFF
+  OnTop [318,84 324x200] 
+   DoneButton [397,370 167x58] 
+    B-Done [397,380 167x38] IMG Button_Dataslate_Default t1 s1.00
+     Glyph BASE [419,387 21x24] IMG Glyph_XBox_A t0 s0.17
+     Text [448,387 93x22] TXT 'Принять' 32~12 al2 c1.00,1.00,1.00,1.00 | COL  {hover 40K:000000}
+   OpenButton [397,370 167x58] 
+    B-Open [397,380 167x38] IMG Button_Dataslate_Default t1 s1.00
+     Glyph BASE [419,387 21x24] IMG Glyph_XBox_A t0 s0.17
+     Text [448,387 93x22] TXT 'ОТКРЫТЬ' 32~12 al2 c1.00,1.00,1.00,1.00 | COL  {hover 40K:000000}
+   T-Title [305,43 350x25] TXT '<!-Missing Translation [lang/treasure_header]-!>' 24 al2 c0.00,1.00,0.38,1.00 | COL 0:ffffff 40K:00ff60 AOS:fdd46a
+  Coins [455,212 50x50] 
+   Coins [451,385 58x25] s1.40 
+    T-Coins Count [451,385 34x25] TXT '123' 24 al1 c1.00,0.87,0.00,1.00 | COL 0:ffffff 40K:ffdd00 AOS:fdd46a
+    Image [490,385 19x25] IMG Pickup_Currency_Single t0 s1.19
+   FinalCoins [451,44 58x25] s1.40 
+    T-Coins Final Count [451,44 34x25] TXT '123' 24 al1 c1.00,0.87,0.00,1.00
+    Image [490,44 19x25] IMG Pickup_Currency_Single t0 s1.19
+  MaskRenderTexture [268,16 424x435] 
+   r [274,30 412x407] 
+ InfoPanel [264,423 431x86] 
+  Background [264,423 431x86] IMG Frame_Mini_Default t1 s1.00
+  RewardDetails [264,423 431x86] 
+   Frame [274,436 60x60] 
+    WeaponFrame [274,436 60x60] IMG Frame_WeaponSlots t0 s2.50
+    PassiveFrame [274,436 60x60] IMG Frame_PassiveSlots t0 s2.50
+    GiftEvoFrame [274,436 60x60] IMG Frame_WeaponSlots_Gift_00 t0 s2.50
+    EvoWeaponFrameAOS [274,436 60x60] IMG Frame_WeaponSlots_Evo_00 t0 s2.50
+    EvoWeaponFrame40K [274,436 60x60] IMG Frame_WeaponSlots_Evo_00 t0 s2.50
+    Icon [285,447 38x38] IMG - t0
+     T-Title [342,433 275x15] TXT 'Item Name' 15 al1 c0.00,1.00,0.38,1.00 | COL 0:ffffff 40K:00ff60 AOS:fdd46a
+     T-Level [622,433 63x15] TXT 'Level ???' 15 al1 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:ffffff
+    T-Description [342,453 344x46] TXT 'Lorem ipsum dolor sit amet, Lorem ipsum dolor sit ' 15~13 al1 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:ffffff
+  PaginationGroup [423,505 114x40] 
+   Glyph Left [394,513 24x24] IMG Glyph_XBox_A t0 s0.19
+   LeftArrow [399,513 24x24] s-1.00 IMG Element_CarouselArrow_2tone_Default t0 s1.00
+   T-Pagination [430,513 100x25] TXT '? / ?' 18 al2 c1.00,1.00,1.00,1.00
+   Glyph Right [542,513 24x24] IMG Glyph_XBox_A t0 s0.19
+   RightArrow [513,513 24x24] IMG Element_CarouselArrow_2tone_Default t0 s1.00
+ ParticleContainer [455,247 50x50] 

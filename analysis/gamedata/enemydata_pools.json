@@ -1,0 +1,561 @@
+{
+ "544": {
+  "m_Name": "Enemy - Ranged WS",
+  "_frameCount": 0,
+  "_firstFrames": [],
+  "_poolKeys": [
+   5005,
+   6011,
+   6015,
+   6032,
+   6033,
+   5200,
+   5219,
+   5033,
+   6095,
+   6099,
+   8016,
+   8017,
+   8045,
+   8060,
+   6054,
+   5276,
+   5266,
+   5267,
+   5242,
+   8085,
+   8088,
+   8117
+  ]
+ },
+ "539": {
+  "m_Name": "Enemy - Patrol WS",
+  "_frameCount": 0,
+  "_firstFrames": [],
+  "_poolKeys": [
+   5014,
+   6156,
+   5036,
+   6088,
+   6247,
+   5084,
+   5238,
+   6094,
+   8077,
+   7117,
+   8078
+  ]
+ },
+ "526": {
+  "m_Name": "Enemy - Vizzik",
+  "_frameCount": 0,
+  "_firstFrames": [],
+  "_poolKeys": [
+   6000
+  ]
+ },
+ "541": {
+  "m_Name": "Enemy - SupportNoCull",
+  "_frameCount": 0,
+  "_firstFrames": [],
+  "_poolKeys": [
+   6013
+  ]
+ },
+ "546": {
+  "m_Name": "Enemy - NornEmissary",
+  "_frameCount": 0,
+  "_firstFrames": [],
+  "_poolKeys": [
+   5015
+  ]
+ },
+ "1562": {
+  "m_Name": "Enemy - WarpBullet",
+  "_frameCount": 0,
+  "_firstFrames": [],
+  "_poolKeys": [
+   5010,
+   6014
+  ]
+ },
+ "1928": {
+  "m_Name": "Enemy - SporeMine",
+  "_frameCount": 0,
+  "_firstFrames": [],
+  "_poolKeys": [
+   5008,
+   5504
+  ]
+ },
+ "533": {
+  "m_Name": "Enemy - Clawlord",
+  "_frameCount": 0,
+  "_firstFrames": [],
+  "_poolKeys": [
+   6003,
+   6004
+  ]
+ },
+ "1563": {
+  "m_Name": "Enemy - RattlingGun",
+  "_frameCount": 0,
+  "_firstFrames": [],
+  "_poolKeys": [
+   6005,
+   6050,
+   8043,
+   8076,
+   8137,
+   8136,
+   8138,
+   8141
+  ]
+ },
+ "1549": {
+  "m_Name": "Enemy - RattlingGunBullets",
+  "_frameCount": 0,
+  "_firstFrames": [],
+  "_poolKeys": [
+   6006
+  ]
+ },
+ "1535": {
+  "m_Name": "Enemy - Biovore",
+  "_frameCount": 0,
+  "_firstFrames": [],
+  "_poolKeys": [
+   5016,
+   5026
+  ]
+ },
+ "1565": {
+  "m_Name": "Enemy - AcolyteGlobadierGlobe",
+  "_frameCount": 0,
+  "_firstFrames": [],
+  "_poolKeys": [
+   6016
+  ]
+ },
+ "1568": {
+  "m_Name": "Enemy - KillaKan",
+  "_frameCount": 0,
+  "_firstFrames": [],
+  "_poolKeys": [
+   5060
+  ]
+ },
+ "1556": {
+  "m_Name": "Enemy - DeffGunBullet",
+  "_frameCount": 0,
+  "_firstFrames": [],
+  "_poolKeys": [
+   5067
+  ]
+ },
+ "1560": {
+  "m_Name": "Enemy - Loota",
+  "_frameCount": 0,
+  "_firstFrames": [],
+  "_poolKeys": [
+   5061
+  ]
+ },
+ "1559": {
+  "m_Name": "Enemy - GretchinAssistant",
+  "_frameCount": 0,
+  "_firstFrames": [],
+  "_poolKeys": [
+   5068
+  ]
+ },
+ "1547": {
+  "m_Name": "Enemy - BigMekWithShokkAttackGun",
+  "_frameCount": 0,
+  "_firstFrames": [],
+  "_poolKeys": [
+   5062,
+   5082
+  ]
+ },
+ "1570": {
+  "m_Name": "Enemy - PurpleSunOfShyish",
+  "_frameCount": 0,
+  "_firstFrames": [],
+  "_poolKeys": [
+   6900
+  ]
+ },
+ "1546": {
+  "m_Name": "Enemy - ShokkAttackGunBlast",
+  "_frameCount": 0,
+  "_firstFrames": [],
+  "_poolKeys": [
+   5069
+  ]
+ },
+ "527": {
+  "m_Name": "Enemy - Ghazghkull",
+  "_frameCount": 0,
+  "_firstFrames": [],
+  "_poolKeys": [
+   5066
+  ]
+ },
+ "1566": {
+  "m_Name": "Enemy - Weirdboy",
+  "_frameCount": 0,
+  "_firstFrames": [],
+  "_poolKeys": [
+   5063,
+   5085
+  ]
+ },
+ "1552": {
+  "m_Name": "Enemy - Bloodstoker",
+  "_frameCount": 0,
+  "_firstFrames": [],
+  "_poolKeys": [
+   6160,
+   6159,
+   6152,
+   7114,
+   6183
+  ]
+ },
+ "1931": {
+  "m_Name": "Enemy - BombSquig",
+  "_frameCount": 0,
+  "_firstFrames": [],
+  "_poolKeys": [
+   5059
+  ]
+ },
+ "1561": {
+  "m_Name": "Enemy - Makari",
+  "_frameCount": 0,
+  "_firstFrames": [],
+  "_poolKeys": [
+   5074
+  ]
+ },
+ "1555": {
+  "m_Name": "Enemy - WrathAxe",
+  "_frameCount": 0,
+  "_firstFrames": [],
+  "_poolKeys": [
+   6175,
+   6176,
+   6139,
+   6191
+  ]
+ },
+ "542": {
+  "m_Name": "Enemy - SkullCannon",
+  "_frameCount": 0,
+  "_firstFrames": [],
+  "_poolKeys": [
+   6168,
+   6167,
+   7112
+  ]
+ },
+ "545": {
+  "m_Name": "Enemy - PatrolSkullgrinder",
+  "_frameCount": 0,
+  "_firstFrames": [],
+  "_poolKeys": [
+   6158,
+   6157,
+   6153,
+   6187,
+   7100
+  ]
+ },
+ "534": {
+  "m_Name": "Enemy - Mangler Squig",
+  "_frameCount": 0,
+  "_firstFrames": [],
+  "_poolKeys": [
+   6203,
+   6277,
+   6292
+  ]
+ },
+ "1550": {
+  "m_Name": "Enemy - Grukk",
+  "_frameCount": 0,
+  "_firstFrames": [],
+  "_poolKeys": [
+   5071
+  ]
+ },
+ "1564": {
+  "m_Name": "Enemy - WarbossDakka",
+  "_frameCount": 0,
+  "_firstFrames": [],
+  "_poolKeys": [
+   5075
+  ]
+ },
+ "1927": {
+  "m_Name": "Enemy - BeastOfNurgle",
+  "_frameCount": 0,
+  "_firstFrames": [],
+  "_poolKeys": [
+   5202,
+   5277,
+   5268,
+   5282
+  ]
+ },
+ "1569": {
+  "m_Name": "Enemy - WarbossSquig",
+  "_frameCount": 0,
+  "_firstFrames": [],
+  "_poolKeys": [
+   5076
+  ]
+ },
+ "540": {
+  "m_Name": "Enemy - FellwaterTroggoth",
+  "_frameCount": 0,
+  "_firstFrames": [],
+  "_poolKeys": [
+   6204,
+   6220,
+   6234,
+   6265,
+   6276
+  ]
+ },
+ "1545": {
+  "m_Name": "Enemy - MyphiticBlightHauler",
+  "_frameCount": 0,
+  "_firstFrames": [],
+  "_poolKeys": [
+   5206,
+   5281,
+   5280
+  ]
+ },
+ "1551": {
+  "m_Name": "Enemy - MyphiticBlightHaulerMissileFrag",
+  "_frameCount": 0,
+  "_firstFrames": [],
+  "_poolKeys": [
+   5207
+  ]
+ },
+ "536": {
+  "m_Name": "Enemy - Mortarion",
+  "_frameCount": 0,
+  "_firstFrames": [],
+  "_poolKeys": [
+   5208
+  ]
+ },
+ "523": {
+  "m_Name": "Enemy - UncleanOne",
+  "_frameCount": 0,
+  "_firstFrames": [],
+  "_poolKeys": [
+   5209
+  ]
+ },
+ "1930": {
+  "m_Name": "Enemy - MiasmicMalignifier",
+  "_frameCount": 0,
+  "_firstFrames": [],
+  "_poolKeys": [
+   5210,
+   5234
+  ]
+ },
+ "528": {
+  "m_Name": "Enemy - MorksMightyMushroom",
+  "_frameCount": 0,
+  "_firstFrames": [],
+  "_poolKeys": [
+   6206,
+   6223,
+   6257
+  ]
+ },
+ "538": {
+  "m_Name": "Enemy - Trugg",
+  "_frameCount": 0,
+  "_firstFrames": [],
+  "_poolKeys": [
+   6207,
+   6293
+  ]
+ },
+ "531": {
+  "m_Name": "Enemy - HorizontalRightOnly",
+  "_frameCount": 0,
+  "_firstFrames": [],
+  "_poolKeys": [
+   6034,
+   6090,
+   8007,
+   8105,
+   8140
+  ]
+ },
+ "1558": {
+  "m_Name": "Enemy - Helbrute",
+  "_frameCount": 0,
+  "_firstFrames": [],
+  "_poolKeys": [
+   5212,
+   5271,
+   5272,
+   5264
+  ]
+ },
+ "532": {
+  "m_Name": "Enemy - MalevolentMoon",
+  "_frameCount": 0,
+  "_firstFrames": [],
+  "_poolKeys": [
+   6208,
+   6226,
+   6275
+  ]
+ },
+ "525": {
+  "m_Name": "Enemy - DankholdTroggoth",
+  "_frameCount": 0,
+  "_firstFrames": [],
+  "_poolKeys": [
+   6209,
+   6278
+  ]
+ },
+ "524": {
+  "m_Name": "Enemy - LoonBossOnGiantCaveSquig",
+  "_frameCount": 0,
+  "_firstFrames": [],
+  "_poolKeys": [
+   6210,
+   6225,
+   6274
+  ]
+ },
+ "537": {
+  "m_Name": "Enemy - Nagash",
+  "_frameCount": 0,
+  "_firstFrames": [],
+  "_poolKeys": [
+   6211
+  ]
+ },
+ "1567": {
+  "m_Name": "Enemy - NagashLiberMortis",
+  "_frameCount": 0,
+  "_firstFrames": [],
+  "_poolKeys": [
+   6213
+  ]
+ },
+ "1553": {
+  "m_Name": "Enemy - NagashTormentedSpirit",
+  "_frameCount": 0,
+  "_firstFrames": [],
+  "_poolKeys": [
+   6212
+  ]
+ },
+ "530": {
+  "m_Name": "Enemy - PlagueMonk",
+  "_frameCount": 0,
+  "_firstFrames": [],
+  "_poolKeys": [
+   6017
+  ]
+ },
+ "1548": {
+  "m_Name": "Enemy - WarplockJezzails",
+  "_frameCount": 0,
+  "_firstFrames": [],
+  "_poolKeys": [
+   6018
+  ]
+ },
+ "529": {
+  "m_Name": "Enemy - HorizontalOnly",
+  "_frameCount": 0,
+  "_firstFrames": [],
+  "_poolKeys": [
+   5215
+  ]
+ },
+ "1557": {
+  "m_Name": "Enemy - PlagueMarineBullet",
+  "_frameCount": 0,
+  "_firstFrames": [],
+  "_poolKeys": [
+   5222
+  ]
+ },
+ "522": {
+  "m_Name": "Enemy - PlagueFurnace",
+  "_frameCount": 0,
+  "_firstFrames": [],
+  "_poolKeys": [
+   6007
+  ]
+ },
+ "1554": {
+  "m_Name": "Enemy - LoonsmashaFanatic",
+  "_frameCount": 0,
+  "_firstFrames": [],
+  "_poolKeys": [
+   6215,
+   6232,
+   6256,
+   6280,
+   6249,
+   6246,
+   6255
+  ]
+ },
+ "1929": {
+  "m_Name": "Enemy - FlamingSkull",
+  "_frameCount": 0,
+  "_firstFrames": [],
+  "_poolKeys": [
+   6169,
+   6170,
+   6171,
+   6172,
+   7110
+  ]
+ },
+ "535": {
+  "m_Name": "Enemy - Khorgorath",
+  "_frameCount": 0,
+  "_firstFrames": [],
+  "_poolKeys": [
+   6173,
+   6195
+  ]
+ },
+ "543": {
+  "m_Name": "Enemy - Skarbrand",
+  "_frameCount": 0,
+  "_firstFrames": [],
+  "_poolKeys": [
+   6174
+  ]
+ },
+ "1534": {
+  "m_Name": "Enemy - ZoanthropeVerticalMove",
+  "_frameCount": 0,
+  "_firstFrames": [],
+  "_poolKeys": [
+   5048
+  ]
+ }
+}

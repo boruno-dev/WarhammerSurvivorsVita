@@ -1,0 +1,16 @@
+# made by the build
+/build/
+/build.log
+/assets/packed/
+__pycache__/
+*.pyc
+
+# the original game's own files and full dumps of them: see docs/REPOSITORY.md
+/analysis/apk_root/
+/analysis/apkinfo/
+/analysis/il2cpp_out/
+/analysis/ar_export/
+/analysis/methods.tsv
+
+# pictures of the whole desktop with unrelated windows
+/results/sidebyside/desktop_*.png

@@ -1,0 +1,125 @@
+# objects: 14081  gameobjects: 2568  recttransforms: 2514
+
+## hit Text - Inline Header [mTerm:lang/ws_menu_unlocks]
+## path: Canvas - App > Safe Area > RestrictToMaxWidth > RestrictedWidthContainer > View - Main Menu WS - NEW > WS Layout Root - Full Screen Page > Mobile - Portrait > Buttons Grid > Unlocks Button > Text - Inline Header
+WS Layout Root - Full Screen Page an=(0,0)..(1,1) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+  Mobile - Landscape an=(0,0)..(1,1) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+    Background Container an=(0,0)..(1,1) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+      Background an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+      WSUIShadowedParticleBackground_40K an=(0,0)..(1,1) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+        PFX_40K an=(0,0)..(1,0) pos=(-1200,270) size=(-2400,1080) piv=(0.5,0.25)
+        PFX_AOS an=(0,0)..(0,1) pos=(0,0) size=(0,0) piv=(0.5,0.25)
+      CharacterBG an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+    LayoutFitter an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+      FloatingPanels an=(0,0)..(1,1) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+        Button Group - Left Group an=(0,1)..(0,1) pos=(10,0) size=(0,0) piv=(0,1)
+          AOS BG Texture an=(0,0)..(1,1) pos=(0,-2) size=(-32,-20) piv=(0.5,0.5)
+          Button - Power Ups an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(1,0)
+            Icon an=(0,0.5)..(0,0.5) pos=(20,0) size=(68,68) piv=(0,0.5)
+            Glyph BASE an=(0,1)..(0,1) pos=(135,-50) size=(40,70) piv=(0.5,0.5)
+            Text an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5) text=['Melhorias', 'lang/ws_menu_powerup']
+          Button - Unlocks an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(1,0)
+            Icon an=(0,0.5)..(0,0.5) pos=(20,0) size=(68,68) piv=(0,0.5)
+            Glyph BASE an=(0,1)..(0,1) pos=(177.5,-50) size=(40,70) piv=(0.5,0.5)
+            Text an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5) text=['Objetivos', 'lang/ws_menu_unlocks']
+            ButtonShineAnim an=(0,0)..(1,1) pos=(0,0) size=(-10,-10) piv=(0.5,0.5)
+          Button - Bestiary an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(1,0)
+            Icon an=(0,0.5)..(0,0.5) pos=(20,0) size=(68,68) piv=(0,0.5)
+            Glyph BASE an=(0,1)..(0,1) pos=(165.5,-50) size=(40,70) piv=(0.5,0.5)
+            Text an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5) text=['Bestiário', 'lang/ws_menu_bestiary']
+          Button - Collection an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(1,0)
+            Icon an=(0,0.5)..(0,0.5) pos=(20,0) size=(68,68) piv=(0,0.5)
+            Glyph BASE an=(0,1)..(0,1) pos=(245,-50) size=(40,70) piv=(0.5,0.5)
+            Text an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5) text=['Caixa de bits', 'lang/ws_menu_collections']
+          Button - Paint Pot Collection an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(1,0)
+            Icon an=(0,0.5)..(0,0.5) pos=(20,0) size=(68,68) piv=(0,0.5)
+            Glyph BASE an=(0,1)..(0,1) pos=(245,-50) size=(40,70) piv=(0.5,0.5)
+            Text an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5) text=['Potes de Tinta', 'lang/ws_menu_paint_pot_collection']
+          Button - Secrets an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(1,0)
+            Icon an=(0,0.5)..(0,0.5) pos=(20,0) size=(68,68) piv=(0,0.5)
+            Glyph BASE an=(0,1)..(0,1) pos=(215.5,-50) size=(40,70) piv=(0.5,0.5)
+            Text an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5) text=['Segredos', 'lang/ws_menu_secrets']
+          Button - Credits an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(1,0)
+            Icon an=(0,0.5)..(0,0.5) pos=(20,0) size=(68,68) piv=(0,0.5)
+            Glyph BASE an=(0,1)..(0,1) pos=(215.5,-50) size=(40,70) piv=(0.5,0.5)
+            Text an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5) text=['Créditos', 'lang/ws_menu_credits']
+        Button Group - Shop an=(1,1)..(1,1) pos=(0,-458.52) size=(1178.01,458.52) piv=(1,0)
+          Text - Title an=(0,1)..(0,1) pos=(589.005,-62.505) size=(1098.01,45.01) piv=(0.5,0.5) text='<!-Missing Translation [New content available!]-!>'
+          Image an=(0,1)..(0,1) pos=(589.005,-175.51) size=(1098.01,131) piv=(0.5,0.5)
+          Text - Description an=(0,1)..(0,1) pos=(589.005,-284.765) size=(570.01,37.51) piv=(0.5,0.5) text='<!-Missing Translation [TBD]-!>'
+          Button - Shop an=(0,1)..(0,1) pos=(800.51,-428.52) size=(423.01,100) piv=(1,0)
+            Icon an=(0,0.5)..(0,0.5) pos=(20,0) size=(68,68) piv=(0,0.5)
+            Spacer an=(0,1)..(0,1) pos=(133.748,-79) size=(207.495,0) piv=(0.5,0.5)
+            Glyph BASE an=(0,1)..(0,1) pos=(132,-50) size=(64,70) piv=(0.5,0.5)
+            Text an=(0,1)..(0,1) pos=(251.005,-50) size=(144.01,60.01) piv=(0.5,0.5) text=['Shop', '-']
+            Spacer an=(0,1)..(0,1) pos=(455.005,-79) size=(429.99,0) piv=(0.5,0.5)
+        Button Group - Start an=(1,0)..(1,0) pos=(-10,25) size=(713,0) piv=(1,0)
+          AOS BG Texture an=(0,0)..(1,1) pos=(0,0) size=(-16,-28) piv=(0.5,0.5)
+          Button - Quick Start an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(1,0)
+            Text an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5) text=['Início Rápido', 'lang/ws_menu_quick_start']
+          Button - Start an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(1,0)
+            Text an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5) text=['COMEÇAR', 'lang/ws_menu_start']
+          Decals an=(0,0)..(1,1) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+            Header an=(0,1)..(1,1) pos=(0,-14) size=(0,55) piv=(0.5,0)
+              Banner 40K an=(0,0)..(1,1) pos=(0,15) size=(0,66) piv=(0.5,0.5)
+              Banner AOS an=(0,0)..(1,1) pos=(0,30) size=(0,76) piv=(0.5,0.5)
+            Seal 1 an=(0,1)..(0,1) pos=(2,-74.522) size=(113.992,180.955) piv=(0.5,0.5)
+            Seal 2 an=(1,1)..(1,1) pos=(2,-33) size=(83.0094,110.994) piv=(0.5,0.5)
+  Mobile - Portrait an=(0,0)..(1,1) pos=(0,0) size=(-0.00927734,0.382324) piv=(0.5,0.5)
+    Background Container an=(0,0)..(1,1) pos=(0,0) size=(0.00927734,-0.382324) piv=(0.5,0.5)
+      Background an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+      WSUIShadowedParticleBackground_40K an=(0,0)..(1,1) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+        PFX_40K an=(0,0)..(0,0) pos=(-267,146) size=(-1320,1080) piv=(0.5,0.25)
+        PFX_AOS an=(0,0)..(0,0) pos=(-267,146) size=(-1320,1080) piv=(0.5,0.25)
+      CharacterBG an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+    RightGradientFullScreenContainer an=(0,0)..(1,1) pos=(0,0) size=(0.00927734,-0.382324) piv=(0.5,0.5)
+      BottomAnchor an=(0,0)..(1,0.35) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+    Buttons Grid an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+      Power Up Button an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+        Button - Powerups an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,1)
+          Glyph BASE an=(0,1)..(0,1) pos=(48.75,-75) size=(37.5,120) piv=(0.5,0.5)
+          Icon an=(0,0)..(1,1) pos=(0,0) size=(-50,-50) piv=(0.5,0.5)
+        Text - Inline Header an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5) text=['Melhorias', 'lang/ws_menu_powerup']
+      Unlocks Button an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+        Button - Unlocks an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,1)
+          Glyph BASE an=(0,1)..(0,1) pos=(48.75,-75) size=(37.5,120) piv=(0.5,0.5)
+          Icon an=(0,0)..(1,1) pos=(0,0) size=(-50,-50) piv=(0.5,0.5)
+          ButtonShineAnim an=(0,0)..(1,1) pos=(0,0) size=(-10,-10) piv=(0.5,0.5)
+        Text - Inline Header an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5) text=['Objetivos', 'lang/ws_menu_unlocks']
+      Collection Button an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+        Button - Collection an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,1)
+          Glyph BASE an=(0,1)..(0,1) pos=(48.75,-75) size=(37.5,120) piv=(0.5,0.5)
+          Icon an=(0,0)..(1,1) pos=(0,0) size=(-50,-50) piv=(0.5,0.5)
+        Text - Inline Header an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5) text=['Caixa de bits', 'lang/ws_menu_collections']
+      Bestiary Button an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+        Button - Bestiary an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,1)
+          Glyph BASE an=(0,1)..(0,1) pos=(48.75,-75) size=(37.5,120) piv=(0.5,0.5)
+          Icon an=(0,0)..(1,1) pos=(0,0) size=(-50,-50) piv=(0.5,0.5)
+        Text - Inline Header an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5) text=['Bestiário', 'lang/ws_menu_bestiary']
+      Secrets Button an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+        Button - Secrets an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,1)
+          Glyph BASE an=(0,1)..(0,1) pos=(48.75,-75) size=(37.5,120) piv=(0.5,0.5)
+          Icon an=(0,0)..(1,1) pos=(0,0) size=(-50,-50) piv=(0.5,0.5)
+        Text - Inline Header an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5) text=['Segredos', 'lang/ws_menu_secrets']
+      Paint Pots Collection Button an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+        Button - Paint Pots an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,1)
+          Glyph BASE an=(0,1)..(0,1) pos=(48.75,-75) size=(37.5,120) piv=(0.5,0.5)
+          Icon an=(0,0)..(1,1) pos=(0,0) size=(-50,-50) piv=(0.5,0.5)
+        Text - Inline Header an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5) text=['Potes de Tinta', 'lang/ws_menu_paint_pot_collection']
+      Credits Button an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+        Button - Credits an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,1)
+          Glyph BASE an=(0,1)..(0,1) pos=(48.75,-75) size=(37.5,120) piv=(0.5,0.5)
+          Icon an=(0,0)..(1,1) pos=(0,0) size=(-50,-50) piv=(0.5,0.5)
+        Text - Inline Header an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5) text=['Créditos', 'lang/ws_menu_credits']
+    Button Group - Start an=(0,1)..(0,1) pos=(1983.79,-1108.83) size=(1943.79,0) piv=(1,0)
+      AOS BG Texture an=(0,0)..(1,1) pos=(0,0) size=(-16,-28) piv=(0.5,0.5)
+      Button - Quick Start an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(1,0)
+        Text an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5) text=['Início Rápido', 'lang/ws_menu_quick_start']
+      Button - Start an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(1,0)
+        Text an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5) text=['COMEÇAR', 'lang/ws_menu_start']
+      Decals an=(0,0)..(1,1) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+        Header an=(0,1)..(1,1) pos=(0,-14) size=(0,55) piv=(0.5,0)
+          Banner 40k an=(0,0)..(1,1) pos=(0,54.675) size=(0,90.65) piv=(0.5,0.5)
+          Banner AOS an=(0,0)..(1,1) pos=(0,14.5) size=(-64,71) piv=(0.5,0.5)
+        Seal 1 an=(0,1)..(0,1) pos=(0,-69.9) size=(113.992,180.955) piv=(0.5,0.5)
+        Seal 2 an=(1,1)..(1,1) pos=(2.90002,-39.6) size=(83.0094,110.994) piv=(0.5,0.5)

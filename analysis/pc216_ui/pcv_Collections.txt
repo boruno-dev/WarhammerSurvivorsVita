@@ -1,0 +1,45 @@
+  SiloBackground [0,0 960x544] 
+   ExtendBeyondSafeArea [0,0 960x544] 
+    40k [0,0 960x544] IMG Frame_Main_BG t1 s1.00 c0.06,0.07,0.06,1.00 | ONLY[1]
+      Scanlines [0,0 960x544] IMG Frame_Main_Scanlines t2 s1.00
+      Cracks [-9,-11 480x272] IMG Frame_Main_Cracks t0 s1.40
+    AoS [0,0 960x544] ONLY[2] | IMG - t1 c0.10,0.10,0.12,1.00
+    Skulls Background [0,0 960x544] IMG Tile_Skulls t2 s1.00 c0.42,0.42,0.42,1.00
+  Desktop [0,0 960x544] 
+   PageContents [20,68 920x426] 
+       T-Collected Label [20,73 99x24] TXT 'Gesammelt:' 21 al1 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:2a281f
+       T-Collected Value [129,73 99x24] TXT '100 of 240' 21 al1 c1.00,0.87,0.00,1.00 | COL 0:ffffff 40K:fedd00 AOS:9a7600
+       T-Sealed Label [392,73 109x24] TXT 'Versiegelt:' 21 al1 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:2a281f
+       T-Sealed Value [514,73 39x24] TXT '1/60' 21 al1 c1.00,0.87,0.00,1.00 | COL 40K:fedd00 AOS:9a7600
+       Background [20,103 454x391] IMG Frame_Filled t1 s1.00
+        Mask [25,499 -10x-10] IMG UIMask t1 s0.25
+       Scrollbar Vertical [453,116 10x366] IMG Element_Scrollbar t1 s1.00
+         Handle [453,472 10x10] IMG Element_Slider t1 s1.00
+     Item Details [486,103 454x391] IMG Frame_Content_NoFill t1 s1.00
+       Decal [515,204 400x292] COL 40K:ffffff@0.05 AOS:543a21@0.15 | IMG Element_Decal_1 t0 s1.44 c1.00,1.00,1.00,0.05
+        Icon Frame [494,111 55x55] IMG Frame_Mini_Default t1 s1.00
+         Icon [502,118 40x40] IMG C_MalumCaedo_01 t0 s0.74
+         SealedStateGroup [557,111 115x25] IMG Element_Banner t1 s1.00 c1.00,0.00,0.00,1.00
+          T-Sealed State Value [577,115 75x18] TXT 'VERSIEGELT' 16 al2 c0.00,0.00,0.00,1.00
+         T-Item Name [557,136 375x27] TXT 'Item Name ' 18 al1 c0.00,1.00,0.38,1.00 | COL 0:ffffff 40K:00fe60 AOS:0050aa
+        Divider - Basic [494,171 438x3] IMG Element_Divider_DashedLine_Horizontal t2 s1.43 c0.03,0.25,0.11,1.00 | COL 40K:08421d AOS:91581f@0.50
+        T-Description [494,178 438x15] TXT 'Lorem ipsum dolor sit amet, consectetur adipiscing' 13 al1 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:2a281f
+        T-Misc Label [494,198 165x18] TXT 'Sonstige Informationen' 16 al1 c0.00,1.00,0.38,1.00 | COL 0:ffffff 40K:00ff60 AOS:14447a
+        T-Misc Value [494,220 438x15] TXT 'Lorem ipsum dolor sit amet, consectetur adipiscing' 13 al1 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:2a281f
+        Divider - Basic (1) [494,239 438x3] IMG Element_Divider_DashedLine_Horizontal t2 s1.43 c0.03,0.25,0.11,1.00 | COL 40K:08421d AOS:91581f@0.50
+       StatusEffects Group [494,247 438x0] GRID [50, 34] sp[110, 0] con1/2
+        Divider - Basic (2) [494,252 438x3] IMG Element_Divider_DashedLine_Horizontal t2 s1.43 c0.03,0.25,0.11,1.00 | COL 40K:08421d AOS:91581f@0.50
+        T-Evolutions Label [494,260 188x18] TXT 'Entwicklungsanforderungen' 16 al1 c0.00,1.00,0.38,1.00 | COL 0:ffffff 40K:00ff60 AOS:14447a
+          EncompassingFrame [494,326 0x0] IMG Frame_Armory_Sliceable t1 s1.00 c0.65,0.65,0.30,1.00 OFF
+       B-Seal [494,456 438x30] IMG Button_Dataslate_Default t1 s1.00
+        Glyph BASE [662,461 20x20] IMG Glyph_XBox_A t0 s0.16
+        Text [689,464 75x15] TXT 'Versiegeln' 16 al2 c1.00,1.00,1.00,1.00 | COL  {hover 40K:000000}
+   BottomBorderButtonRow [20,504 920x40] 
+    LeftButtons [20,512 405x30] 
+     B-Back [20,512 103x30] IMG Button_Dataslate_Destructive t1 s1.00
+      Glyph BASE [35,516 20x20] IMG Glyph_XBox_A t0 s0.16
+      Text [62,519 45x15] TXT 'Zurück' 16 al2 c1.00,1.00,1.00,1.00 | COL  {hover AOS:000000@0.00 40K:000000@0.00}
+    RightButtons [437,512 503x30] 
+     B-Unseal All [740,512 200x30] IMG Button_Dataslate_Destructive t1 s1.00
+      Glyph BASE [755,516 20x20] IMG Glyph_XBox_A t0 s0.16
+      Text [782,519 143x15] TXT 'Alle Siegel brechen' 16 al2 c1.00,1.00,1.00,1.00 | COL  {hover AOS:000000@0.00 40K:000000@0.00}

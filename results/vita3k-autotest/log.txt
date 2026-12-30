@@ -1,0 +1,27 @@
+stage banners missing=0 (fallback rects drawn for those)
+textures loaded failures=0 hero0_data=0x61200000 boss0_data=0x69e80000 ground_data=0x99c00000 bg_data=0xa2200000
+music: track app0:music_0.wav (stage 0)
+sfx ready: port=1 thread=1073745335 load_failures=0 wsfx=53 wsfx_failures=0 frames=[fire=37125 hit=3185 hurt=6998 pickup=52302 levelup=239587 boss=229720 boom=22992]
+boot autotest=1 (file=1 square=0) exit_frame=900 shot_frame=720
+collision: stage 0 grid 64x64 open=1(tiling) nwalk=0 solid_runs=25 rects=5
+stage 0: IMPERIAL BASTION (timelimit=1500s clock=1 pspd=1.35 espd=1.35 gold=1.3 hp=1 zoom=1.15 camscale=0.580 destr=0)
+reset hero=Malum Caedo weapon=Chainsword lv=1 player_level=1 hp=120 speed=162 magnet=80 pos=908,1050 open=1 roam=0
+hero death atlas hero=0 app0:real_hdeath0.raw load=0
+placed objects: 25
+paint pot Abaddon Black placed at 92,189
+ready state=11 xp_next=50
+swarm event 1: +3 Ripper Swarm at 0.1s
+swarm event 2: +2 Ripper Swarm at 0.8s
+wvfx spawn set=0 at 743,891 ang=-2.39
+wvfx spawn set=0 at 838,915 ang=-2.13
+wvfx spawn set=0 at 864,1105 ang=0.24
+LEVEL UP -> level 2, choices: Attacks LV1 | Skill LV1 | Crozius Arcanum
+autotest picking Crozius Arcanum
+choice applied: Crozius Arcanum (weapons=2 hp=114/120 might=1.00)
+wvfx spawn set=0 at 702,1135 ang=-0.51
+wvfx spawn set=0 at 783,891 ang=-1.11
+swarm event 3: +5 Ripper Swarm at 7.0s
+taking screenshot at frame 720 state=11 kills=20 level=2 hp=108 t=11s
+screenshot gfx_screenshot(ux0:data/WSURV/shot.ppm) -> 0
+DONE autotest frames=900 sim_time=14.3s kills=23 level=2 hp=104/120 enemies=4 xp=130/150 weapons=2 might=1.00 hero=Malum Caedo
+exit clean frames=900 draw_calls=164 tris=5388 frame_pool=3414060/25165824

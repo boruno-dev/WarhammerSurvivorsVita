@@ -1,0 +1,294 @@
+{
+ "floor": [
+  {
+   "name": "TileMap_40K_Desert_1_61",
+   "rect": {
+    "x": 1.0,
+    "y": 445.0,
+    "width": 32.0,
+    "height": 32.0
+   }
+  },
+  {
+   "name": "TileMap_40K_Desert_1_304",
+   "rect": {
+    "x": 103.0,
+    "y": 309.0,
+    "width": 32.0,
+    "height": 32.0
+   }
+  },
+  {
+   "name": "TileMap_40K_Desert_1_260",
+   "rect": {
+    "x": 647.0,
+    "y": 343.0,
+    "width": 32.0,
+    "height": 32.0
+   }
+  },
+  {
+   "name": "TileMap_40K_Desert_1_364",
+   "rect": {
+    "x": 103.0,
+    "y": 275.0,
+    "width": 32.0,
+    "height": 32.0
+   }
+  },
+  {
+   "name": "TileMap_40K_Desert_1_199",
+   "rect": {
+    "x": 613.0,
+    "y": 377.0,
+    "width": 32.0,
+    "height": 32.0
+   }
+  },
+  {
+   "name": "TileMap_40K_Desert_1_257",
+   "rect": {
+    "x": 545.0,
+    "y": 343.0,
+    "width": 32.0,
+    "height": 32.0
+   }
+  },
+  {
+   "name": "TileMap_40K_Desert_1_3",
+   "rect": {
+    "x": 69.0,
+    "y": 479.0,
+    "width": 32.0,
+    "height": 32.0
+   }
+  },
+  {
+   "name": "TileMap_40K_Desert_1_123",
+   "rect": {
+    "x": 69.0,
+    "y": 411.0,
+    "width": 32.0,
+    "height": 32.0
+   }
+  },
+  {
+   "name": "TileMap_40K_Desert_1_316",
+   "rect": {
+    "x": 511.0,
+    "y": 309.0,
+    "width": 32.0,
+    "height": 32.0
+   }
+  },
+  {
+   "name": "TileMap_40K_Desert_1_5",
+   "rect": {
+    "x": 137.0,
+    "y": 479.0,
+    "width": 32.0,
+    "height": 32.0
+   }
+  },
+  {
+   "name": "TileMap_40K_Desert_1_64",
+   "rect": {
+    "x": 103.0,
+    "y": 445.0,
+    "width": 32.0,
+    "height": 32.0
+   }
+  },
+  {
+   "name": "TileMap_40K_Desert_1_2",
+   "rect": {
+    "x": 35.0,
+    "y": 479.0,
+    "width": 32.0,
+    "height": 32.0
+   }
+  },
+  {
+   "name": "TileMap_40K_Desert_1_198",
+   "rect": {
+    "x": 579.0,
+    "y": 377.0,
+    "width": 32.0,
+    "height": 32.0
+   }
+  },
+  {
+   "name": "TileMap_40K_Desert_1_259",
+   "rect": {
+    "x": 613.0,
+    "y": 343.0,
+    "width": 32.0,
+    "height": 32.0
+   }
+  },
+  {
+   "name": "TileMap_40K_Desert_1_63",
+   "rect": {
+    "x": 69.0,
+    "y": 445.0,
+    "width": 32.0,
+    "height": 32.0
+   }
+  },
+  {
+   "name": "TileMap_40K_Desert_1_122",
+   "rect": {
+    "x": 35.0,
+    "y": 411.0,
+    "width": 32.0,
+    "height": 32.0
+   }
+  },
+  {
+   "name": "TileMap_40K_Desert_1_79",
+   "rect": {
+    "x": 613.0,
+    "y": 445.0,
+    "width": 32.0,
+    "height": 32.0
+   }
+  },
+  {
+   "name": "TileMap_40K_Desert_1_124",
+   "rect": {
+    "x": 103.0,
+    "y": 411.0,
+    "width": 32.0,
+    "height": 32.0
+   }
+  },
+  {
+   "name": "TileMap_40K_Desert_1_258",
+   "rect": {
+    "x": 579.0,
+    "y": 343.0,
+    "width": 32.0,
+    "height": 32.0
+   }
+  },
+  {
+   "name": "TileMap_40K_Desert_1_197",
+   "rect": {
+    "x": 545.0,
+    "y": 377.0,
+    "width": 32.0,
+    "height": 32.0
+   }
+  },
+  {
+   "name": "TileMap_40K_Desert_1_125",
+   "rect": {
+    "x": 137.0,
+    "y": 411.0,
+    "width": 32.0,
+    "height": 32.0
+   }
+  },
+  {
+   "name": "TileMap_40K_Desert_1_4",
+   "rect": {
+    "x": 103.0,
+    "y": 479.0,
+    "width": 32.0,
+    "height": 32.0
+   }
+  },
+  {
+   "name": "TileMap_40K_Desert_1_74",
+   "rect": {
+    "x": 443.0,
+    "y": 445.0,
+    "width": 32.0,
+    "height": 32.0
+   }
+  },
+  {
+   "name": "TileMap_40K_Desert_1_256",
+   "rect": {
+    "x": 511.0,
+    "y": 343.0,
+    "width": 32.0,
+    "height": 32.0
+   }
+  }
+ ],
+ "props": [
+  {
+   "name": "TileMap_40K_Desert_1_16",
+   "rect": {
+    "x": 511.0,
+    "y": 479.0,
+    "width": 32.0,
+    "height": 32.0
+   }
+  },
+  {
+   "name": "TileMap_40K_Desert_1_673",
+   "rect": {
+    "x": 409.0,
+    "y": 105.0,
+    "width": 32.0,
+    "height": 32.0
+   }
+  },
+  {
+   "name": "TileMap_40K_Desert_1_147",
+   "rect": {
+    "x": 885.0,
+    "y": 411.0,
+    "width": 32.0,
+    "height": 32.0
+   }
+  },
+  {
+   "name": "TileMap_40K_Desert_1_204",
+   "rect": {
+    "x": 783.0,
+    "y": 377.0,
+    "width": 32.0,
+    "height": 32.0
+   }
+  },
+  {
+   "name": "TileMap_40K_Desert_1_384",
+   "rect": {
+    "x": 783.0,
+    "y": 275.0,
+    "width": 32.0,
+    "height": 32.0
+   }
+  },
+  {
+   "name": "TileMap_40K_Desert_1_150",
+   "rect": {
+    "x": 987.0,
+    "y": 411.0,
+    "width": 32.0,
+    "height": 32.0
+   }
+  },
+  {
+   "name": "TileMap_40K_Desert_1_739",
+   "rect": {
+    "x": 613.0,
+    "y": 71.0,
+    "width": 32.0,
+    "height": 32.0
+   }
+  },
+  {
+   "name": "TileMap_40K_Desert_1_319",
+   "rect": {
+    "x": 613.0,
+    "y": 309.0,
+    "width": 32.0,
+    "height": 32.0
+   }
+  }
+ ]
+}

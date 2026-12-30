@@ -1,0 +1,18 @@
+ WS - Credits Content [0,0 960x544] 
+   SiloBackground [0,0 960x544] 
+    ExtendBeyondSafeArea [0,0 960x544] 
+     40k [0,0 960x544] IMG Frame_Main_BG t1 s1.00 c0.06,0.07,0.06,1.00 | ONLY[1]
+       Scanlines [0,0 960x544] IMG Frame_Main_Scanlines t2 s1.00
+       Cracks [-9,-11 480x272] IMG Frame_Main_Cracks t0 s1.40
+     AoS [0,0 960x544] ONLY[2] | IMG - t1 c0.10,0.10,0.12,1.00
+     Skulls Background [0,0 960x544] IMG Tile_Skulls t2 s1.00 c0.42,0.42,0.42,1.00
+    AoS Within Safe Area [0,0 960x544] IMG Frame_Main_BG t1 s1.00 | ONLY[2]
+     BGTexture [0,0 960x544] IMG Frame_Main_BGTexture t0 s2.00
+      Astral Map [0,0 960x544] IMG Decal_AstralMap t0 s1.38 c1.00,1.00,1.00,0.05
+   Desktop [0,0 960x544] 
+    PageContents [20,0 920x504] 
+      Viewport [20,0 912x504] IMG UIMask t1 s0.25
+    BottomBorderButtonRow [20,504 920x40] 
+      B-Back [20,512 88x30] IMG Button_Dataslate_Destructive t1 s1.00
+       Glyph BASE [35,516 20x20] IMG Glyph_XBox_A t0 s0.16
+       Text [62,519 30x15] TXT 'Back' 16 al2 c1.00,1.00,1.00,1.00 | COL  {hover AOS:000000@0.00 40K:000000@0.00}

@@ -1,0 +1,656 @@
+{
+ "WS_40K_NARTHECIUM": [
+  {
+   "level": 1,
+   "sortOrderInMenu": 160,
+   "placeholder": true,
+   "sealable": true,
+   "hidden": false,
+   "bulletType": "WS_40K_NARTHECIUM",
+   "name": "Narthecium",
+   "description": "Restores Wounds based on Skill and Toughness.",
+   "tips": "",
+   "texture": "40K_Items_Broncos",
+   "frameName": "W_Narthecium.png",
+   "hitVfx": "None",
+   "isUnlocked": false,
+   "poolLimit": 120,
+   "rarity": 100,
+   "interval": 50000,
+   "repeatInterval": 0,
+   "duration": 1500,
+   "power": 1,
+   "area": 1,
+   "speed": 1,
+   "amount": 1,
+   "customValue1": 1,
+   "hitsWalls": false,
+   "knockback": 0,
+   "evoSynergy": [
+    "WS_SUSTAIN"
+   ],
+   "evoInto": "WS_40K_VIVISPECTRUM",
+   "silos": [
+    "WH_40K"
+   ],
+   "damageType": "HEALING",
+   "statusEffects": [
+    "HEALING"
+   ],
+   "factionKeywords": [],
+   "keywords": [
+    "APOTHECARY"
+   ]
+  },
+  {
+   "customValue1": 1
+  },
+  {
+   "duration": 250
+  },
+  {
+   "interval": -2000
+  },
+  {
+   "customValue1": 1
+  },
+  {
+   "interval": -2000,
+   "customDesc": 5
+  },
+  {
+   "interval": -2000
+  },
+  {
+   "customValue1": 2,
+   "addEvolvedWeapon": "WS_40K_VIVISPECTRUM"
+  }
+ ],
+ "WS_40K_NARTHECIUM_HEAL_EXPLOSION": [
+  {
+   "placeholder": true,
+   "sortOrderInMenu": 161,
+   "level": 1,
+   "bulletType": "WS_40K_NARTHECIUM_HEAL_EXPLOSION",
+   "frameName": "Pickup_Frag_Grenade",
+   "texture": "40K_Items",
+   "hidden": true,
+   "alwaysHidden": true,
+   "isUnlocked": false,
+   "isSpecialOnly": true,
+   "rarity": 50,
+   "poolLimit": 10,
+   "description": "",
+   "silos": [
+    "WH_40K"
+   ]
+  }
+ ],
+ "WS_40K_VIVISPECTRUM": [
+  {
+   "isUnlocked": false,
+   "sortOrderInMenu": 162,
+   "level": 1,
+   "sealable": true,
+   "bulletType": "WS_40K_VIVISPECTRUM",
+   "price": 400,
+   "name": "Vivispectrum",
+   "description": "",
+   "tips": "",
+   "texture": "40K_Items_Broncos",
+   "frameName": "W_Vivispectrum.png",
+   "hitVFX": "None",
+   "poolLimit": 20,
+   "amount": 3,
+   "interval": 4000,
+   "repeatInterval": 750,
+   "duration": 2000,
+   "isGiftEvo": true,
+   "isEvolution": true,
+   "rarity": 50,
+   "hitsWalls": false,
+   "evolvesFrom": [
+    "WS_40K_NARTHECIUM"
+   ],
+   "requires": [
+    "WS_SUSTAIN"
+   ],
+   "damageType": "HEALING",
+   "silos": [
+    "WH_40K"
+   ],
+   "keywords": [
+    "APOTHECARY"
+   ]
+  }
+ ],
+ "WS_40K_CONDEMNOR_BOLTGUN": [
+  {
+   "isUnlocked": false,
+   "sortOrderInMenu": 163,
+   "level": 1,
+   "sealable": true,
+   "bulletType": "WS_40K_CONDEMNOR_BOLTGUN",
+   "price": 400,
+   "name": "Condemnor Boltgun",
+   "description": "",
+   "tips": "",
+   "texture": "40K_Items_Broncos",
+   "frameName": "W_Condemnor.png",
+   "hitVFX": "Fire",
+   "evoSynergy": [
+    "WS_AURA"
+   ],
+   "evoInto": "WS_40K_VORTEX_GRENADE",
+   "preferredCharacter": "WS_40K_INQUISITOR_GREYFAX",
+   "poolLimit": 100,
+   "rarity": 50,
+   "interval": 1200,
+   "repeatInterval": 300,
+   "hitBoxDelay": 1000,
+   "power": 0.5,
+   "area": 1,
+   "speed": 1,
+   "amount": 1,
+   "duration": 1500,
+   "chance": 0.01,
+   "critChance": 0.15,
+   "critMul": 2,
+   "canCrit": true,
+   "hitsWalls": false,
+   "silos": [
+    "WH_40K"
+   ],
+   "factionKeywords": [
+    "IMPERIUM"
+   ],
+   "keywords": [
+    "CROSSBOW_USER"
+   ],
+   "statusEffects": [
+    "BURNING"
+   ]
+  },
+  {
+   "duration": 250
+  },
+  {
+   "power": 0.5
+  },
+  {
+   "area": 0.2
+  },
+  {
+   "amount": 1,
+   "duration": 250
+  },
+  {
+   "power": 0.5
+  },
+  {
+   "area": 0.2
+  },
+  {
+   "critChance": 0.25,
+   "addEvolvedWeapon": "WS_40K_VORTEX_GRENADE"
+  }
+ ],
+ "WS_40K_VORTEX_GRENADE": [
+  {
+   "level": 1,
+   "sortOrderInMenu": 164,
+   "bulletType": "WS_40K_VORTEX_GRENADE",
+   "price": 200,
+   "name": "Vortex Grenade",
+   "description": "",
+   "tips": "",
+   "texture": "40K_Items_Broncos",
+   "frameName": "W_VortexGrenade.png",
+   "isEvolution": true,
+   "isGiftEvo": true,
+   "evolvesFrom": [
+    "WS_40K_CONDEMNOR_BOLTGUN"
+   ],
+   "requires": [
+    "WS_AURA"
+   ],
+   "damageType": "WARP",
+   "hitVfx": "Warp",
+   "isUnlocked": false,
+   "poolLimit": 25,
+   "rarity": 80,
+   "interval": 20000,
+   "repeatInterval": 50,
+   "power": 3,
+   "area": 1,
+   "speed": 1,
+   "amount": 1,
+   "duration": 5000,
+   "hitBoxDelay": 500,
+   "silos": [
+    "WH_40K"
+   ],
+   "factionKeywords": [],
+   "keywords": [
+    "INQUISITOR"
+   ]
+  }
+ ],
+ "WS_40K_VORTEX_GRENADE_VORTEX": [
+  {
+   "level": 1,
+   "sortOrderInMenu": 165,
+   "bulletType": "WS_40K_VORTEX_GRENADE_VORTEX",
+   "name": "Vortex",
+   "description": "",
+   "tips": "",
+   "texture": "items",
+   "frameName": "dummyFire.png",
+   "hidden": true,
+   "alwaysHidden": true,
+   "isUnlocked": false,
+   "isSpecialOnly": true,
+   "poolLimit": 100,
+   "rarity": 0.5,
+   "area": 1,
+   "speed": 1,
+   "amount": 1,
+   "duration": 5000,
+   "hitboxDelay": 500,
+   "hitsWalls": false,
+   "damageType": "WARP",
+   "hitVfx": "Warp",
+   "silos": [
+    "WH_40K"
+   ]
+  }
+ ],
+ "WS_40K_PSYOCULUM": [
+  {
+   "level": 1,
+   "bulletType": "WS_40K_PSYOCULUM",
+   "name": "Psyoculum",
+   "description": "",
+   "tips": "",
+   "texture": "40K_Items_Broncos",
+   "frameName": "W_Psyoculum.png",
+   "hidden": true,
+   "alwaysHidden": true,
+   "isUnlocked": false,
+   "isSpecialOnly": true,
+   "poolLimit": 100,
+   "rarity": 0.5,
+   "area": 3,
+   "speed": 1,
+   "amount": 1,
+   "power": 5,
+   "duration": 5000,
+   "hitsWalls": false,
+   "silos": [
+    "WH_40K"
+   ]
+  }
+ ],
+ "WS_AOS_BATTLE_HORN": [
+  {
+   "level": 1,
+   "sortOrderInMenu": 166,
+   "sealable": true,
+   "bulletType": "WS_AOS_BATTLE_HORN",
+   "hitVfx": "Sonic",
+   "price": 200,
+   "name": "Battle Horn",
+   "description": "Fires growing pulses of sound in the faced direction.",
+   "texture": "AOS_Items_Broncos",
+   "frameName": "W_BattleHorn.png",
+   "isUnlocked": false,
+   "hidden": false,
+   "poolLimit": 100,
+   "rarity": 50,
+   "interval": 3500,
+   "repeatInterval": 1500,
+   "power": 0.2,
+   "area": 1.5,
+   "speed": 1,
+   "amount": 1,
+   "hitsWalls": false,
+   "critChance": 0,
+   "chance": 0.3,
+   "critMul": 1,
+   "knockback": 8,
+   "duration": 900,
+   "damageType": "SONIC",
+   "penetrating": 40,
+   "placeholder": true,
+   "isMelee": false,
+   "evoInto": "WS_AOS_BANNER_OF_APOTHEOSIS",
+   "evoSynergy": [
+    "WS_TOUGHNESS"
+   ],
+   "statusEffects": [
+    "STUNNED"
+   ],
+   "silos": [
+    "WH_AOS"
+   ],
+   "factionKeywords": [
+    "ORDER"
+   ],
+   "keywords": []
+  },
+  {
+   "penetrating": 1,
+   "area": 0.2
+  },
+  {
+   "amount": 1,
+   "duration": 400
+  },
+  {
+   "power": 1
+  },
+  {
+   "penetrating": 1,
+   "interval": -500
+  },
+  {
+   "amount": 1,
+   "duration": 400
+  },
+  {
+   "power": 0.5,
+   "area": 0.2
+  },
+  {
+   "duration": 400,
+   "interval": -500,
+   "addEvolvedWeapon": "WS_AOS_BANNER_OF_APOTHEOSIS"
+  }
+ ],
+ "WS_AOS_BANNER_OF_APOTHEOSIS": [
+  {
+   "level": 1,
+   "sortOrderInMenu": 167,
+   "sealable": true,
+   "bulletType": "WS_AOS_BANNER_OF_APOTHEOSIS",
+   "price": 800,
+   "name": "Banner of Apotheosis",
+   "description": "Description Placeholder",
+   "tips": "",
+   "texture": "AOS_Items_Broncos",
+   "frameName": "W_BannerOfApotheosis.png",
+   "isUnlocked": false,
+   "isEvolution": true,
+   "isGiftEvo": true,
+   "evolvesFrom": [
+    "WS_AOS_BATTLE_HORN"
+   ],
+   "poolLimit": 50,
+   "rarity": 70,
+   "interval": 15000,
+   "duration": 7000,
+   "hitBoxDelay": 1000,
+   "repeatInterval": 1300,
+   "power": 1,
+   "area": 1,
+   "speed": 1,
+   "amount": 1,
+   "knockback": 0,
+   "damageType": "HEALING",
+   "hitsWalls": false,
+   "statusEffects": [
+    "HEALING",
+    "VULNERABLE"
+   ],
+   "requires": [
+    "WS_TOUGHNESS"
+   ],
+   "silos": [
+    "WH_AOS"
+   ],
+   "factionKeywords": [
+    "STORMCAST_ETERNALS"
+   ],
+   "keywords": []
+  }
+ ],
+ "WS_AOS_HEARTSEEKER_BOW": [
+  {
+   "level": 1,
+   "sortOrderInMenu": 168,
+   "sealable": true,
+   "bulletType": "WS_AOS_HEARTSEEKER_BOW",
+   "price": 0,
+   "name": "Heartseeker Bow",
+   "description": "PLACEHOLDER",
+   "texture": "AOS_Items_Broncos",
+   "frameName": "W_HeartseekerBow.png",
+   "isUnlocked": false,
+   "poolLimit": 20,
+   "rarity": 20,
+   "interval": 1300,
+   "repeatInterval": 250,
+   "duration": 3500,
+   "penetrating": 7,
+   "power": 1.5,
+   "area": 1,
+   "speed": 2,
+   "amount": 1,
+   "chance": 0,
+   "critChance": 0.1,
+   "critMul": 2,
+   "hitsWalls": false,
+   "evoInto": "WS_AOS_BLOOD_ARROWS",
+   "evoSynergy": [
+    "WS_SKILL"
+   ],
+   "statusEffects": [
+    "BLEEDING"
+   ],
+   "silos": [
+    "WH_AOS"
+   ],
+   "factionKeywords": [
+    "DAUGHTERS_OF_KHAINE"
+   ],
+   "preferredCharacter": "WS_AOS_KYRAE"
+  },
+  {
+   "power": 1,
+   "duration": 1000
+  },
+  {
+   "interval": -250
+  },
+  {
+   "power": 1,
+   "duration": 1000
+  },
+  {
+   "critChance": 0.2
+  },
+  {
+   "power": 1,
+   "duration": 1000
+  },
+  {
+   "interval": -250
+  },
+  {
+   "power": 2,
+   "addEvolvedWeapon": "WS_AOS_BLOOD_ARROWS"
+  }
+ ],
+ "WS_AOS_HEARTSEEKER_BOW_HEAVY": [
+  {
+   "level": 1,
+   "sortOrderInMenu": 169,
+   "bulletType": "WS_AOS_HEARTSEEKER_BOW_HEAVY",
+   "price": 0,
+   "name": "Heartseeker Bow Heavy",
+   "description": "PLACEHOLDER",
+   "texture": "AOS_Items",
+   "frameName": "W_GhostOfRhea.png",
+   "isUnlocked": false,
+   "poolLimit": 20,
+   "rarity": 20,
+   "area": 1,
+   "speed": 3,
+   "amount": 1,
+   "penetrating": 50,
+   "isSpecialOnly": true,
+   "alwaysHidden": true,
+   "hidden": true,
+   "chance": 0,
+   "hitsWalls": false,
+   "silos": [
+    "WH_AOS"
+   ],
+   "factionKeywords": []
+  }
+ ],
+ "WS_AOS_BLOOD_ARROWS": [
+  {
+   "level": 1,
+   "sortOrderInMenu": 170,
+   "bulletType": "WS_AOS_BLOOD_ARROWS",
+   "price": 0,
+   "name": "Blood Arrows",
+   "description": "PLACEHOLDER",
+   "texture": "AOS_Items_Broncos",
+   "frameName": "W_BloodArrows",
+   "isEvolution": true,
+   "isGiftEvo": true,
+   "isUnlocked": false,
+   "evolvesFrom": [
+    "WS_AOS_HEARTSEEKER_BOW"
+   ],
+   "requires": [
+    "WS_SKILL"
+   ],
+   "poolLimit": 100,
+   "rarity": 50,
+   "interval": 10000,
+   "repeatInterval": 0,
+   "power": 2,
+   "area": 1,
+   "speed": 1,
+   "amount": 60,
+   "duration": 100,
+   "chance": 0,
+   "hitsWalls": false,
+   "silos": [
+    "WH_AOS"
+   ],
+   "factionKeywords": [
+    "DAUGHTERS_OF_KHAINE"
+   ],
+   "statusEffects": [
+    "BLEEDING"
+   ]
+  }
+ ],
+ "WS_AOS_WAR_IRON": [
+  {
+   "level": 1,
+   "sortOrderInMenu": 171,
+   "sealable": true,
+   "bulletType": "WS_AOS_WAR_IRON",
+   "name": "Runic War Iron",
+   "description": "Whirling vertical War Irons and runes.",
+   "tips": "",
+   "texture": "AOS_Items_Broncos",
+   "frameName": "W_WarIron.png",
+   "hidden": true,
+   "isUnlocked": false,
+   "poolLimit": 100,
+   "rarity": 50,
+   "interval": 4800,
+   "repeatInterval": 300,
+   "power": 1,
+   "secondaryPower": 1,
+   "area": 0.7,
+   "speed": 0.8,
+   "amount": 2,
+   "hitBoxDelay": 1000,
+   "hitsWalls": false,
+   "evoSynergy": [
+    "WS_SUSTAIN"
+   ],
+   "evoInto": "WS_AOS_RUNIC_POWER",
+   "duration": 500,
+   "silos": [
+    "WH_AOS"
+   ],
+   "factionKeywords": [
+    "FYRESLAYERS"
+   ]
+  },
+  {
+   "power": 2
+  },
+  {
+   "area": 0.2,
+   "amount": 1
+  },
+  {
+   "duration": 750,
+   "interval": -500
+  },
+  {
+   "area": 0.2,
+   "amount": 1
+  },
+  {
+   "power": 2
+  },
+  {
+   "area": 0.2,
+   "amount": 1
+  },
+  {
+   "power": 2,
+   "interval": -1000,
+   "addEvolvedWeapon": "WS_AOS_RUNIC_POWER"
+  }
+ ],
+ "WS_AOS_RUNIC_POWER": [
+  {
+   "level": 1,
+   "sortOrderInMenu": 172,
+   "sealable": true,
+   "bulletType": "WS_AOS_RUNIC_POWER",
+   "price": 200,
+   "name": "Runic Power",
+   "description": "PLACEHOLDER",
+   "tips": "",
+   "texture": "AOS_Items_Broncos",
+   "frameName": "W_RunicPower.png",
+   "isUnlocked": false,
+   "isEvolution": true,
+   "poolLimit": 120,
+   "rarity": 80,
+   "interval": 4500,
+   "repeatInterval": 0,
+   "power": 1.5,
+   "secondaryPower": 2,
+   "area": 1,
+   "speed": 1,
+   "amount": 2,
+   "duration": 1000,
+   "hitBoxDelay": 500,
+   "evolvesFrom": [
+    "WS_AOS_WAR_IRON"
+   ],
+   "requires": [
+    "WS_SUSTAIN"
+   ],
+   "silos": [
+    "WH_AOS"
+   ],
+   "factionKeywords": [
+    "FYRESLAYERS"
+   ]
+  }
+ ]
+}

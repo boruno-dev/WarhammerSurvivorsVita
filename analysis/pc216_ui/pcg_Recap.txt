@@ -1,0 +1,48 @@
+ Panel [135,24 692x436] s1.11 IMG Frame_Main_Container t1 s0.83
+  Title [150,41 662x34] TXT 'Results' 17~6 al2 c1.00,1.00,1.00,1.00
+  Content [156,75 648x280] 
+   Left [156,75 324x280] 
+    MapTitle [147,75 340x17] TXT 'Mad Forest - Normal - Gold x1' 10~6 al2 c1.00,0.90,0.00,1.00
+    GeneralStats [159,98 311x76] 
+     Survived [159,100 192x17] TXT 'Survived:' 9~6 al1 c1.00,1.00,1.00,1.00
+      Value [357,100 111x17] TXT '7.08' 9~6 al4 c1.00,1.00,1.00,1.00
+     Coins Earned [159,119 192x17] TXT 'Coins earned:' 9~6 al1 c1.00,1.00,1.00,1.00
+      Value [267,119 200x17] TXT '100' 9~6 al4 c1.00,1.00,1.00,1.00
+     Level Reached [159,138 192x17] TXT 'Level reached:' 9~6 al1 c1.00,1.00,1.00,1.00
+      Value [357,138 111x17] TXT '100' 9~6 al4 c1.00,1.00,1.00,1.00
+     EnemiesDefeated [159,157 192x17] TXT 'Enemies defeated:' 9~6 al1 c1.00,1.00,1.00,1.00
+      Value [357,157 111x17] TXT '100' 9~6 al4 c1.00,1.00,1.00,1.00
+    WeaponStats [159,197 310x249] 
+     WeaponNameTitle [161,183 105x15] TXT 'Weapon' 9~6 al1 c0.91,0.83,0.05,1.00
+     LV Title [271,183 24x15] TXT 'LV' 9~6 al1 c0.91,0.83,0.05,1.00
+     DamageTitle [296,183 55x15] TXT 'Damage' 9~6 al2 c0.91,0.83,0.05,1.00
+     TimeTitle [368,183 55x15] TXT 'Time' 9~6 al1 c0.91,0.83,0.05,1.00
+     DPSTItle [442,183 35x15] TXT 'DPS' 9~6 al1 c0.91,0.83,0.05,1.00
+     ScrollViewWithSlider2 [144,197 340x249] IMG Background t1 s0.25 c1.00,1.00,1.00,0.39 OFF
+       Background [470,207 5x229] IMG Background t1 s0.25 c0.17,0.19,0.33,1.00
+        Fill [470,431 0x5] IMG UISprite t1 s0.25 OFF
+        Handle [467,427 3x8] IMG menu_slider_button_strip3 t0 s0.41
+      Viewport [144,446 0x0] IMG UIMask t1 s0.25
+      Scrollbar Vertical [484,197 0x250] IMG Background t1 s0.25 OFF
+        Handle [484,437 10x10] IMG UISprite t1 s0.25 OFF
+    Image - Middle Break [480,91 1x249] IMG - t0 c1.00,1.00,1.00,0.47
+   Right [487,75 324x280] 
+    CharacterName [622,91 55x10] TXT 'Yatta Cavallo' 9~6 al2 c1.00,0.90,0.00,1.00
+     CharaterIcon [592,82 24x30] IMG - t0
+      ArrowLeft [557,85 24x22] s-1.00 IMG arrow_01 t0 s1.50
+      ArrowRight [693,85 24x22] IMG arrow_01 t0 s1.50
+    Panel [487,128 324x37] 
+     WeaponsContainer [649,128 0x0] GRID [20, 30] sp[0, 0] con0/2
+     Stats (PowerUps) [649,144 0x-5] GRID [19, 32] sp[3, 5] con0/2
+     Drops [649,155 0x-5] IMG - t0 c0.00,0.00,0.00,0.20 | GRID [19, 32] sp[3, 5] con0/2
+     Arcanas [649,165 0x0] GRID [20, 30] sp[0, 0] con0/2
+    Eggs [792,34 23x50] 
+     EggCount [792,59 6x0] TXT '11' 9~6 al2 c1.00,1.00,1.00,1.00
+     Image [800,52 15x15] IMG - t0
+  MobileContainer_Page1 [147,81 667x367] 
+ ButtonContainer [396,476 167x58] 
+  DoneButton [396,478 167x53] IMG Button_Large_Blue_Up t1 s2.50
+   Text (TMP) [423,486 115x25] TXT 'DONE' 18~6 al2 c1.00,1.00,1.00,1.00
+ TweenOrigin [644,47 50x50] 
+ CoinEmitter [0,0 960x0] 
+ CoinEmitter [0,0 960x0] 

@@ -1,0 +1,32 @@
+{
+	"m_AssemblyName": "VampireSurvivors.Runtime",
+	"m_ClassName": "CharacterStageData",
+	"m_CorrespondingSourceObject": { "m_FileID": 0, "m_PathID": 0 },
+	"m_DefaultReferences": {},
+	"m_ExecutionOrder": 0,
+	"m_HideFlags": 0,
+	"m_Icon": { "m_FileID": 0, "m_PathID": 0 },
+	"m_Name": "CharacterStageData",
+	"m_Namespace": "VampireSurvivors.Data.Props",
+	"m_PrefabAsset": { "m_FileID": 0, "m_PathID": 0 },
+	"m_PrefabInstance": { "m_FileID": 0, "m_PathID": 0 },
+	"m_PropertiesHash": {
+		"m_Bytes__0": 0,
+		"m_Bytes__1": 0,
+		"m_Bytes__2": 0,
+		"m_Bytes__3": 0,
+		"m_Bytes__4": 0,
+		"m_Bytes__5": 0,
+		"m_Bytes__6": 0,
+		"m_Bytes__7": 0,
+		"m_Bytes__8": 0,
+		"m_Bytes__9": 0,
+		"m_Bytes_10": 0,
+		"m_Bytes_11": 0,
+		"m_Bytes_12": 0,
+		"m_Bytes_13": 0,
+		"m_Bytes_14": 0,
+		"m_Bytes_15": 0
+	},
+	"m_Type": 0
+}

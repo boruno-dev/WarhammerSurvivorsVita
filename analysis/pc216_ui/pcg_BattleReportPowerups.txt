@@ -1,0 +1,63 @@
+View - Battle Report Power [0,0 960x544] IMG - t0 c0.01,0.02,0.01,1.00 OFF
+  Background [0,0 960x544] 
+   Background [0,0 960x544] 
+    TiledSkullBackground [0,0 960x544] IMG Tile_Skulls t2 s1.00
+    ShadowedBackground [0,0 960x544] IMG white t0 s240.00 | COL 40K:691300 AOS:004669
+    PFX_40K [0,509 960x50] ONLY[1]
+    PFX_AOS [0,509 960x50] ONLY[2]
+  Desktop [0,0 960x544] 
+   PageContents [20,68 920x426] 
+    PageFrame - Fixed Size [20,68 920x426] IMG Frame_Mini_Winged t1 s1.00
+     AOS BG Texture [28,74 904x416] ONLY[2] | IMG Frame_Main_BGTexture t0 s1.88
+      PowerUpsScrollListPanel [32,88 525x394] IMG Background t1 s0.25 c1.00,1.00,1.00,0.39 OFF
+        Background [32,88 525x394] ONLY[2] | IMG Frame_Filled t1 s1.00
+         Mask [38,486 -10x-10] IMG UIMask t1 s0.25
+          Content [38,482 -10x22] GRID [121, 150] sp[2, 2] con1/4
+        Scrollbar Vertical [536,100 10x369] IMG Element_Scrollbar t1 s1.00
+          Handle [536,459 10x10] IMG Element_Slider t1 s1.00
+        Decal [566,318 355x164] IMG Element_Decal_1 t0 s1.09 c1.00,1.00,1.00,0.15 | COL AOS:2e2926@0.05
+        Panel - Vertical [562,88 362x394] IMG Background t1 s0.25 c1.00,1.00,1.00,0.39 OFF
+          IconFrame [708,95 72x72] IMG Frame_Mini_Default t0 s1.45
+           Icon [718,105 52x52] IMG Passive_Strength t0 s3.28
+          T-Power Up Name [562,190 193x21] TXT 'Power Up Name' 18 al1 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:2a281f
+           ActiveStatus [770,189 85x23] COL 40K:00fe60 AOS:0050aa {default 40K:00fe60 AOS:0050aa} {inactive 40K:fe0000 AOS:fe0000} | IMG Element_Banner t1 s1.00 c0.00,1.00,0.38,1.00
+            T-Statistics [790,191 45x18] TXT 'Active' 16 al2 c0.00,0.00,0.00,1.00 | COL 0:ffffff 40K:000000 AOS:ffffff
+           Glyph BASE [866,183 20x35] IMG Glyph_XBox_A t0 s0.16
+            Checkbox [890,184 32x32] COL 0:ffffff 40K:00ff60 AOS:ffb12c | IMG Input_Checkbox_Default t0 s1.00 c0.00,1.00,0.38,1.00
+             Checkmark [898,192 16x16] COL 0:ffffff 40K:00ff60 AOS:ffb12c | IMG Input_Checkbox_Tick_20 t0 s0.80 c0.00,1.00,0.38,1.00
+         T-Description [562,234 362x37] TXT 'Lorem ipsum dolor sit amet, consectetur adipiscing' 16 al2 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:2a281f
+         T-Bonus Ranks Description [562,283 362x18] TXT 'Bonus Ranks affect all Universes.' 16 al2 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:2a281f
+         Divider - Horizontal Long [562,315 362x6] COL 40K:ebefda AOS:91581f | IMG Element_Divider_HorizontalLong t0 s1.12
+           B-Prev Rank [562,334 30x30] IMG Button_Dataslate_Default t1 s1.00
+            Text [574,340 8x18] TXT '-' 16 al2 c1.00,1.00,1.00,1.00 | COL  {hover 40K:000000}
+           Glyph BASE [568,369 20x20] IMG Glyph_XBox_A t0 s0.54
+           RankPips [600,339 288x21] GRID [21, 21] sp[5, 5] con1/10
+            UpgradeSlot [616,339 21x21] IMG Element_LevelPip_Empty t0 s1.31 c0.00,1.00,0.38,1.00 | COL 40K:00ff60 AOS:0050aa {default 40K:00ff60 AOS:f4bf46} {banished 40K:b90706 AOS:b90706} {max 40K:ffdd00 AOS:3895ff} {inactive 40K:097130 AOS:cdb67b} {banishblocked 40K:4a0101 AOS:4a0101} {bonusrank_current 40K:00bbff AOS:00bbff} {bonusrank_other 40K:ff8800 AOS:ff8800}
+            UpgradeSlot (1) [642,339 21x21] IMG Element_LevelPip_Empty t0 s1.31 c0.00,1.00,0.38,1.00 | COL 40K:00ff60 AOS:0050aa {default 40K:00ff60 AOS:f4bf46} {banished 40K:b90706 AOS:b90706} {max 40K:ffdd00 AOS:3895ff} {inactive 40K:097130 AOS:cdb67b} {banishblocked 40K:4a0101 AOS:4a0101} {bonusrank_current 40K:00bbff AOS:00bbff} {bonusrank_other 40K:ff8800 AOS:ff8800}
+            UpgradeSlot (2) [668,339 21x21] IMG Element_LevelPip_Empty t0 s1.31 c0.00,1.00,0.38,1.00 | COL 40K:00ff60 AOS:0050aa {default 40K:00ff60 AOS:f4bf46} {banished 40K:b90706 AOS:b90706} {max 40K:ffdd00 AOS:3895ff} {inactive 40K:097130 AOS:cdb67b} {banishblocked 40K:4a0101 AOS:4a0101} {bonusrank_current 40K:00bbff AOS:00bbff} {bonusrank_other 40K:ff8800 AOS:ff8800}
+            UpgradeSlot (3) [694,339 21x21] IMG Element_LevelPip_Empty t0 s1.31 c0.00,1.00,0.38,1.00 | COL 40K:00ff60 AOS:0050aa {default 40K:00ff60 AOS:f4bf46} {banished 40K:b90706 AOS:b90706} {max 40K:ffdd00 AOS:3895ff} {inactive 40K:097130 AOS:cdb67b} {banishblocked 40K:4a0101 AOS:4a0101} {bonusrank_current 40K:00bbff AOS:00bbff} {bonusrank_other 40K:ff8800 AOS:ff8800}
+            UpgradeSlot (4) [720,339 21x21] IMG Element_LevelPip_Empty t0 s1.31 c0.00,1.00,0.38,1.00 | COL 40K:00ff60 AOS:0050aa {default 40K:00ff60 AOS:f4bf46} {banished 40K:b90706 AOS:b90706} {max 40K:ffdd00 AOS:3895ff} {inactive 40K:097130 AOS:cdb67b} {banishblocked 40K:4a0101 AOS:4a0101} {bonusrank_current 40K:00bbff AOS:00bbff} {bonusrank_other 40K:ff8800 AOS:ff8800}
+            UpgradeSlot (5) [746,339 21x21] COL 40K:00ff60 AOS:0050aa {default 40K:00ff60 AOS:f4bf46} {banished 40K:b90706 AOS:b90706} {max 40K:ffdd00 AOS:3895ff} {inactive 40K:097130 AOS:cdb67b} {banishblocked 40K:4a0101 AOS:4a0101} {bonusrank_current 40K:00bbff AOS:00bbff} {bonusrank_other 40K:ff8800 AOS:ff8800} | IMG Element_LevelPip_Empty t0 s1.31 c0.00,1.00,0.38,1.00
+            UpgradeSlot (6) [772,339 21x21] IMG Element_LevelPip_Empty t0 s1.31 c0.00,1.00,0.38,1.00 | COL 40K:00ff60 AOS:0050aa {default 40K:00ff60 AOS:f4bf46} {banished 40K:b90706 AOS:b90706} {max 40K:ffdd00 AOS:3895ff} {inactive 40K:097130 AOS:cdb67b} {banishblocked 40K:4a0101 AOS:4a0101} {bonusrank_current 40K:00bbff AOS:00bbff} {bonusrank_other 40K:ff8800 AOS:ff8800}
+            UpgradeSlot (7) [798,339 21x21] COL 40K:00ff60 AOS:0050aa {default 40K:00ff60 AOS:f4bf46} {banished 40K:b90706 AOS:b90706} {max 40K:ffdd00 AOS:3895ff} {inactive 40K:097130 AOS:cdb67b} {banishblocked 40K:4a0101 AOS:4a0101} {bonusrank_current 40K:00bbff AOS:00bbff} {bonusrank_other 40K:ff8800 AOS:ff8800} | IMG Element_LevelPip_Empty t0 s1.31 c0.00,1.00,0.38,1.00
+            UpgradeSlot (8) [824,339 21x21] IMG Element_LevelPip_Empty t0 s1.31 c0.00,1.00,0.38,1.00 | COL 40K:00ff60 AOS:0050aa {default 40K:00ff60 AOS:f4bf46} {banished 40K:b90706 AOS:b90706} {max 40K:ffdd00 AOS:3895ff} {inactive 40K:097130 AOS:cdb67b} {banishblocked 40K:4a0101 AOS:4a0101} {bonusrank_current 40K:00bbff AOS:00bbff} {bonusrank_other 40K:ff8800 AOS:ff8800}
+            UpgradeSlot (9) [850,339 21x21] COL 40K:00ff60 AOS:0050aa {default 40K:00ff60 AOS:f4bf46} {banished 40K:b90706 AOS:b90706} {max 40K:ffdd00 AOS:3895ff} {inactive 40K:097130 AOS:cdb67b} {banishblocked 40K:4a0101 AOS:4a0101} {bonusrank_current 40K:00bbff AOS:00bbff} {bonusrank_other 40K:ff8800 AOS:ff8800} | IMG Element_LevelPip_Empty t0 s1.31 c0.00,1.00,0.38,1.00
+            T-Next Rank Cost Text [661,367 113x16] TXT 'Next rank cost:' 16 al1 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:2a281f
+            CurrencyIcon [781,367 16x16] IMG Element_Header_Currency t0 s0.50
+            T-Next Rank Cost Value [804,367 23x16] TXT '999' 16 al1 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:2a281f {default 40K:ffffff AOS:2a281f} {unaffordable 40K:ff0000 AOS:ff0000}
+           B-Next Rank [895,334 30x30] IMG Button_Dataslate_Default t1 s1.00
+            Text [906,340 8x18] TXT '+' 16 al2 c1.00,1.00,1.00,1.00 | COL  {hover 40K:000000}
+           Glyph BASE [900,369 20x20] IMG Glyph_XBox_A t0 s0.16
+   BottomBorderButtonRow [20,504 920x40] 
+    LeftButtons [20,512 508x30] 
+     B-Back [20,512 88x30] IMG Button_Dataslate_Destructive t1 s1.00
+      Glyph BASE [35,516 20x20] IMG Glyph_XBox_A t0 s0.16
+      Text [62,519 30x15] TXT 'Back' 16 al2 c1.00,1.00,1.00,1.00 | COL  {hover AOS:000000@0.00 40K:000000@0.00}
+     B-Refund All [120,512 133x30] IMG Button_Dataslate_Destructive t1 s1.00
+      Glyph BASE [135,516 20x20] IMG Glyph_XBox_A t0 s0.16
+      Text [163,519 75x15] TXT 'Refund All' 16 al2 c1.00,1.00,1.00,1.00 | COL  {hover AOS:000000@0.00 40K:000000@0.00}
+    MiddleButtons [20,509 920x35] 
+    RightButtons [540,512 400x30] 
+     B-Next [815,512 125x30] IMG Button_Dataslate_Default t1 s1.00
+      Glyph BASE [841,516 20x20] IMG Glyph_XBox_A t0 s0.16
+      Text [869,519 45x15] TXT 'Finish' 16 al2 c1.00,1.00,1.00,1.00 | COL  {hover 40K:000000}

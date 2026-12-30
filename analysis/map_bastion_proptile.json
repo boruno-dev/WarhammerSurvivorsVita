@@ -1,0 +1,163 @@
+{
+	"m_CorrespondingSourceObject": { "m_FileID": 0, "m_PathID": 0 },
+	"m_EditorClassIdentifier": "",
+	"m_EditorHideFlags": 0,
+	"m_Enabled": 1,
+	"m_GameObject": { "m_FileID": 0, "m_PathID": 0 },
+	"m_HideFlags": 0,
+	"m_Name": "Tile.Prop_ImperialBastion_A_01",
+	"m_PrefabAsset": { "m_FileID": 0, "m_PathID": 0 },
+	"m_PrefabInstance": { "m_FileID": 0, "m_PathID": 0 },
+	"m_Script": { "m_FileID": 1, "m_PathID": -2172160625776740442 },
+	"m_Structure": {
+		"m_TileId": 3,
+		"m_Sprite": { "m_FileID": 4, "m_PathID": -66641384890301638 },
+		"m_AnimationSprites": [],
+		"m_Type": "WS_40K_IMPERIALGUARD_IMPERIALBASTION_A",
+		"m_Width": 224,
+		"m_Height": 320,
+		"m_TileOffsetX": 0,
+		"m_TileOffsetY": 0,
+		"m_ObjectAlignment": 0,
+		"m_TileRenderSize": 0,
+		"m_FillMode": 0,
+		"m_ColliderType": 0,
+		"m_CustomProperties": [
+			{
+				"m_Name": "propDataFile",
+				"m_Type": "file",
+				"m_Value": "Props_40K_ImperialGuard_A.wilsonprops"
+			},
+			{
+				"m_Name": "textureFile",
+				"m_Type": "file",
+				"m_Value": "Props_40K_ImperialGuard_A.png"
+			}
+		],
+		"m_CollisionObjects": [
+			{
+				"m_ObjectId": 2,
+				"m_ObjectName": "Object_2",
+				"m_ObjectType": "",
+				"m_Position": {
+					"x": 11.4487,
+					"y": 169
+				},
+				"m_Size": {
+					"x": 200,
+					"y": 166
+				},
+				"m_Rotation": 0,
+				"m_CustomProperties": [
+					{
+						"m_Name": "IgnoreProjectiles",
+						"m_Type": "bool",
+						"m_Value": "true"
+					}
+				],
+				"m_PhysicsLayer": "Default",
+				"m_IsTrigger": 0,
+				"m_Points": [
+					{
+						"x": 11.4487,
+						"y": 169
+					},
+					{
+						"x": 11.4487,
+						"y": 3
+					},
+					{
+						"x": 211.4487,
+						"y": 3
+					},
+					{
+						"x": 211.4487,
+						"y": 169
+					}
+				],
+				"m_IsClosed": 1,
+				"m_CollisionShapeType": 0
+			},
+			{
+				"m_ObjectId": 3,
+				"m_ObjectName": "Object_3",
+				"m_ObjectType": "",
+				"m_Position": {
+					"x": 11,
+					"y": 272.0555
+				},
+				"m_Size": {
+					"x": 200,
+					"y": 225.055
+				},
+				"m_Rotation": 0,
+				"m_CustomProperties": [
+					{
+						"m_Name": "isOcclusion",
+						"m_Type": "bool",
+						"m_Value": "true"
+					}
+				],
+				"m_PhysicsLayer": "Default",
+				"m_IsTrigger": 0,
+				"m_Points": [
+					{
+						"x": 11,
+						"y": 272.0555
+					},
+					{
+						"x": 11,
+						"y": 47.00052
+					},
+					{
+						"x": 211,
+						"y": 47.00052
+					},
+					{
+						"x": 211,
+						"y": 272.0555
+					}
+				],
+				"m_IsClosed": 1,
+				"m_CollisionShapeType": 0
+			},
+			{
+				"m_ObjectId": 4,
+				"m_ObjectName": "Object_4",
+				"m_ObjectType": "",
+				"m_Position": {
+					"x": 11.4487,
+					"y": 169
+				},
+				"m_Size": {
+					"x": 200,
+					"y": 124
+				},
+				"m_Rotation": 0,
+				"m_CustomProperties": [],
+				"m_PhysicsLayer": "Default",
+				"m_IsTrigger": 0,
+				"m_Points": [
+					{
+						"x": 11.4487,
+						"y": 169
+					},
+					{
+						"x": 11.4487,
+						"y": 45
+					},
+					{
+						"x": 211.4487,
+						"y": 45
+					},
+					{
+						"x": 211.4487,
+						"y": 169
+					}
+				],
+				"m_IsClosed": 1,
+				"m_CollisionShapeType": 0
+			}
+		]
+	}
+}

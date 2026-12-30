@@ -1,0 +1,137 @@
+View - Battle Report Recap [0,0 960x544] IMG - t0 c0.01,0.02,0.01,1.00 OFF
+  Background [0,0 960x544] 
+   Background [0,0 960x544] 
+    TiledSkullBackground [0,0 960x544] IMG Tile_Skulls t2 s1.00
+    ShadowedBackground [0,0 960x544] COL 40K:691300 AOS:004669 | IMG white t0 s240.00
+    PFX_40K [0,509 960x50] ONLY[1]
+    PFX_AOS [0,509 960x50] ONLY[2]
+  Desktop [0,0 960x544] 
+   PageContents [20,68 920x426] 
+    PageFrame - Fixed Size [20,68 920x426] IMG Frame_Mini_Winged t1 s1.00
+     AOS BG Texture [28,74 904x416] IMG Frame_Main_BGTexture t0 s1.88 | ONLY[2]
+        T-Stage Title [40,88 245x24] TXT '<!-Missing Translation [The Great Parch]-!>' 21 al2 c0.00,1.00,0.38,1.00 | COL 40K:00fe60 AOS:0050aa
+         T-Modifiers Title [40,134 245x21] TXT '修改器' 18 al1 c0.00,1.00,0.38,1.00 | COL 40K:00fe60 AOS:0050aa
+         T-Modifiers Value [40,160 245x18] TXT '???, ???, ???, ???' 16 al1 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:2a281f
+         T-Stats Title [40,201 245x21] TXT '任务统计' 18 al1 c0.00,1.00,0.38,1.00 | COL 40K:00fe60 AOS:0050aa
+           T-Survived Label [40,226 202x18] TXT '存活：' 16 al1 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:2a281f
+           T-Survived Value [247,226 38x18] TXT '??:??' 16 al1 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:2a281f
+           T-Gold Label [40,250 217x18] TXT '获得的硬币：' 16 al1 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:2a281f
+           T-Gold Value [262,250 23x18] TXT '???' 16 al1 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:2a281f
+           T-Level Label [40,273 217x18] TXT '达到的等级：' 16 al1 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:2a281f
+           T-Level Value [262,273 23x18] TXT '???' 16 al1 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:2a281f
+           T-Enemies Label [40,297 217x18] TXT '击败的敌人：' 16 al1 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:2a281f
+           T-Enemies Value [262,297 23x18] TXT '???' 16 al1 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:2a281f
+        Decal Image [40,332 245x150] IMG Element_Decal_1 t0 s0.88 c1.00,1.00,1.00,0.06
+       Right Divider [296,88 3x394] COL 40K:08421d AOS:91581f@0.50 | IMG Element_Divider_DashedLine_Vertical t2 s1.43 c0.03,0.25,0.11,1.00
+       T-Character Name [310,88 610x24] TXT '<!-Missing Translation [Neave Blacktalon]-!>' 21 al2 c0.00,1.00,0.38,1.00 | COL 40K:00fe60 AOS:0050aa
+          WSRecapFollowerIcon [392,139 45x45] IMG C_NeaveBlacktalon_01 t0 s0.88
+          WSRecapFollowerIcon (1) [438,139 45x45] IMG C_NeaveBlacktalon_01 t0 s0.88
+          WSRecapFollowerIcon (2) [482,139 45x45] IMG C_NeaveBlacktalon_01 t0 s0.88
+          WSRecapFollowerIcon (3) [528,139 45x45] IMG C_NeaveBlacktalon_01 t0 s0.88
+        Character Icon [585,124 60x60] IMG C_NeaveBlacktalon_01 t0 s1.18
+          WSRecapFollowerIcon (4) [658,139 45x45] IMG C_NeaveBlacktalon_01 t0 s0.88
+          WSRecapFollowerIcon (5) [702,139 45x45] IMG C_NeaveBlacktalon_01 t0 s0.88
+          WSRecapFollowerIcon (6) [748,139 45x45] IMG C_NeaveBlacktalon_01 t0 s0.88
+          WSRecapFollowerIcon (7) [792,139 45x45] IMG C_NeaveBlacktalon_01 t0 s0.88
+         Background [310,197 610x285] IMG Frame_Filled t1 s1.00
+          Mask [315,486 -10x-10] IMG UIMask t1 s0.25
+              T-Weapon Name [322,494 0x21] TXT '武器' 18 al1 c0.00,1.00,0.38,1.00 | COL 40K:00fe60 AOS:0050aa
+              T-Level [335,494 65x21] TXT '等级' 18 al4 c0.00,1.00,0.38,1.00 | COL 40K:00fe60 AOS:0050aa
+              T-Time [412,494 70x21] TXT '时间' 18 al4 c0.00,1.00,0.38,1.00 | COL 40K:00fe60 AOS:0050aa
+              T-Damage [495,494 100x21] TXT '伤害' 18 al4 c0.00,1.00,0.38,1.00 | COL 40K:00fe60 AOS:0050aa
+              T-Dps [608,494 70x21] TXT '每秒伤害输出' 18 al4 c0.00,1.00,0.38,1.00 | COL 40K:00fe60 AOS:0050aa
+                Icon [328,521 16x16] IMG W_FlintlockPistols t0 s0.84
+                T-Name [348,520 0x18] TXT 'Weapon Name' 16 al1 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:2a281f
+               T-Level [360,520 65x18] TXT '???' 16 al4 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:2a281f
+               T-Time [438,520 70x18] TXT '??:??' 16 al4 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:2a281f
+               T-Damage [520,520 100x18] TXT '???' 16 al4 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:2a281f
+               T-Dps [632,520 70x18] TXT '???' 16 al4 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:2a281f
+                Icon [328,542 16x16] IMG W_FlintlockPistols t0 s0.84
+                T-Name [348,541 0x18] TXT 'Weapon Name' 16 al1 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:2a281f
+               T-Level [360,541 65x18] TXT '???' 16 al4 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:2a281f
+               T-Time [438,541 70x18] TXT '??:??' 16 al4 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:2a281f
+               T-Damage [520,541 100x18] TXT '???' 16 al4 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:2a281f
+               T-Dps [632,541 70x18] TXT '???' 16 al4 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:2a281f
+                Icon [328,563 16x16] IMG W_FlintlockPistols t0 s0.84
+                T-Name [348,561 0x18] TXT 'Weapon Name' 16 al1 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:2a281f
+               T-Level [360,561 65x18] TXT '???' 16 al4 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:2a281f
+               T-Time [438,561 70x18] TXT '??:??' 16 al4 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:2a281f
+               T-Damage [520,561 100x18] TXT '???' 16 al4 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:2a281f
+               T-Dps [632,561 70x18] TXT '???' 16 al4 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:2a281f
+                Icon [328,584 16x16] IMG W_FlintlockPistols t0 s0.84
+                T-Name [348,582 0x18] TXT 'Weapon Name' 16 al1 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:2a281f
+               T-Level [360,582 65x18] TXT '???' 16 al4 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:2a281f
+               T-Time [438,582 70x18] TXT '??:??' 16 al4 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:2a281f
+               T-Damage [520,582 100x18] TXT '???' 16 al4 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:2a281f
+               T-Dps [632,582 70x18] TXT '???' 16 al4 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:2a281f
+             Divider - Basic [322,608 -30x3] COL 40K:08421d AOS:91581f@0.50 | IMG Element_Divider_DashedLine_Horizontal t2 s1.43 c0.03,0.25,0.11,1.00
+             T-Passives Title [322,619 -30x21] TXT '被动类物品' 18 al1 c0.00,0.85,0.33,1.00 | COL 40K:00fe60 AOS:0050aa
+             Passive Items Grid [322,647 -30x128] GRID [32, 38] sp[2, 8] con0/3
+               Icon [330,647 18x18] IMG Pickup_Aqua_Ghyranis_Single t0 s1.12
+               T-Count [331,667 15x17] TXT '99' 16 al1 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:2a281f {standard 40K:ffffff AOS:2a281f} {max 40K:ffeb04 AOS:735902}
+               Icon [330,692 18x18] IMG Pickup_Aqua_Ghyranis_Single t0 s1.12
+               T-Count [331,712 15x17] TXT '99' 16 al1 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:2a281f {standard 40K:ffffff AOS:2a281f} {max 40K:ffeb04 AOS:735902}
+               Icon [330,737 18x18] IMG Pickup_Aqua_Ghyranis_Single t0 s1.12
+               T-Count [331,757 15x17] TXT '99' 16 al1 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:2a281f {standard 40K:ffffff AOS:2a281f} {max 40K:ffeb04 AOS:735902}
+               Icon [330,782 18x18] IMG Pickup_Aqua_Ghyranis_Single t0 s1.12
+               T-Count [331,802 15x17] TXT '99' 16 al1 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:2a281f {standard 40K:ffffff AOS:2a281f} {max 40K:ffeb04 AOS:735902}
+               Icon [330,827 18x18] IMG Pickup_Aqua_Ghyranis_Single t0 s1.12
+               T-Count [331,847 15x17] TXT '99' 16 al1 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:2a281f {standard 40K:ffffff AOS:2a281f} {max 40K:ffeb04 AOS:735902}
+               Icon [330,872 18x18] IMG Pickup_Aqua_Ghyranis_Single t0 s1.12
+               T-Count [331,892 15x17] TXT '99' 16 al1 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:2a281f {standard 40K:ffffff AOS:2a281f} {max 40K:ffeb04 AOS:735902}
+               Icon [330,917 18x18] IMG Pickup_Aqua_Ghyranis_Single t0 s1.12
+               T-Count [331,937 15x17] TXT '99' 16 al1 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:2a281f {standard 40K:ffffff AOS:2a281f} {max 40K:ffeb04 AOS:735902}
+               Icon [330,962 18x18] IMG Pickup_Aqua_Ghyranis_Single t0 s1.12
+               T-Count [331,982 15x17] TXT '99' 16 al1 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:2a281f {standard 40K:ffffff AOS:2a281f} {max 40K:ffeb04 AOS:735902}
+             Divider - Basic [322,782 -30x3] COL 40K:08421d AOS:91581f@0.50 | IMG Element_Divider_DashedLine_Horizontal t2 s1.43 c0.03,0.25,0.11,1.00
+             T-Pickups Title [322,790 -30x21] TXT '掉落物' 18 al1 c0.00,1.00,0.38,1.00 | COL 40K:00fe60 AOS:0050aa
+             Pickups Grid [322,816 -30x128] GRID [32, 38] sp[2, 8] con0/3
+               Icon [330,816 18x18] IMG Pickup_Aqua_Ghyranis_Single t0 s1.12
+               T-Count [327,836 23x17] TXT '???' 16 al1 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:2a281f
+               Icon [330,861 18x18] IMG Pickup_Aqua_Ghyranis_Single t0 s1.12
+               T-Count [327,881 23x17] TXT '???' 16 al1 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:2a281f
+               Icon [330,906 18x18] IMG Pickup_Aqua_Ghyranis_Single t0 s1.12
+               T-Count [327,926 23x17] TXT '???' 16 al1 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:2a281f
+               Icon [330,951 18x18] IMG Pickup_Aqua_Ghyranis_Single t0 s1.12
+               T-Count [327,971 23x17] TXT '???' 16 al1 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:2a281f
+               Icon [330,996 18x18] IMG Pickup_Aqua_Ghyranis_Single t0 s1.12
+               T-Count [327,1016 23x17] TXT '???' 16 al1 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:2a281f
+               Icon [330,1041 18x18] IMG Pickup_Aqua_Ghyranis_Single t0 s1.12
+               T-Count [327,1061 23x17] TXT '???' 16 al1 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:2a281f
+               Icon [330,1086 18x18] IMG Pickup_Aqua_Ghyranis_Single t0 s1.12
+               T-Count [327,1106 23x17] TXT '???' 16 al1 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:2a281f
+               Icon [330,1131 18x18] IMG Pickup_Aqua_Ghyranis_Single t0 s1.12
+               T-Count [327,1151 23x17] TXT '???' 16 al1 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:2a281f
+             Divider - Basic [322,951 -30x3] COL 40K:08421d AOS:91581f@0.50 | IMG Element_Divider_DashedLine_Horizontal t2 s1.43 c0.03,0.25,0.11,1.00
+             T-Inline Header [322,959 -30x21] TXT 'Arcanas' 18 al1 c0.00,0.85,0.33,1.00 | COL 40K:00fe60 AOS:0050aa
+             Arcanas Items Grid [322,984 -30x88] GRID [30, 40] sp[8, 8] con0/3
+              WSRecapArcanaItem [322,984 30x40] IMG Arcana_EmperorsTarot_VIII_GodEmperor t0 s0.07
+              WSRecapArcanaItem (1) [322,1032 30x40] IMG Arcana_EmperorsTarot_VIII_GodEmperor t0 s0.07
+              WSRecapArcanaItem (2) [322,1079 30x40] IMG Arcana_EmperorsTarot_VIII_GodEmperor t0 s0.07
+              WSRecapArcanaItem (3) [322,1127 30x40] IMG Arcana_EmperorsTarot_VIII_GodEmperor t0 s0.07
+              WSRecapArcanaItem (4) [322,1174 30x40] IMG Arcana_EmperorsTarot_VIII_GodEmperor t0 s0.07
+             Divider - Basic [322,1079 -30x3] IMG Element_Divider_DashedLine_Horizontal t2 s1.43 c0.03,0.25,0.11,1.00 | COL 40K:08421d AOS:91581f@0.50
+             T-Powerups Title [322,1087 -30x21] TXT '强化效果' 18 al1 c0.00,1.00,0.38,1.00 | COL 40K:00fe60 AOS:0050aa
+             PowerUps Grid [322,1113 -30x82] GRID [32, 38] sp[2, 8] con0/3
+               Icon [330,1113 18x18] IMG Pickup_Aqua_Ghyranis_Single t0 s1.12
+               T-Count [327,1134 23x17] TXT '???' 16 al1 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:2a281f {standard 40K:ffffff AOS:2a281f} {max 40K:ffeb04 AOS:735902}
+               Icon [330,1158 18x18] IMG Pickup_Aqua_Ghyranis_Single t0 s1.12
+               T-Count [327,1179 23x17] TXT '???' 16 al1 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:2a281f {standard 40K:ffffff AOS:2a281f} {max 40K:ffeb04 AOS:735902}
+               Icon [330,1203 18x18] IMG Pickup_Aqua_Ghyranis_Single t0 s1.12
+               T-Count [327,1224 23x17] TXT '???' 16 al1 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:2a281f {standard 40K:ffffff AOS:2a281f} {max 40K:ffeb04 AOS:735902}
+               Icon [330,1248 18x18] IMG Pickup_Aqua_Ghyranis_Single t0 s1.12
+               T-Count [327,1269 23x17] TXT '???' 16 al1 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:2a281f {standard 40K:ffffff AOS:2a281f} {max 40K:ffeb04 AOS:735902}
+               Icon [330,1293 18x18] IMG Pickup_Aqua_Ghyranis_Single t0 s1.12
+               T-Count [327,1314 23x17] TXT '???' 16 al1 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:2a281f {standard 40K:ffffff AOS:2a281f} {max 40K:ffeb04 AOS:735902}
+         Scrollbar Vertical [899,209 10x260] IMG Element_Scrollbar t1 s1.00
+           Handle [899,459 10x10] IMG Element_Slider t1 s1.00
+   BottomBorderButtonRow [20,504 920x40] 
+    LeftButtons [20,512 305x30] 
+     B-Back [20,512 73x30] IMG Button_Dataslate_Destructive t1 s1.00
+      Glyph BASE [35,516 20x20] IMG Glyph_XBox_A t0 s0.16
+      Text [62,519 15x15] TXT '返回' 16 al2 c1.00,1.00,1.00,1.00 | COL  {hover AOS:000000@0.00 40K:000000@0.00}
+    MiddleButtons [338,526 232x0] 
+    RightButtons [583,512 357x30] 
+     B-Next [815,512 125x30] IMG Button_Dataslate_Default t1 s1.00
+      Glyph BASE [852,516 20x20] IMG Glyph_XBox_A t0 s0.16
+      Text [880,519 23x15] TXT '下一步' 16 al2 c1.00,1.00,1.00,1.00 | COL  {hover 40K:000000}

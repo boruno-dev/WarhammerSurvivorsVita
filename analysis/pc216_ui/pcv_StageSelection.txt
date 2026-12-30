@@ -1,0 +1,133 @@
+View - StageSelection WS - [0,0 960x544] 
+  SiloBackground [0,0 960x544] 
+   ExtendBeyondSafeArea [0,0 960x544] 
+    40k [0,0 960x544] ONLY[1] | IMG Frame_Main_BG t1 s1.00 c0.06,0.07,0.06,1.00
+      Scanlines [0,0 960x544] IMG Frame_Main_Scanlines t2 s1.00
+      Cracks [-9,-11 480x272] IMG Frame_Main_Cracks t0 s1.40
+    AoS [0,0 960x544] ONLY[2] | IMG - t1 c0.10,0.10,0.12,1.00
+    Skulls Background [0,0 960x544] IMG Tile_Skulls t2 s1.00 c0.42,0.42,0.42,1.00
+  Desktop [0,0 960x544] 
+   PageContents [20,68 920x426] 
+      Background [20,68 290x426] IMG Frame_Filled t1 s1.00
+      Scroll View - Vertical [20,68 290x426] IMG Background t1 s0.25 c1.00,1.00,1.00,0.39 OFF
+        Mask [25,499 -10x-10] IMG UIMask t1 s0.25
+           Mask [38,506 -35x50] IMG UIMask t1 s0.25
+             Icon [-155,506 350x50] IMG Button_StageSelect_Gallowdark t0 s0.36
+            Frame [38,506 -35x50] IMG Frame_Content_NoFill t1 s1.00
+           T-Stage Name [48,506 -45x50] TXT 'Stage Name' 18 al1 c0.72,0.72,0.72,1.00 | COL  {active 40K:00ff60 AOS:f9e4a7} {inactive 40K:b7b8b7 AOS:faefd0}
+           Relic [-12,500 24x24] IMG Element_Breadcrumb_00 t0 s0.50
+           Mask [38,564 -35x50] IMG UIMask t1 s0.25
+             Icon [-155,564 350x50] IMG Button_StageSelect_Gallowdark t0 s0.36
+            Frame [38,564 -35x50] IMG Frame_Content_NoFill t1 s1.00
+           T-Stage Name [48,564 -45x50] TXT 'Stage Name' 18 al1 c0.72,0.72,0.72,1.00 | COL  {active 40K:00ff60 AOS:f9e4a7} {inactive 40K:b7b8b7 AOS:faefd0}
+           Relic [-12,557 24x24] IMG Element_Breadcrumb_00 t0 s0.50
+           Mask [38,622 -35x50] IMG UIMask t1 s0.25
+             Icon [-155,622 350x50] IMG Button_StageSelect_Gallowdark t0 s0.36
+            Frame [38,622 -35x50] IMG Frame_Content_NoFill t1 s1.00
+           T-Stage Name [48,622 -45x50] TXT 'Stage Name' 18 al1 c0.72,0.72,0.72,1.00 | COL  {active 40K:00ff60 AOS:f9e4a7} {inactive 40K:b7b8b7 AOS:faefd0}
+           Relic [-12,614 24x24] IMG Element_Breadcrumb_00 t0 s0.50
+           Mask [38,679 -35x50] IMG UIMask t1 s0.25
+             Icon [-155,679 350x50] IMG Button_StageSelect_Gallowdark t0 s0.36
+            Frame [38,679 -35x50] IMG Frame_Content_NoFill t1 s1.00
+           T-Stage Name [48,679 -45x50] TXT 'Stage Name' 18 al1 c0.72,0.72,0.72,1.00 | COL  {active 40K:00ff60 AOS:f9e4a7} {inactive 40K:b7b8b7 AOS:faefd0}
+           Relic [-12,672 24x24] IMG Element_Breadcrumb_00 t0 s0.50
+           Mask [38,736 -35x50] IMG UIMask t1 s0.25
+             Icon [-155,736 350x50] IMG Button_StageSelect_Gallowdark t0 s0.36
+            Frame [38,736 -35x50] IMG Frame_Content_NoFill t1 s1.00
+           T-Stage Name [48,736 -45x50] TXT 'Stage Name' 18 al1 c0.72,0.72,0.72,1.00 | COL  {active 40K:00ff60 AOS:f9e4a7} {inactive 40K:b7b8b7 AOS:faefd0}
+           Relic [-12,730 24x24] IMG Element_Breadcrumb_00 t0 s0.50
+           Mask [38,794 -35x50] IMG UIMask t1 s0.25
+             Icon [-155,794 350x50] IMG Button_StageSelect_Gallowdark t0 s0.36
+            Frame [38,794 -35x50] IMG Frame_Content_NoFill t1 s1.00
+           T-Stage Name [48,794 -45x50] TXT 'Stage Name' 18 al1 c0.72,0.72,0.72,1.00 | COL  {active 40K:00ff60 AOS:f9e4a7} {inactive 40K:b7b8b7 AOS:faefd0}
+           Relic [-12,787 24x24] IMG Element_Breadcrumb_00 t0 s0.50
+       Scrollbar Vertical [289,80 10x402] IMG Element_Scrollbar t1 s1.00
+         Handle [289,472 10x10] IMG Element_Slider t1 s1.00
+      T-Stage Name [322,68 99x20] TXT 'Stage Name' 21 al1 c0.00,1.00,0.38,1.00 | COL 0:ffffff 40K:00ff60 AOS:0050a7
+      T-Stage Description [322,92 1012x40] TXT 'Lorem ipsum dolor sit amet, consectetur adipiscing' 13 al1 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:2a281f
+       Image [322,138 16x16] COL 0:ffffff 40K:ffffff AOS:2a281f | IMG Element_Bullet_Diamond t0 s1.78
+       T-Stage Tips [344,138 991x16] TXT 'Lorem ipsum dolor sit amet, consectetur adipiscing' 13 al1 c1.00,0.86,0.00,1.00 | COL 0:ffffff 40K:ffdb00 AOS:735902
+       T-Stage Relics Label [322,158 23x18] TXT '至宝：' 16 al1 c0.00,1.00,0.38,1.00 | COL 0:ffffff 40K:00ff60 AOS:0050a7
+       Relic Icons Row [350,160 79x16] GRID [16, 16] sp[5, 0] con2/1
+         Icon [350,160 16x16] IMG Relic_PaintPot_External t0 s1.00
+         CollectedIcon [350,160 16x16] IMG Input_Checkbox_Tick_Outlined t0 s1.00 c0.36,0.67,0.25,1.00 | COL 40K:5cac40 AOS:00a1ef
+         Icon [371,160 16x16] IMG Relic_PaintPot_External t0 s1.00
+         CollectedIcon [371,160 16x16] IMG Input_Checkbox_Tick_Outlined t0 s1.00 c0.36,0.67,0.25,1.00 | COL 40K:5cac40 AOS:00a1ef
+         Icon [392,160 16x16] IMG Relic_PaintPot_External t0 s1.00
+         CollectedIcon [392,160 16x16] COL 40K:5cac40 AOS:00a1ef | IMG Input_Checkbox_Tick_Outlined t0 s1.00 c0.36,0.67,0.25,1.00
+         Icon [413,160 16x16] IMG Relic_PaintPot_External t0 s1.00
+         CollectedIcon [413,160 16x16] IMG Input_Checkbox_Tick_Outlined t0 s1.00 c0.36,0.67,0.25,1.00 | COL 40K:5cac40 AOS:00a1ef
+      T-Stats Title [322,184 83x16] TXT 'ミッションの統計データ' 16 al1 c0.00,1.00,0.38,1.00 | COL 0:ffffff 40K:00ff60 AOS:0050a7
+      Divider - Basic [322,204 1012x3] IMG Element_Divider_DashedLine_Horizontal t2 s1.43 c0.03,0.25,0.11,1.00 | COL 40K:08421d AOS:91581f@0.50
+      Content [322,212 1012x58] GRID [327, 16] sp[15, 5] con0/2
+        Icon [322,214 13x13] IMG Passive_Strength t0 s0.81
+        T-Label [343,213 264x15] TXT 'Name' 13 al1 c1.00,1.00,1.00,1.00 | COL 40K:ffffff AOS:2a281f
+        T-Value [615,213 35x15] TXT '???' 13 al4 c1.00,0.87,0.00,1.00 | COL 40K:ffdd00 AOS:735902
+        Icon [665,214 13x13] IMG Passive_Strength t0 s0.81
+        T-Label [685,213 264x15] TXT 'Name' 13 al1 c1.00,1.00,1.00,1.00 | COL 40K:ffffff AOS:2a281f
+        T-Value [957,213 35x15] TXT '???' 13 al4 c1.00,0.87,0.00,1.00 | COL 40K:ffdd00 AOS:735902
+        Icon [1007,214 13x13] IMG Passive_Strength t0 s0.81
+        T-Label [1027,213 264x15] TXT 'Name' 13 al1 c1.00,1.00,1.00,1.00 | COL 40K:ffffff AOS:2a281f
+        T-Value [1299,213 35x15] TXT '???' 13 al4 c1.00,0.87,0.00,1.00 | COL 40K:ffdd00 AOS:735902
+        Icon [322,235 13x13] IMG Passive_Strength t0 s0.81
+        T-Label [343,234 264x15] TXT 'Name' 13 al1 c1.00,1.00,1.00,1.00 | COL 40K:ffffff AOS:2a281f
+        T-Value [615,234 35x15] TXT '???' 13 al4 c1.00,0.87,0.00,1.00 | COL 40K:ffdd00 AOS:735902
+        Icon [665,235 13x13] IMG Passive_Strength t0 s0.81
+        T-Label [685,234 264x15] TXT 'Name' 13 al1 c1.00,1.00,1.00,1.00 | COL 40K:ffffff AOS:2a281f
+        T-Value [957,234 35x15] TXT '???' 13 al4 c1.00,0.87,0.00,1.00 | COL 40K:ffdd00 AOS:735902
+        Icon [1007,235 13x13] IMG Passive_Strength t0 s0.81
+        T-Label [1027,234 264x15] TXT 'Name' 13 al1 c1.00,1.00,1.00,1.00 | COL 40K:ffffff AOS:2a281f
+        T-Value [1299,234 35x15] TXT '???' 13 al4 c1.00,0.87,0.00,1.00 | COL 40K:ffdd00 AOS:735902
+        Icon [322,256 13x13] IMG Passive_Strength t0 s0.81
+        T-Label [343,255 264x15] TXT 'Name' 13 al1 c1.00,1.00,1.00,1.00 | COL 40K:ffffff AOS:2a281f
+        T-Value [615,255 35x15] TXT '???' 13 al4 c1.00,0.87,0.00,1.00 | COL 40K:ffdd00 AOS:735902
+     Modes [322,278 1012x156] IMG Frame_Content_NoFill t1 s1.00
+      T-Game Options Title [330,286 997x13] TXT 'モディファイア' 16 al1 c0.00,1.00,0.38,1.00 | COL 0:ffffff 40K:00ff60 AOS:0050a7
+      Scroll View - Grid [330,302 997x85] IMG Background t1 s0.25 c1.00,1.00,1.00,0.39 OFF
+        Mask [330,388 0x0] IMG UIMask t1 s0.25
+         Content [330,388 0x120] GRID [205, 32] sp[8, 8] con0/3
+          Modes Item [335,388 205x32] IMG Frame_Content_Default t1 s1.00
+           T-Label [342,396 160x15] TXT "Emperor's Tarot Cards" 13 al1 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:2a281f
+            Checkbox [510,393 22x22] IMG Input_Checkbox_Default t0 s0.69 | COL 40K:00c34b AOS:ffb12c
+             Checkmark [515,398 12x12] IMG Input_Checkbox_Tick_20 t0 s0.60 c0.00,1.00,0.38,1.00 | COL 40K:00fe60 AOS:ffb12c
+          Modes Item (1) [335,428 205x32] IMG Frame_Content_Default t1 s1.00
+           T-Label [342,436 160x15] TXT 'Modifier Name' 13 al1 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:2a281f
+            Checkbox [510,433 22x22] COL 40K:00c34b AOS:ffb12c | IMG Input_Checkbox_Default t0 s0.69
+             Checkmark [515,438 12x12] COL 40K:00fe60 AOS:ffb12c | IMG Input_Checkbox_Tick_20 t0 s0.60 c0.00,1.00,0.38,1.00
+          Modes Item (2) [335,468 205x32] IMG Frame_Content_Default t1 s1.00
+           T-Label [342,476 160x15] TXT 'Modifier Name' 13 al1 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:2a281f
+            Checkbox [510,473 22x22] COL 40K:00c34b AOS:ffb12c | IMG Input_Checkbox_Default t0 s0.69
+             Checkmark [515,478 12x12] IMG Input_Checkbox_Tick_20 t0 s0.60 c0.00,1.00,0.38,1.00 | COL 40K:00fe60 AOS:ffb12c
+          Modes Item (3) [335,508 205x32] IMG Frame_Content_Default t1 s1.00
+           T-Label [342,516 160x15] TXT 'Modifier Name' 13 al1 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:2a281f
+            Checkbox [510,513 22x22] COL 40K:00c34b AOS:ffb12c | IMG Input_Checkbox_Default t0 s0.69
+             Checkmark [515,518 12x12] IMG Input_Checkbox_Tick_20 t0 s0.60 c0.00,1.00,0.38,1.00 | COL 40K:00fe60 AOS:ffb12c
+          Modes Item (4) [335,548 205x32] IMG Frame_Content_Default t1 s1.00
+           T-Label [342,556 160x15] TXT 'Modifier Name' 13 al1 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:2a281f
+            Checkbox [510,553 22x22] IMG Input_Checkbox_Default t0 s0.69 | COL 40K:00c34b AOS:ffb12c
+             Checkmark [515,558 12x12] IMG Input_Checkbox_Tick_20 t0 s0.60 c0.00,1.00,0.38,1.00 | COL 40K:00fe60 AOS:ffb12c
+          Modes Item (5) [335,588 205x32] IMG Frame_Content_Default t1 s1.00
+           T-Label [342,596 160x15] TXT 'Modifier Name' 13 al1 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:2a281f
+            Checkbox [510,593 22x22] COL 40K:00c34b AOS:ffb12c | IMG Input_Checkbox_Default t0 s0.69
+             Checkmark [515,598 12x12] IMG Input_Checkbox_Tick_20 t0 s0.60 c0.00,1.00,0.38,1.00 | COL 40K:00fe60 AOS:ffb12c
+          Modes Item (6) [335,628 205x32] IMG Frame_Content_Default t1 s1.00
+           T-Label [342,636 160x15] TXT 'Modifier Name' 13 al1 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:2a281f
+            Checkbox [510,633 22x22] COL 40K:00c34b AOS:ffb12c | IMG Input_Checkbox_Default t0 s0.69
+             Checkmark [515,638 12x12] IMG Input_Checkbox_Tick_20 t0 s0.60 c0.00,1.00,0.38,1.00 | COL 40K:00fe60 AOS:ffb12c
+          Modes Item (7) [335,668 205x32] IMG Frame_Content_Default t1 s1.00
+           T-Label [342,676 160x15] TXT 'Modifier Name' 13 al1 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:2a281f
+            Checkbox [510,673 22x22] COL 40K:00c34b AOS:ffb12c | IMG Input_Checkbox_Default t0 s0.69
+             Checkmark [515,678 12x12] IMG Input_Checkbox_Tick_20 t0 s0.60 c0.00,1.00,0.38,1.00 | COL 40K:00fe60 AOS:ffb12c
+       Scrollbar Vertical [1312,302 10x80] IMG Element_Scrollbar t1 s1.00
+         Handle [1312,372 10x10] IMG Element_Slider t1 s1.00
+      Divider - Horizontal Long [330,392 997x6] IMG Element_Divider_HorizontalLong t0 s1.00 | COL 40K:ebefda AOS:91581f
+      T-Modifier Description [330,402 997x30] TXT 'モディファイアを選択すると説明が表示されます。' 13 al2 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:2a281f
+      B-Start [1154,444 180x50] IMG Button_Start_Default t1 s1.00
+       Glyph BASE [1208,464 20x22] IMG Glyph_XBox_A t0 s0.16
+       Text [1235,464 45x22] TXT 'スタート' 24~9 al2 c1.00,1.00,1.00,1.00 | COL  {hover 40K:000000}
+   BottomBorderButtonRow [20,504 920x40] 
+    LeftButtons [20,512 498x30] 
+     B-Back [20,512 88x30] IMG Button_Dataslate_Destructive t1 s1.00
+      Glyph BASE [35,516 20x20] IMG Glyph_XBox_A t0 s0.16
+      Text [62,519 30x15] TXT 'Back' 16 al2 c1.00,1.00,1.00,1.00 | COL  {hover AOS:000000@0.00 40K:000000@0.00}
+    RightButtons [530,526 410x0] 

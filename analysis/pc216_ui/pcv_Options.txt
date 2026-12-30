@@ -1,0 +1,23 @@
+  SiloBackground [0,0 960x544] 
+   ExtendBeyondSafeArea [0,0 960x544] 
+    40k [0,0 960x544] IMG Frame_Main_BG t1 s1.00 c0.06,0.07,0.06,1.00 | ONLY[1]
+      Scanlines [0,0 960x544] IMG Frame_Main_Scanlines t2 s1.00
+      Cracks [-9,-11 480x272] IMG Frame_Main_Cracks t0 s1.40
+    AoS [0,0 960x544] ONLY[2] | IMG - t1 c0.10,0.10,0.12,1.00
+    Skulls Background [0,0 960x544] IMG Tile_Skulls t2 s1.00 c0.42,0.42,0.42,1.00
+  Desktop [0,0 960x544] 
+   PageContents [20,68 920x426] 
+    CategoryTabs [440,68 80x40] 
+     Previous Tab Button Glyph [452,78 20x20] IMG Glyph_XBox_A t0 s0.16
+     Next Tab Button Glyph [488,78 20x20] IMG Glyph_XBox_A t0 s0.16
+     Background [20,115 920x379] IMG Frame_Filled t1 s1.00
+       Mask [38,486 -10x-10] IMG UIMask t1 s0.25
+      Scrollbar Vertical [918,128 10x354] IMG Element_Scrollbar t1 s1.00
+        Handle [918,472 10x10] IMG Element_Slider t1 s1.00
+   BottomBorderButtonRow [20,504 920x40] 
+    LeftButtons [20,512 475x30] 
+     B-Back [20,512 88x30] IMG Button_Dataslate_Destructive t1 s1.00
+      Glyph BASE [35,516 20x20] IMG Glyph_XBox_A t0 s0.16
+      Text [62,519 30x15] TXT 'Back' 16 al2 c1.00,1.00,1.00,1.00 | COL  {hover AOS:000000@0.00 40K:000000@0.00}
+    RightButtons [507,518 433x16] 
+     T-Version Number [894,518 46x16] TXT 'Version' 14 al1 c1.00,1.00,1.00,0.71

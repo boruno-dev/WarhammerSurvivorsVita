@@ -1,0 +1,93 @@
+  SiloBackground [0,0 960x544] 
+   ExtendBeyondSafeArea [0,0 960x544] 
+    40k [0,0 960x544] ONLY[1] | IMG Frame_Main_BG t1 s1.00 c0.06,0.07,0.06,1.00
+      Scanlines [0,0 960x544] IMG Frame_Main_Scanlines t2 s1.00
+      Cracks [-9,-11 480x272] IMG Frame_Main_Cracks t0 s1.40
+    AoS [0,0 960x544] IMG - t1 c0.10,0.10,0.12,1.00 | ONLY[2]
+    Skulls Background [0,0 960x544] IMG Tile_Skulls t2 s1.00 c0.42,0.42,0.42,1.00
+   AoS Within Safe Area [0,0 960x544] ONLY[2] | IMG Frame_Main_BG t1 s1.00
+    BGTexture [0,0 960x544] IMG Frame_Main_BGTexture t0 s2.00
+    Decals [0,0 960x544] 
+     Astral Map [0,0 960x544] IMG Decal_AstralMap t0 s1.38 c1.00,1.00,1.00,0.05
+  Desktop [0,0 960x544] 
+   PageContents [20,68 920x426] 
+    TopRow [20,80 920x25] 
+      T-Unlocked Total Label [20,80 99x25] TXT 'Completed:' 21 al1 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:2a281f
+      T-Unlocked Total Amount [131,80 99x25] TXT '100 of 240' 21 al1 c1.00,0.87,0.00,1.00 | COL 0:ffffff 40K:ffdd00 AOS:9a7600
+        Background [20,105 620x369] IMG Frame_Filled t1 s1.00
+         Mask [25,479 -10x-10] IMG UIMask t1 s0.25
+           UnlocksListItem [38,487 -35x60] IMG Frame_Content_NoFill t1 s1.00
+            CompletedDecal [38,496 -35x42] IMG Element_Decal_SmallLogo t0 s-0.29 c0.16,0.16,0.12,0.15 | COL AOS:2a281f@0.15 40K:00ff60@0.15
+            Icon Frame [45,494 45x45] IMG Frame_Mini_Default t1 s1.00
+             Inset Frame [45,494 45x45] COL 40K:00fe60 AOS:e19f28 | IMG Frame_Mini_BG_Passive t0 s0.90
+             Icon [55,504 25x25] IMG Passive_Strength t0 s1.56
+             T-Title [95,497 0x18] TXT 'Unlock Name' 16 al1 c0.00,1.00,0.38,1.00 | COL 40K:00fe60 AOS:0050aa
+             T-Reward [95,523 0x14] TXT 'Unlocked: Reward' 12 al1 c0.72,0.62,0.00,1.00 | COL 0:ffffff 40K:b89f00 AOS:2a281f
+            Check Frame [-36,502 29x29] IMG Element_LevelPip_Empty t0 s1.81 c0.00,1.00,0.38,1.00 | COL 40K:00fe60 AOS:0050a7
+             Check [-32,507 19x19] IMG Input_CheckBox_Check_Holo t0 s1.06 c0.00,1.00,0.38,1.00 | COL 40K:00fe60 AOS:0050a7
+           UnlocksListItem (1) [38,554 -35x60] IMG Frame_Content_NoFill t1 s1.00
+            CompletedDecal [38,563 -35x42] IMG Element_Decal_SmallLogo t0 s-0.29 c0.16,0.16,0.12,0.15 | COL AOS:2a281f@0.15 40K:00ff60@0.15
+            Icon Frame [45,562 45x45] IMG Frame_Mini_Default t1 s1.00
+             Inset Frame [45,562 45x45] IMG Frame_Mini_BG_Passive t0 s0.90 | COL 40K:00fe60 AOS:e19f28
+             Icon [55,572 25x25] IMG Passive_Strength t0 s1.56
+             T-Title [95,564 0x18] TXT 'Unlock Name' 16 al1 c0.00,1.00,0.38,1.00 | COL 40K:00fe60 AOS:0050aa
+             T-Reward [95,590 0x14] TXT 'Unlocked: Reward' 12 al1 c0.72,0.62,0.00,1.00 | COL 0:ffffff 40K:b89f00 AOS:2a281f
+            Check Frame [-36,570 29x29] COL 40K:00fe60 AOS:0050a7 | IMG Element_LevelPip_Empty t0 s1.81 c0.00,1.00,0.38,1.00
+             Check [-32,575 19x19] COL 40K:00fe60 AOS:0050a7 | IMG Input_CheckBox_Check_Holo t0 s1.06 c0.00,1.00,0.38,1.00
+           UnlocksListItem (2) [38,622 -35x60] IMG Frame_Content_NoFill t1 s1.00
+            CompletedDecal [38,631 -35x42] IMG Element_Decal_SmallLogo t0 s-0.29 c0.16,0.16,0.12,0.15 | COL AOS:2a281f@0.15 40K:00ff60@0.15
+            Icon Frame [45,629 45x45] IMG Frame_Mini_Default t1 s1.00
+             Inset Frame [45,629 45x45] IMG Frame_Mini_BG_Passive t0 s0.90 | COL 40K:00fe60 AOS:e19f28
+             Icon [55,639 25x25] IMG Passive_Strength t0 s1.56
+             T-Title [95,632 0x18] TXT 'Unlock Name' 16 al1 c0.00,1.00,0.38,1.00 | COL 40K:00fe60 AOS:0050aa
+             T-Reward [95,658 0x14] TXT 'Unlocked: Reward' 12 al1 c0.72,0.62,0.00,1.00 | COL 0:ffffff 40K:b89f00 AOS:2a281f
+            Check Frame [-36,637 29x29] IMG Element_LevelPip_Empty t0 s1.81 c0.00,1.00,0.38,1.00 | COL 40K:00fe60 AOS:0050a7
+             Check [-32,642 19x19] COL 40K:00fe60 AOS:0050a7 | IMG Input_CheckBox_Check_Holo t0 s1.06 c0.00,1.00,0.38,1.00
+           UnlocksListItem (3) [38,689 -35x60] IMG Frame_Content_NoFill t1 s1.00
+            CompletedDecal [38,698 -35x42] COL AOS:2a281f@0.15 40K:00ff60@0.15 | IMG Element_Decal_SmallLogo t0 s-0.29 c0.16,0.16,0.12,0.15
+            Icon Frame [45,697 45x45] IMG Frame_Mini_Default t1 s1.00
+             Inset Frame [45,697 45x45] IMG Frame_Mini_BG_Passive t0 s0.90 | COL 40K:00fe60 AOS:e19f28
+             Icon [55,707 25x25] IMG Passive_Strength t0 s1.56
+             T-Title [95,699 0x18] TXT 'Unlock Name' 16 al1 c0.00,1.00,0.38,1.00 | COL 40K:00fe60 AOS:0050aa
+             T-Reward [95,725 0x14] TXT 'Unlocked: Reward' 12 al1 c0.72,0.62,0.00,1.00 | COL 0:ffffff 40K:b89f00 AOS:2a281f
+            Check Frame [-36,705 29x29] IMG Element_LevelPip_Empty t0 s1.81 c0.00,1.00,0.38,1.00 | COL 40K:00fe60 AOS:0050a7
+             Check [-32,710 19x19] COL 40K:00fe60 AOS:0050a7 | IMG Input_CheckBox_Check_Holo t0 s1.06 c0.00,1.00,0.38,1.00
+           UnlocksListItem (4) [38,757 -35x60] IMG Frame_Content_NoFill t1 s1.00
+            CompletedDecal [38,766 -35x42] COL AOS:2a281f@0.15 40K:00ff60@0.15 | IMG Element_Decal_SmallLogo t0 s-0.29 c0.16,0.16,0.12,0.15
+            Icon Frame [45,764 45x45] IMG Frame_Mini_Default t1 s1.00
+             Inset Frame [45,764 45x45] COL 40K:00fe60 AOS:e19f28 | IMG Frame_Mini_BG_Passive t0 s0.90
+             Icon [55,774 25x25] IMG Passive_Strength t0 s1.56
+             T-Title [95,767 0x18] TXT 'Unlock Name' 16 al1 c0.00,1.00,0.38,1.00 | COL 40K:00fe60 AOS:0050aa
+             T-Reward [95,793 0x14] TXT 'Unlocked: Reward' 12 al1 c0.72,0.62,0.00,1.00 | COL 0:ffffff 40K:b89f00 AOS:2a281f
+            Check Frame [-36,772 29x29] COL 40K:00fe60 AOS:0050a7 | IMG Element_LevelPip_Empty t0 s1.81 c0.00,1.00,0.38,1.00
+             Check [-32,777 19x19] IMG Input_CheckBox_Check_Holo t0 s1.06 c0.00,1.00,0.38,1.00 | COL 40K:00fe60 AOS:0050a7
+           UnlocksListItem (5) [38,824 -35x60] IMG Frame_Content_NoFill t1 s1.00
+            CompletedDecal [38,833 -35x42] COL AOS:2a281f@0.15 40K:00ff60@0.15 | IMG Element_Decal_SmallLogo t0 s-0.29 c0.16,0.16,0.12,0.15
+            Icon Frame [45,832 45x45] IMG Frame_Mini_Default t1 s1.00
+             Inset Frame [45,832 45x45] COL 40K:00fe60 AOS:e19f28 | IMG Frame_Mini_BG_Passive t0 s0.90
+             Icon [55,842 25x25] IMG Passive_Strength t0 s1.56
+             T-Title [95,834 0x18] TXT 'Unlock Name' 16 al1 c0.00,1.00,0.38,1.00 | COL 40K:00fe60 AOS:0050aa
+             T-Reward [95,860 0x14] TXT 'Unlocked: Reward' 12 al1 c0.72,0.62,0.00,1.00 | COL 0:ffffff 40K:b89f00 AOS:2a281f
+            Check Frame [-36,840 29x29] IMG Element_LevelPip_Empty t0 s1.81 c0.00,1.00,0.38,1.00 | COL 40K:00fe60 AOS:0050a7
+             Check [-32,845 19x19] IMG Input_CheckBox_Check_Holo t0 s1.06 c0.00,1.00,0.38,1.00 | COL 40K:00fe60 AOS:0050a7
+        Scrollbar Vertical [619,118 10x344] IMG Element_Scrollbar t1 s1.00
+          Handle [619,452 10x10] IMG Element_Slider t1 s1.00
+     NoExpandContainer - Unlock [658,105 282x369] IMG Frame_Content_NoFill t1 s1.00
+       Icon Frame [746,130 106x106] IMG Frame_Mini_Winged t1 s1.00
+        Icon [760,145 78x82] IMG C_MalumCaedo_01 t0 s1.44
+       T-Unlock Title [744,261 109x24] TXT 'Unlock Name' 21~13 al2 c0.00,1.00,0.38,1.00 | COL 0:ffffff 40K:00ff60 AOS:2a281f
+       T-Unlock Reward Label [731,310 135x21] TXT 'Unlocked: Reward' 18~13 al2 c1.00,0.87,0.00,1.00 | COL 40K:ffdd00 AOS:9a7600
+         Background [672,356 252x28] IMG Element_ProgressBar_Container t1 s1.00
+          Fill [678,378 0x0] IMG Element_ProgressBar_Bar t1 s1.00
+         T-Progress Slider [672,356 252x28] TXT '??/??' 18 al2 c0.00,0.00,0.00,1.00 | COL 0:ffffff 40K:ffffff AOS:ffffff
+        Completion Banner [672,356 252x28] COL 40K:00fe61 AOS:c49104 | IMG Element_Banner t1 s1.00 c0.00,1.00,0.38,1.00
+         T-Inline Header [672,356 252x28] TXT 'Complete' 18 al2 c0.00,0.00,0.00,1.00 | COL 0:ffffff 40K:000000 AOS:000000
+   BottomBorderButtonRow [20,504 920x40] 
+    LeftButtons [20,512 417x30] 
+     B-Back [20,512 88x30] IMG Button_Dataslate_Destructive t1 s1.00
+      Glyph BASE [35,516 20x20] IMG Glyph_XBox_A t0 s0.16
+      Text [62,519 30x15] TXT 'Back' 16 al2 c1.00,1.00,1.00,1.00 | COL  {hover AOS:000000@0.00 40K:000000@0.00}
+    RightButtons [450,512 490x30] 
+     B-Hide Completed [780,512 160x30] IMG Button_Dataslate_Default t1 s1.00
+      Glyph BASE [795,516 20x20] IMG Glyph_XBox_A t0 s0.16
+      Text [820,519 105x15] TXT 'Hide Completed' 16 al2 c1.00,1.00,1.00,1.00 | COL  {hover 40K:000000}

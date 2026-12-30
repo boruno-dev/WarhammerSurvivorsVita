@@ -1,0 +1,145 @@
+# objects: 14081  gameobjects: 2568  recttransforms: 2514
+
+## hit View - Achievements WS - NEW [name:View - Achievements WS - NEW]
+## path: Canvas - App > Safe Area > RestrictToMaxWidth > RestrictedWidthContainer > View - Achievements WS - NEW
+View - Achievements WS - NEW an=(0,0)..(1,1) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+  WS Layout Root - Full Screen Page an=(0,0)..(1,1) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+    WSUISiloBackground an=(0,0)..(1,1) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+      ExtendBeyondSafeArea an=(0,0)..(1,1) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+        40k an=(0,0)..(1,1) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+          Decals an=(0,0)..(1,1) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+            Scanlines an=(0,0)..(1,1) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+            Cracks an=(0,0.5)..(0.5,1) pos=(-17.2373,21.2937) size=(0,0) piv=(0,1)
+        AoS an=(0,0)..(1,1) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+      AoS Entire Screen an=(0,0)..(1,1) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+        Skulls Background an=(0,0)..(1,1) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+      AoS Within Safe Area an=(0,0)..(1,1) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+        BGTexture an=(0,0)..(1,1) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+        Decals an=(0,0)..(1,1) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+          Astral Map an=(0,0)..(1,1) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+    Mobile - Landscape an=(0,0)..(1,1) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+      Left Vertical Panel Group an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+        Panel - Unlocks List an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+          UnlockedTotalGroup an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+            Text - Label an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5) text=['Completed:', 'lang/ws_unlocks_total_unlocked']
+            Text - Value an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5) text=['??? of ???', '-']
+          Scroll View - Vertical an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+            Background an=(0,0)..(1,1) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+            Text - Nothing Unlocked an=(0.5,1)..(0.5,1) pos=(0,0) size=(1327,100) piv=(0.5,1) text="<!-Missing Translation [You haven't unlocked anything yet.]-!>"
+            Viewport an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0,1)
+              Mask an=(0,0)..(1,1) pos=(0,0) size=(-20,-20) piv=(0.5,0.5)
+                Content an=(0,0)..(1,1) pos=(0,10) size=(0,0) piv=(0,1)
+                  WSUIUnlocksListItem - Mobile an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+                    CompletedDecal an=(0,0.15)..(1,0.85) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+                    Icon Frame an=(0,0.5)..(0,0.5) pos=(70.5,0) size=(111,111) piv=(0.5,0.5)
+                      Inset Frame an=(0,0)..(1,1) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+                      Icon Underlay an=(0,0)..(1,1) pos=(0,0) size=(-46,-46) piv=(0.5,0.5)
+                      Icon an=(0,0)..(1,1) pos=(0,0) size=(-46,-46) piv=(0.5,0.5)
+                      CoinAwardIcon an=(0.55,0)..(1,0.45) pos=(0,0) size=(6,6) piv=(1,0)
+                      ButtonShineAnim an=(0,0)..(1,1) pos=(0,0) size=(-16,-16) piv=(0.5,0.5)
+                    Text Group an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+                      Text - Title an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5) text=['Unlock Name', '-']
+                      Text - Description an=(0,0.5)..(1,0.5) pos=(0,0.610001) size=(0,33.76) piv=(0.5,0.5) text='<!-Missing Translation [Complete something specific, maybe it was actually quite hard! Or maybe it was easy! Truncated info can go here too!]-!>'
+                      Text - Unlocks an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5) text=['Unlocked: Reward', '-']
+                    Check Frame an=(1,0.5)..(1,0.5) pos=(-20,0) size=(58,58) piv=(1,0.5)
+                      Check an=(0,0)..(1,1) pos=(0,0) size=(-20,-20) piv=(0.5,0.5)
+                  WSUIUnlocksListItem - Mobile (1) an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+                    CompletedDecal an=(0,0.15)..(1,0.85) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+                    Icon Frame an=(0,0.5)..(0,0.5) pos=(70.5,0) size=(111,111) piv=(0.5,0.5)
+                      Inset Frame an=(0,0)..(1,1) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+                      Icon Underlay an=(0,0)..(1,1) pos=(0,0) size=(-46,-46) piv=(0.5,0.5)
+                      Icon an=(0,0)..(1,1) pos=(0,0) size=(-46,-46) piv=(0.5,0.5)
+                      CoinAwardIcon an=(0.55,0)..(1,0.45) pos=(0,0) size=(6,6) piv=(1,0)
+                      ButtonShineAnim an=(0,0)..(1,1) pos=(0,0) size=(-16,-16) piv=(0.5,0.5)
+                    Text Group an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+                      Text - Title an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5) text=['Unlock Name', '-']
+                      Text - Description an=(0,0.5)..(1,0.5) pos=(0,0.610001) size=(0,33.76) piv=(0.5,0.5) text='<!-Missing Translation [Complete something specific, maybe it was actually quite hard! Or maybe it was easy! Truncated info can go here too!]-!>'
+                      Text - Unlocks an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5) text=['Unlocked: Reward', '-']
+                    Check Frame an=(1,0.5)..(1,0.5) pos=(-20,0) size=(58,58) piv=(1,0.5)
+                      Check an=(0,0)..(1,1) pos=(0,0) size=(-20,-20) piv=(0.5,0.5)
+                  WSUIUnlocksListItem - Mobile (2) an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+                    CompletedDecal an=(0,0.15)..(1,0.85) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+                    Icon Frame an=(0,0.5)..(0,0.5) pos=(70.5,0) size=(111,111) piv=(0.5,0.5)
+                      Inset Frame an=(0,0)..(1,1) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+                      Icon Underlay an=(0,0)..(1,1) pos=(0,0) size=(-46,-46) piv=(0.5,0.5)
+                      Icon an=(0,0)..(1,1) pos=(0,0) size=(-46,-46) piv=(0.5,0.5)
+                      CoinAwardIcon an=(0.55,0)..(1,0.45) pos=(0,0) size=(6,6) piv=(1,0)
+                      ButtonShineAnim an=(0,0)..(1,1) pos=(0,0) size=(-16,-16) piv=(0.5,0.5)
+                    Text Group an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+                      Text - Title an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5) text=['Unlock Name', '-']
+                      Text - Description an=(0,0.5)..(1,0.5) pos=(0,0.610001) size=(0,33.76) piv=(0.5,0.5) text='<!-Missing Translation [Complete something specific, maybe it was actually quite hard! Or maybe it was easy! Truncated info can go here too!]-!>'
+                      Text - Unlocks an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5) text=['Unlocked: Reward', '-']
+                    Check Frame an=(1,0.5)..(1,0.5) pos=(-20,0) size=(58,58) piv=(1,0.5)
+                      Check an=(0,0)..(1,1) pos=(0,0) size=(-20,-20) piv=(0.5,0.5)
+            Scrollbar Vertical an=(1,0)..(1,1) pos=(-22,-25) size=(20,-50) piv=(1,1)
+              Sliding Area an=(0,0)..(1,1) pos=(0,0) size=(-20,-20) piv=(0.5,0.5)
+                Handle an=(0,0)..(0,0) pos=(0,0) size=(20,20) piv=(0.5,0.5)
+      NoExpandContainer an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+        Right Layout Group an=(0,0)..(1,1) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+          Text - No Unlock Selected an=(0,1)..(0,1) pos=(494,-21.3073) size=(988,42.6145) piv=(0.5,0.5) text=['実績が未選択', 'lang/ws_unlocks_no_achievement_selected']
+          Selected Unlock Details an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+            Icon Frame an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+              Icon Underlay an=(0,0)..(1,1) pos=(0,-6) size=(-56,-48) piv=(0.5,0.5)
+              Icon an=(0,0)..(1,1) pos=(0,-6) size=(-56,-48) piv=(0.5,0.5)
+              CoinAwardIcon an=(0.65,0)..(1,0.35) pos=(0,0) size=(0,0) piv=(1,0)
+            Text - Title an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5) text=['Unlock Name', '-']
+            Text - Description an=(0,1)..(0,1) pos=(494,-378.87) size=(928,107.72) piv=(0.5,0.5) text='<!-Missing Translation [Complete something specific, maybe it was actually quite hard! Or maybe it was easy! Truncated info can go here too!]-!>'
+            Text - Reward Label an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5) text=['Unlocked: Reward', '-']
+            Completed & Progress Container an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+              Progress Bar an=(0,0)..(1,1) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+                Background an=(0,0)..(1,1) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+                Fill Area an=(0,0)..(1,1) pos=(0,0) size=(-20,-20) piv=(0.5,0.5)
+                  Fill an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+                Text - Paragraph - Mobile an=(0,0)..(1,1) pos=(0,0) size=(0,0) piv=(0.5,0.5) text='??/??'
+              Completion Banner an=(0,0)..(1,1) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+                Text - Paragraph - Mobile an=(0,0)..(1,1) pos=(0,0) size=(0,0) piv=(0.5,0.5) text=['Complete', 'lang/ws_unlocks_selectedObjective_complete']
+          Button - Hide Completed an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+            Glyph BASE an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+            Text an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5) text=['Hide Completed', '-']
+          LandscapeBackButtonGroup an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+            Bottom Background an=(0,0)..(1,1) pos=(0,0) size=(0,0) piv=(0.5,0)
+            Button - Back an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,1)
+              Glyph BASE an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+              Text an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5) text=['Back', 'lang/ws_menu_back']
+    Mobile - Portrait an=(0,0)..(1,1) pos=(0,0) size=(-0.00927734,0.382324) piv=(0.5,0.5)
+      NoExpandContainer an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+        Text - No Unlock Selected an=(0,0)..(1,1) pos=(0,0) size=(0,0) piv=(0.5,0.5) text=['No Objectives Selected', 'lang/ws_unlocks_no_achievement_selected']
+        Selected Unlock Details an=(0,0)..(1,1) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+          Icon Frame an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+            Icon Underlay an=(0,0)..(1,1) pos=(0,-6) size=(-56,-48) piv=(0.5,0.5)
+            Icon an=(0,0)..(1,1) pos=(0,-6) size=(-56,-48) piv=(0.5,0.5)
+            CoinAwardIcon an=(0.65,0)..(1,0.35) pos=(0,0) size=(0,0) piv=(1,0)
+          Unlock Details Text Group an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+            Text - Title an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5) text=['Unlock Name', '-']
+            Text - Description an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5) text='<!-Missing Translation [Description text for the selected unlock goes here, it can wrap to multiple lines.]-!>'
+            Text - Unlock Reward an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5) text=['Unlocks: Reward', '-']
+            Completed & Progress Container an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+              Progress Bar an=(0,0)..(1,1) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+                Background an=(0,0)..(1,1) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+                Fill Area an=(0,0)..(1,1) pos=(0,0) size=(-20,-20) piv=(0.5,0.5)
+                  Fill an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+                Text - Paragraph - Mobile an=(0,0)..(1,1) pos=(0,0) size=(0,0) piv=(0.5,0.5) text='??/??'
+              Completion Banner an=(0,0)..(1,1) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+                Text - Paragraph - Mobile an=(0,0)..(1,1) pos=(0,0) size=(0,0) piv=(0.5,0.5) text=['Complete', 'lang/ws_unlocks_selectedObjective_complete']
+      WSUIUnlocksListPanel an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+        Panel - UnlocksList an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+          Content an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+            UnlockedTotalGroup an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+              Text - Label an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5) text=['Completed:', 'lang/ws_unlocks_total_unlocked']
+              Text - Value an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5) text=['??? of ???', '-']
+            Scroll View - Vertical an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+              Background an=(0,0)..(1,1) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+              Viewport an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0,1)
+                Mask an=(0,0)..(1,1) pos=(0,0) size=(-20,-20) piv=(0.5,0.5)
+                  Content an=(0,0)..(1,1) pos=(0,10) size=(0,0) piv=(0,1)
+              Scrollbar Vertical an=(1,0)..(1,1) pos=(-22,-25) size=(20,-50) piv=(1,1)
+                Sliding Area an=(0,0)..(1,1) pos=(0,0) size=(-20,-20) piv=(0.5,0.5)
+                  Handle an=(0,0)..(0,0) pos=(0,0) size=(20,20) piv=(0.5,0.5)
+          Button - Hide Completed an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+            Glyph BASE an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+            Text an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5) text=['Hide Completed', '-']
+      PortraitBackButtonGroup an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+        Bottom Background an=(0,0)..(1,1) pos=(0,0) size=(0,0) piv=(0.5,0)
+        Button - Back an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,1)
+          Glyph BASE an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+          Text an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5) text=['Back', 'lang/ws_menu_back']

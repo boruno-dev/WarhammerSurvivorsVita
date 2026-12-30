@@ -1,0 +1,12 @@
+ BACK CONTROLLER - DO NOT D [425,-113 293x50] IMG Button_Default t1 s1.00
+  Glyph BASE [552,-106 32x35] IMG Glyph_XBox_A t0 s0.25
+  Text [591,-106 0x35] TXT '<!-Missing Translation [Back]-!>' 32~12 al2 c1.00,1.00,1.00,1.00
+ IgnoresSafeArea [0,0 960x544] 
+  Desktop [0,0 960x544] 
+   BorderMaxWidthContainer [0,0 960x60] 
+    Background Border [0,0 960x60] IMG Frame_Main_FloatingTop t1 s1.00
+       T-Page  Header [40,15 0x28] TXT '<!-Missing Translation [Page Header Name]-!>' 24 al1 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:2a281f
+        Icon [878,10 24x38] IMG Element_Header_Currency t0 s0.75
+        T-Page  Header [912,10 0x38] TXT '<!-Missing Translation [??????]-!>' 21 al4 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:2a281f
+   BorderMaxWidthContainer (1 [0,519 960x25] 
+    Background Border [0,504 960x40] IMG Frame_Main_FloatingBottom t1 s1.00

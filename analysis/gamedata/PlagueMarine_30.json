@@ -1,0 +1,13 @@
+{
+	"m_HideFlags": 1,
+	"m_Modification": {
+		"m_AddedComponents": [],
+		"m_AddedGameObjects": [],
+		"m_Modifications": [],
+		"m_RemovedComponents": [],
+		"m_RemovedGameObjects": [],
+		"m_TransformParent": { "m_FileID": 0, "m_PathID": 0 }
+	},
+	"m_RootGameObject": { "m_FileID": 2, "m_PathID": 1557 },
+	"m_SourcePrefab": { "m_FileID": 0, "m_PathID": 0 }
+}

@@ -1,0 +1,3 @@
+#!/bin/bash
+# d.sh 'Class$$Method' ... : f.sh with more noise removed and long names shortened
+bash "$(dirname "$0")/f.sh" "$@" | grep -vE 'throw_null|^ *(goto LAB|LAB_)|Enumerator_object___Dispose|a[0-9] = extraout|in_x[0-9]|^ *(else \{?|do \{|[a-z]RAM|return;)$|== NULL\)+ *(\{|goto.*)?$|= extraout|cRam|bRam|^\{$|^\}$' | sed -E 's/_MI_[A-Za-z0-9_]+//g; s/System_Collections_Generic_//g; s/VampireSurvivors_//g; s/\(List_T_ \*\)//g; s/\(undefined[0-9]* \*\)//g; s/\(void \*\)//g; s/\(long\)//g; s/Int32Enum/E/g; s/___?/./g; s/_TypeInfo->statics->/::/g; s/^( *)  /\1 /; s/  +/ /g' | cut -c1-${W:-170}

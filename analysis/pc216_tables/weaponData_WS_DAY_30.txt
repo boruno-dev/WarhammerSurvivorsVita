@@ -1,0 +1,584 @@
+{
+  "WS_40K_NEURO_GAUNTLET": [
+    {
+      "level": 1,
+      "sealable": true,
+      "bulletType": "WS_40K_NEURO_GAUNTLET",
+      "price": 10,
+      "name": "Neuro-Gauntlet",
+      "description": "",
+      "tips": "",
+      "texture": "40K_Items_FreeUpdate1",
+      "frameName": "W_Neurogauntlet.png",
+      "isUnlocked": false,
+      "placeholder": true,
+      "poolLimit": 50,
+      "rarity": 50,
+      "interval": 1500,
+      "repeatInterval": 200,
+      "power": 4,
+      "secondaryPower": 0.4,
+      "duration": 2000,
+      "area": 1,
+      "speed": 1,
+      "amount": 2,
+      "hitsWalls": true,
+      "chance": 0.1,
+      "critChance": 0,
+      "critMul": 0,
+      "silos": [
+        "WH_40K"
+      ],
+      "factionKeywords": [],
+      "keywords": [
+        "EVERSOR_ASSASSIN"
+      ],
+      "isMelee": true
+    }
+  ],
+  "WS_40K_SERVO_SKULL": [
+    {
+      "level": 1,
+      "sealable": true,
+      "bulletType": "WS_40K_SERVO_SKULL",
+      "price": 200,
+      "name": "Servoskull",
+      "description": "PLACEHOLDER",
+      "tips": "",
+      "texture": "40K_Items",
+      "frameName": "W_ServoSkull.png",
+      "isUnlocked": false,
+      "poolLimit": 25,
+      "rarity": 80,
+      "interval": 3000,
+      "repeatInterval": 200,
+      "power": 1,
+      "area": 1,
+      "speed": 1,
+      "amount": 1,
+      "duration": 2250,
+      "hitBoxDelay": 500,
+      "intervalDependsOnDuration": false,
+      "unexcludeSelf": true,
+      "silos": [
+        "WH_40K"
+      ],
+      "factionKeywords": [
+      ],
+      "keywords": [
+        "INQUISITOR"
+      ]
+    },
+    {
+      "speed": 0.2,
+      "duration": 500
+    },
+    {
+      "power": 0.2
+    },
+    {
+      "amount": 1
+    },
+    {
+      "customDesc": 10
+    },
+    {
+      "customDesc": 10
+    },
+    {
+      "speed": 0.2,
+      "duration": 1000
+    },
+    {
+      "amount": 1,
+      "customDesc": 1000
+    }
+  ],
+  "WS_40K_SERVO_SKULL_EXPLOSION": [
+    {
+      "level": 1,
+      "bulletType": "WS_40K_SERVO_SKULL_EXPLOSION",
+      "name": "Servoskull Explosion",
+      "description": "",
+      "tips": "",
+      "texture": "items",
+      "frameName": "dummyFire.png",
+      "hidden": true,
+      "alwaysHidden": true,
+      "isUnlocked": false,
+      "isSpecialOnly": true,
+      "hitVFX": 0,
+      "poolLimit": 100,
+      "rarity": 0,
+      "interval": 500,
+      "repeatInterval": 50,
+      "power": 1,
+      "area": 1,
+      "speed": 1,
+      "amount": 1,
+      "duration": 300,
+      "hitsWalls": true,
+      "silos": [
+        "WH_40K"
+      ]
+    }
+  ],
+  "WS_40K_NARTHECIUM": [
+    {
+      "level": 1,
+      "placeholder": true,
+      "sealable": true,
+      "hidden": false,
+      "bulletType": "WS_40K_NARTHECIUM",
+      "name": "Narthecium",
+      "description": "Restores Wounds based on Skill and Toughness.",
+      "tips": "",
+      "texture": "40K_Items_FreeUpdate1",
+      "frameName": "W_Narthecium.png",
+      "isUnlocked": false,
+      "poolLimit": 120,
+      "rarity": 100,
+      "interval": 30000,
+      "repeatInterval": 750,
+      "duration": 1500,
+      "power": 10,
+      "area": 1,
+      "speed": 1,
+      "amount": 1,
+      "hitsWalls": false,
+      "knockback": 0,
+      "silos": [
+        "WH_40K"
+      ],
+      "factionKeywords": [],
+      "keywords": []
+    },
+    {
+      "amount": 1,
+      "interval": -2000
+    },
+    {
+      "interval": -2000
+    },
+    {
+      "amount": 1,
+      "interval": -2000
+    },
+    {
+      "interval": -2000
+    },
+    {
+      "amount": 1,
+      "interval": -2000
+    },
+    {
+      "interval": -2000
+    },
+    {
+      "interval": -2000
+    }
+  ],
+  "WS_40K_NARTHECIUM_HEAL_EXPLOSION": [
+    {
+      "placeholder": true,
+      "level": 1,
+      "bulletType": "WS_40K_NARTHECIUM_HEAL_EXPLOSION",
+      "frameName": "Pickup_Frag_Grenade",
+      "texture": "40K_Items",
+      "hidden": true,
+      "alwaysHidden": true,
+      "isUnlocked": false,
+      "isSpecialOnly": true,
+      "rarity": 50,
+      "poolLimit": 10,
+      "description": "",
+      "silos": [
+        "WH_40K"
+      ]
+    }
+  ],
+  "WS_40K_CONDEMNOR_BOLTGUN": [
+    {
+      "isUnlocked": false,
+      "level": 1,
+      "sealable": true,
+      "bulletType": "WS_40K_CONDEMNOR_BOLTGUN",
+      "price": 400,
+      "name": "Condemnor Boltgun",
+      "description": "",
+      "tips": "",
+      "texture": "40K_Items_FreeUpdate1",
+      "frameName": "W_Condemnor.png",
+      "hitVFX": 3,
+      "poolLimit": 100,
+      "rarity": 50,
+      "interval": 6000,
+      "repeatInterval": 300,
+      "hitBoxDelay": 1000,
+      "power": 0.2,
+      "area": 1,
+      "speed": 1,
+      "amount": 1,
+      "duration": 1000,
+      "chance": 0.01,
+      "hitsWalls": false,
+      "silos": [
+        "WH_40K"
+      ],
+      "keywords": [
+        "INQUISITOR"
+      ]
+    },
+    {
+      "amount": 1
+    },
+    {
+      "power": 0.5
+    },
+    {
+      "area": 0.05
+    },
+    {
+      "power": 0.5
+    },
+    {
+      "area": 0.05
+    },
+    {
+      "power": 0.5
+    },
+    {
+      "area": 0.05
+    }
+  ],
+  "WS_AOS_BATTLE_HORN": [
+    {
+      "level": 1,
+      "sealable": true,
+      "bulletType": "WS_AOS_BATTLE_HORN",
+      "price": 200,
+      "name": "Battle Horn",
+      "description": "Fires growing pulses of sound in the faced direction.",
+      "texture": "AOS_Items_FreeUpdate1",
+      "frameName": "W_BattleHorn.png",
+      "isUnlocked": true,
+      "hidden": false,
+      "poolLimit": 100,
+      "rarity": 50,
+      "interval": 3500,
+      "repeatInterval": 900,
+      "power": 0.8,
+      "area": 1.2,
+      "speed": 0.6,
+      "amount": 1,
+      "hitsWalls": false,
+      "critChance": 0,
+      "critMul": 1,
+      "knockback": 20,
+      "duration": 900,
+      "penetrating": 1,
+      "placeholder": true,
+      "silos": [
+        "WH_AOS"
+      ],
+      "factionKeywords": [
+        "ORDER"
+      ],
+      "keywords": []
+    },
+    {
+      "penetrating": 1,
+      "area": 0.2
+    },
+    {
+      "amount": 1,
+      "duration": 400
+    },
+    {
+      "power": 1
+    },
+    {
+      "penetrating": 1,
+      "interval": -500
+    },
+    {
+      "amount": 1,
+      "duration": 400
+    },
+    {
+      "power": 0.5,
+      "area": 0.2
+    },
+    {
+      "duration": 400,
+      "interval": -500
+    }
+  ],
+  "WS_AOS_HEARTSEEKER_BOW":  [
+    {
+      "level": 1,
+      "placeholder": true,
+      "sealable": true,
+      "bulletType": "WS_AOS_HEARTSEEKER_BOW",
+      "price": 0,
+      "name": "Heartseeker Bow",
+      "description": "PLACEHOLDER",
+      "texture": "AOS_Items_FreeUpdate1",
+      "frameName": "W_HeartseekerBow.png",
+      "isUnlocked": false,
+      "poolLimit": 20,
+      "rarity": 20,
+      "interval": 3000,
+      "repeatInterval": 250,
+      "duration": 3500,
+      "penetrating": 7,
+      "power": 1,
+      "area": 1,
+      "speed": 2,
+      "amount": 1,
+      "chance": 0,
+      "critChance": 0.2,
+      "critMul": 2,
+      "hitsWalls": false,
+      "silos": [
+        "WH_AOS"
+      ],
+      "factionKeywords": [
+        "DAUGHTERS_OF_KHAINE"
+      ]
+    },
+    {
+      "speed": 0.25,
+      "interval": -500
+    },
+    {
+      "penetrating": 7,
+      "power": 1
+    },
+    {
+      "area": 0.2,
+      "interval": -500
+    },
+    {
+      "penetrating": 7,
+      "power": 1
+    },
+    {
+      "area": 0.2,
+      "interval": -500
+    },
+    {
+      "penetrating": 7,
+      "power": 1
+    },
+    {
+      "speed": 0.25,
+      "interval": -500
+    }
+  ],
+  "WS_AOS_HEARTSEEKER_BOW_HEAVY":  [
+    {
+      "level": 1,
+      "placeholder": true,
+      "bulletType": "WS_AOS_HEARTSEEKER_BOW_HEAVY",
+      "price": 0,
+      "name": "Heartseeker Bow Heavy",
+      "description": "PLACEHOLDER",
+      "texture": "AOS_Items",
+      "frameName": "W_GhostOfRhea.png",
+      "isUnlocked": false,
+      "poolLimit": 20,
+      "rarity": 20,
+      "area": 1,
+      "speed": 3,
+      "amount": 1,
+      "penetrating": 50,
+      "isSpecialOnly": true,
+      "alwaysHidden": true,
+      "hidden": true,
+      "chance": 0,
+      "hitsWalls": false,
+      "silos": [
+        "WH_AOS"
+      ],
+      "factionKeywords": [
+      ]
+    }
+  ],
+  "WS_AOS_RUNIC_WAR_IRON": [
+    {
+      "level": 1,
+      "sealable": true,
+      "bulletType": "WS_AOS_RUNIC_WAR_IRON",
+      "name": "Runic War Iron",
+      "description": "Whirling vertical War Irons and runes.",
+      "tips": "",
+      "texture": "AOS_Items_FreeUpdate1",
+      "frameName": "W_RunicWarIron.png",
+      "hidden": true,
+      "isUnlocked": false,
+      "poolLimit": 100,
+      "rarity": 50,
+      "interval": 2000,
+      "repeatInterval": 300,
+      "power": 1,
+      "secondaryPower": 1,
+      "area": 1,
+      "speed": 0.8,
+      "amount": 2,
+      "hitsWalls": false,
+      "duration": 1000,
+      "silos": [
+        "WH_AOS"
+      ],
+      "factionKeywords":[
+        "FYRESLAYERS"
+      ]
+    },
+    {
+      "area" : 1
+    },
+    {
+      "duration": 750,
+      "interval": 1200
+    },
+    {
+      "amount": 1,
+      "power": 0.1
+    },
+    {
+      "area": 0.25
+    },
+    {
+      "amount": 1,
+      "power": 0.2
+    },
+    {
+      "duration": 750,
+      "interval": 1200
+    },
+    {
+      "area": 0.5
+    }
+  ],
+  "WS_AOS_SACRIFICIAL_WEAPON": [
+    {
+      "level": 1,
+      "sealable": true,
+      "bulletType": "WS_AOS_SACRIFICIAL_WEAPON",
+      "price": 0,
+      "name": "Sacrificial Weapon",
+      "description": "PLACEHOLDER",
+      "texture": "AOS_Items",
+      "frameName": "W_SacrificialWeapon.png",
+      "hidden": true,
+      "isUnlocked": false,
+      "poolLimit": 20,
+      "rarity": 20,
+      "interval": 4000,
+      "repeatInterval": 100,
+      "power": 0.6,
+      "secondaryPower": 1.5,
+      "area": 1,
+      "speed": 1,
+      "amount": 6,
+      "duration": 2000,
+      "hitsWalls": false,
+      "placeholder": true,
+      "silos": [
+        "WH_AOS"
+      ],
+      "factionKeywords": [
+        "DAUGHTERS_OF_KHAINE"
+      ]
+    },
+    {
+      "interval": -200
+    },
+    {
+      "amount": 1
+    },
+    {
+      "power": 0.4,
+      "customDesc": 20,
+      "customDescLevel": 0
+    },
+    {
+      "amount": 1,
+      "customDesc": 5,
+      "customDescLevel": 1
+    },
+    {
+      "area": 0.1,
+      "customDesc": 20,
+      "customDescLevel": 0
+    },
+    {
+      "amount": 1,
+      "customDesc": 5,
+      "customDescLevel": 1
+    },
+    {
+      "power": 0.4,
+      "customDesc": 20,
+      "customDescLevel": 0
+    }
+  ],
+  "WS_AOS_BLOOD_RITUAL": [
+    {
+      "level": 1,
+      "sealable": true,
+      "bulletType": "WS_AOS_BLOOD_RITUAL",
+      "price": 800,
+      "name": "Blood Ritual",
+      "description": "",
+      "tips": "",
+      "texture": "AOS_Items",
+      "frameName": "W_BloodRitual.png",
+      "evoSynergy": [
+        "WS_VETERANCY"
+      ],
+      "isUnlocked": false,
+      "poolLimit": 10,
+      "rarity": 60,
+      "interval": 90000,
+      "duration": 5000,
+      "repeatInterval": 0,
+      "power": 0,
+      "area": 1,
+      "speed": 1,
+      "amount": 1,
+      "knockback": 0,
+      "chance": 0.1,
+      "hitsWalls": false,
+      "customDescValue": "%0% chance to not erase items.",
+      "silos": [
+        "WH_AOS"
+      ]
+    },
+    {
+      "interval": -10000
+    },
+    {
+      "chance": 0.25,
+      "customDesc": 25
+    },
+    {
+      "interval": -10000
+    },
+    {
+      "chance": 0.2,
+      "customDesc": 45
+    },
+    {
+      "interval": -5000
+    },
+    {
+      "chance": 0.2,
+      "customDesc": 65
+    },
+    {
+      "interval": -5000
+    }
+  ]
+}

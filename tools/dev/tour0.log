@@ -1,0 +1,367 @@
+save loaded: coins 0 / 0, objectives 0, victories 0 / 0
+stage banners missing=0 (fallback rects drawn for those)
+textures loaded failures=0 pages=18 video_kb=79872 main_kb=165888 in 3954 ms
+music: track app0:music_0.wav (stage 0)
+sfx ready: port=1 thread=1073741915 load_failures=0 wsfx=78 wsfx_failures=0 frames=[fire=37125 hit=3185 hurt=6998 pickup=52302 levelup=239587 boss=229720 boom=22992]
+boot dev=1 autotest=0 (file=0) stick=120,124
+walls: stage 0, 64x64 cells, repeats 1, 83 shapes in 770 places, walkable 0 flyable 0 runs
+map mesh: stage 0 quads=7544 chunks=4x4 353 KB
+stage 0: Imperial Bastion (timelimit=1500s clock=1 pspd=1.35 espd=1.25 gold=1.3 hp=1 zoom=1.15 camscale=1.193 destr=0)
+reset hero=Malum Caedo weapon=Chainsword lv=1 player_level=1 hp=120 speed=111 magnet=30 pos=908,1050 open=1 roam=0
+hero death atlas hero=0 app0:hdeath0.lzt load=0
+map objects: 15 of 28
+walls: stage 0, 64x64 cells, repeats 1, 83 shapes in 770 places, walkable 0 flyable 0 runs
+stage 0: Imperial Bastion (timelimit=1500s clock=1 pspd=1.35 espd=1.25 gold=1.3 hp=1 zoom=1.15 camscale=1.193 destr=0)
+reset hero=Malum Caedo weapon=Chainsword lv=1 player_level=1 hp=120 speed=111 magnet=30 pos=908,1050 open=1 roam=0
+hero death atlas hero=0 app0:hdeath0.lzt load=0
+map objects: 15 of 28
+walls: stage 0, 64x64 cells, repeats 1, 83 shapes in 770 places, walkable 0 flyable 0 runs
+stage 0: Imperial Bastion (timelimit=1500s clock=1 pspd=1.35 espd=1.25 gold=1.3 hp=1 zoom=1.15 camscale=1.193 destr=0)
+reset hero=Malum Caedo weapon=Chainsword lv=1 player_level=1 hp=171 speed=111 magnet=30 pos=908,1050 open=1 roam=0
+hero death atlas hero=0 app0:hdeath0.lzt load=0
+map objects: 16 of 28
+MECH cards, level 2 luck 1.25: four 0.214, held 0.763 a hand (last 0.290), wargear 0.475, shown again after a reroll 0.000, doubles 0
+walls: stage 0, 64x64 cells, repeats 1, 83 shapes in 770 places, walkable 0 flyable 0 runs
+stage 0: Imperial Bastion (timelimit=1500s clock=1 pspd=1.35 espd=1.25 gold=1.3 hp=1 zoom=1.15 camscale=1.193 destr=0)
+reset hero=Malum Caedo weapon=Chainsword lv=1 player_level=1 hp=171 speed=111 magnet=30 pos=908,1050 open=1 roam=0
+hero death atlas hero=0 app0:hdeath0.lzt load=0
+map objects: 16 of 28
+MECH cards, level 3 luck 1.25: four 0.191, held 0.751 a hand (last 0.304), wargear 0.463, shown again after a reroll 0.000, doubles 0
+walls: stage 0, 64x64 cells, repeats 1, 83 shapes in 770 places, walkable 0 flyable 0 runs
+stage 0: Imperial Bastion (timelimit=1500s clock=1 pspd=1.35 espd=1.25 gold=1.3 hp=1 zoom=1.15 camscale=1.193 destr=0)
+reset hero=Malum Caedo weapon=Chainsword lv=1 player_level=1 hp=171 speed=111 magnet=30 pos=908,1050 open=1 roam=0
+hero death atlas hero=0 app0:hdeath0.lzt load=0
+map objects: 16 of 28
+MECH cards, level 20 luck 1.25: four 0.184, held 2.067 a hand (last 0.980), wargear 1.536, shown again after a reroll 0.545, doubles 0
+walls: stage 0, 64x64 cells, repeats 1, 83 shapes in 770 places, walkable 0 flyable 0 runs
+stage 0: Imperial Bastion (timelimit=1500s clock=1 pspd=1.35 espd=1.25 gold=1.3 hp=1 zoom=1.15 camscale=1.193 destr=0)
+reset hero=Malum Caedo weapon=Chainsword lv=1 player_level=1 hp=171 speed=111 magnet=30 pos=908,1050 open=1 roam=0
+hero death atlas hero=0 app0:hdeath0.lzt load=0
+map objects: 14 of 28
+MECH chest 3/10/50 at luck 1.00: none 4356, 1 4443, 3 911, 5 290 of 10000; the same minute 1 more
+MECH chest 0/30/70 at luck 1.00: none 2037, 1 4971, 3 2992, 5 0 of 10000; the same minute 1 more
+MECH 10 s of 0.5 regeneration: 10.00 -> 14.50; a heal of 10 then gives
+MECH   15.00
+8 guards at map object 11
+MECH pull 0: magnet 30, taken after 0.58 s, furthest 72 px
+MECH pull 1: magnet 30, still there after 3.00 s, furthest 42 px
+MECH pull 2: magnet 30, taken after 0.80 s, furthest 134 px
+MECH pull 3: magnet 30, taken after 0.32 s, furthest 100 px
+MECH 700 gems: 400 lie there, worth 7000 of 7000
+MECH lights after 5 min standing: 10 (most 10 of 10), nearest 456 px, 0 in sight
+Marneus Calgar follows with Power Fist
+Celestine follows with Ardent Blade
+MECH Marneus Calgar after 0 levels: weapon Power Fist 1, second - 0; power 1.12 reload 1.00 attacks 0 area 1.00 speed 1.00 move 111 px/s
+MECH Celestine after 0 levels: weapon Ardent Blade 1, second - 0; power 1.12 reload 1.00 attacks 0 area 1.00 speed 1.00 move 156 px/s
+MECH Marneus Calgar after 1 levels: weapon Power Fist 1, second Chainsword 1; power 1.12 reload 1.00 attacks 0 area 1.00 speed 1.00 move 111 px/s
+MECH Celestine after 1 levels: weapon Ardent Blade 2, second - 0; power 1.13 reload 1.00 attacks 0 area 1.00 speed 1.00 move 156 px/s
+MECH Marneus Calgar after 8 levels: weapon Power Fist 1, second Chainsword 7; power 1.22 reload 1.00 attacks 0 area 1.00 speed 1.00 move 111 px/s
+MECH Celestine after 8 levels: weapon Ardent Blade 8, second - 0; power 1.30 reload 1.00 attacks 0 area 1.00 speed 1.00 move 156 px/s
+MECH Marneus Calgar after 13 levels: weapon Power Fist 1, second Chainsword 7; power 1.62 reload 0.92 attacks 0 area 1.00 speed 1.00 move 111 px/s
+MECH Celestine after 13 levels: weapon Ardent Blade 8, second - 0; power 1.75 reload 0.92 attacks 0 area 1.00 speed 1.00 move 156 px/s
+MECH Marneus Calgar after 24 levels: weapon Power Fist 1, second Chainsword 7; power 1.62 reload 0.60 attacks 2 area 1.50 speed 1.00 move 111 px/s
+MECH Celestine after 24 levels: weapon Ardent Blade 8, second - 0; power 1.86 reload 0.60 attacks 2 area 1.50 speed 1.00 move 156 px/s
+MECH rescued at level 1: power and area 2.120, five levels on 2.170
+MECH rescued at level 40: power and area 2.120, five levels on 2.170
+MECH pace burning 1.50 poisoned 0.80 both 1.30
+MECH their wargear for evolutions: strength 5 reload 5 attacks 2 range 5 skill 1 wounds 0
+MECH followers, hero walking: -78,-16 and -68,30 px off him
+MECH followers, hero standing: -46,-21 and -45,36 px off him
+MECH followers, hero walking: 71,-20 and 71,27 px off him
+MECH the hero's own numbers are unchanged after a rescued hero's turn
+walls: stage 0, 64x64 cells, repeats 1, 83 shapes in 770 places, walkable 0 flyable 0 runs
+stage 0: Imperial Bastion (timelimit=1500s clock=1 pspd=1.35 espd=1.25 gold=1.3 hp=1 zoom=1.15 camscale=1.193 destr=0)
+reset hero=Malum Caedo weapon=Chainsword lv=1 player_level=1 hp=171 speed=111 magnet=30 pos=908,1050 open=1 roam=0
+hero death atlas hero=0 app0:hdeath0.lzt load=0
+map objects: 15 of 28
+ready state=11 xp_next=50
+8 guards at map object 12
+TOUR 0 mechcheck state=11
+walls: stage 0, 64x64 cells, repeats 1, 83 shapes in 770 places, walkable 0 flyable 0 runs
+stage 0: Imperial Bastion (timelimit=1500s clock=1 pspd=1.35 espd=1.25 gold=1.3 hp=1 zoom=1.15 camscale=1.193 destr=0)
+reset hero=Malum Caedo weapon=Chainsword lv=1 player_level=1 hp=120 speed=111 magnet=30 pos=908,1050 open=1 roam=0
+hero death atlas hero=0 app0:hdeath0.lzt load=0
+map objects: 15 of 28
+evolved: Chainsword -> Eviscerator Chainsword
+chest: 1 prizes, 122 coins, first Eviscerator Chainsword
+objective complete: WS_40K_Survive_Small
+objective complete: WS_40K_Collect_MunitorumDataslate
+objective complete: WS_40K_Evolve_Chainsword
+objective complete: WS_Shared_Evolve_AnyWeapon
+evolved: Lasgun -> Meltagun
+chest: 1 prizes, 120 coins, first Meltagun
+objective complete: WS_40K_ReachWeaponLevel_Lasgun
+objective complete: WS_40K_Evolve_Lasgun
+evolved: Boltgun -> Heavy Bolter
+chest: 1 prizes, 116 coins, first Heavy Bolter
+objective complete: WS_40K_ReachWeaponLevel_Boltgun
+objective complete: WS_40K_Evolve_Boltgun
+evolved: Shield of Faith -> Emperor's Wrath
+chest: 1 prizes, 143 coins, first Emperor's Wrath
+objective complete: WS_40K_Evolve_ShieldOfFaith
+evolved: Flamer -> Heavy Flamer
+chest: 1 prizes, 101 coins, first Heavy Flamer
+objective complete: WS_40K_Evolve_Flamer
+evolved: Combat Shotgun -> Executioner shotgun
+chest: 1 prizes, 133 coins, first Executioner shotgun
+objective complete: WS_40K_Evolve_CombatShotgun
+evolved: Whirlwind Battery -> Orbital Bombardment
+chest: 1 prizes, 142 coins, first Orbital Bombardment
+objective complete: WS_40K_Evolve_WhirlwindBattery
+evolved: Frag Grenade -> Ripper Pistol
+chest: 1 prizes, 129 coins, first Ripper Pistol
+objective complete: WS_40K_Evolve_FragGrenade
+evolved: Mechanical Bite -> Remote Detonation
+chest: 1 prizes, 140 coins, first Remote Detonation
+objective complete: WS_40K_Evolve_MechanicalBite
+evolved: Power Klaw -> Bale Eye
+chest: 1 prizes, 136 coins, first Bale Eye
+objective complete: WS_40K_Evolve_PowerClaw
+evolved: Power Fist -> Gauntlets Of Ultramar
+chest: 1 prizes, 100 coins, first Gauntlets Of Ultramar
+objective complete: WS_40K_ReachWeaponLevel_PowerFist
+objective complete: WS_40K_Collect_CodexAstartes
+objective complete: WS_40K_Evolve_PowerFist
+evolved: Ardent Blade -> Weapon of the Matriarch
+chest: 1 prizes, 98 coins, first Weapon of the Matriarch
+objective complete: WS_40K_ReachWeaponLevel_TacticalRock
+objective complete: WS_40K_Collect_TacticalRock
+objective complete: WS_40K_Evolve_ArdentBlade
+evolved: Storm Bolter -> Assault Cannon
+chest: 1 prizes, 84 coins, first Assault Cannon
+objective complete: WS_40K_Evolve_StormBolter
+evolved: Battle Cannon -> Side Sponsons
+chest: 1 prizes, 94 coins, first Side Sponsons
+objective complete: WS_40K_Evolve_BattleCannon
+evolved: Spear of the Faithful -> Thorn of the White Rose
+chest: 1 prizes, 110 coins, first Thorn of the White Rose
+objective complete: WS_40K_Evolve_SpearOfTheFaithful
+evolved: Crozius Arcanum -> Benediction of Fury
+chest: 1 prizes, 148 coins, first Benediction of Fury
+objective complete: WS_40K_Evolve_CroziusArcanum
+objective complete: WS_Shared_Collect_Currency_InRun
+evolved: Smite -> Fury of the Ancients
+chest: 1 prizes, 98 coins, first Fury of the Ancients
+objective complete: WS_40K_Collect_ArdCoat
+objective complete: WS_40K_Evolve_Smite
+evolved: Fidelis -> Purgator Mirabilis
+chest: 1 prizes, 159 coins, first Purgator Mirabilis
+objective complete: WS_40K_Evolve_Fidelis
+evolved: Tempest Axes -> Whirlwind Axes
+chest: 1 prizes, 143 coins, first Whirlwind Axes
+evolved: Brace of Pistols -> Duelling Pistols
+chest: 1 prizes, 142 coins, first Duelling Pistols
+evolved: Nebulous Sea-Fog -> Aquatic Illusions
+chest: 1 prizes, 139 coins, first Aquatic Illusions
+evolved: Fusil-Cannon -> Long-Fusil
+chest: 1 prizes, 118 coins, first Long-Fusil
+evolved: Boltstorm Pistol -> Typhoon Crossbow
+chest: 1 prizes, 160 coins, first Typhoon Crossbow
+evolved: Grandblade -> Celestial Greatsword
+chest: 1 prizes, 140 coins, first Celestial Greatsword
+evolved: Cyclone Sword -> Voice of the God-King
+chest: 1 prizes, 94 coins, first Voice of the God-King
+evolved: Flintlock Pistols -> Aqshian Firestakes
+chest: 1 prizes, 92 coins, first Aqshian Firestakes
+evolved: Fyrestorm Greataxe -> Zangrom-Thaz
+chest: 1 prizes, 113 coins, first Zangrom-Thaz
+evolved: Stormcharged Warhammer -> Uskavar the Sunderer
+chest: 1 prizes, 125 coins, first Uskavar the Sunderer
+evolved: Brazier Staff -> Master of Runes
+chest: 1 prizes, 92 coins, first Master of Runes
+evolved: Twin-Tailed Cat -> Enchanted Glove
+chest: 1 prizes, 156 coins, first Enchanted Glove
+evolved: Uskavar the Sunderer -> Ghal Maraz
+chest: 1 prizes, 112 coins, first Ghal Maraz
+evolved: Blade of the High Heavens -> Thengavar
+chest: 1 prizes, 156 coins, first Thengavar
+evolved: Poisoned Throwing Knives -> Bladed Vortex
+chest: 1 prizes, 108 coins, first Bladed Vortex
+evolved: Rope & Grapnel -> Ghost of Rhea
+chest: 1 prizes, 104 coins, first Ghost of Rhea
+evolved: Mystical Ward -> Warding Lantern
+chest: 1 prizes, 155 coins, first Warding Lantern
+evolved: Nuln Oil -> Mordant Earth
+chest: 1 prizes, 168 coins, first Mordant Earth
+objective complete: WS_40K_Evolve_NulnOil
+evolved: D6 Dice -> Sustained Fire Dice
+chest: 1 prizes, 130 coins, first Sustained Fire Dice
+objective complete: WS_40K_ReachWeaponLevel_D6Dice
+objective complete: WS_40K_Evolve_D6Dice
+evolved: Storm Eagle Rocket -> Deathstrike Missile
+chest: 1 prizes, 140 coins, first Deathstrike Missile
+objective complete: WS_40K_Evolve_StormEagleRocket
+objective complete: WS_40K_UnlockAll_StandardEvolution
+objective complete: WS_40K_UnlockAll_StandardEvolution_2
+EVO 38 of 38 evolutions happen
+milestone t=212s kills=148 level=9 hp=171 enemies=0
+boss Termagant (at 60s) spawned at time=212s hp=800 speed=40 chest=2
+boss Termagant (at 180s) spawned at time=212s hp=800 speed=40 chest=0
+8 guards at map object 12
+milestone t=212s kills=148 level=9 hp=171 enemies=48
+milestone t=212s kills=148 level=9 hp=171 enemies=48
+milestone t=212s kills=148 level=9 hp=171 enemies=48
+milestone t=212s kills=148 level=9 hp=171 enemies=48
+milestone t=212s kills=148 level=9 hp=171 enemies=48
+milestone t=212s kills=148 level=9 hp=171 enemies=48
+TOUR 1 evocheck state=11
+effects of universe 1 in video memory: 8 pages moved in 46 ms, video_kb=77824 main_kb=168960
+walls: stage 6, 64x64 cells, repeats 1, 43 shapes in 371 places, walkable 0 flyable 0 runs
+map mesh: stage 6 quads=4931 chunks=4x4 231 KB
+music: track app0:music_6.wav (stage 6)
+stage 6: The Great Parch (timelimit=1500s clock=1 pspd=1.1 espd=1.1 gold=1 hp=1 zoom=1.15 camscale=1.193 destr=3)
+reset hero=Neave Blacktalon weapon=Tempest Axes lv=1 player_level=1 hp=100 speed=109 magnet=30 pos=1285,1468 open=1 roam=0
+hero death atlas hero=22 app0:hdeath22.lzt load=0
+map objects: 14 of 23
+walls: stage 15, 130x128 cells, repeats 1, 19 shapes in 13775 places, walkable 34 flyable 32 runs
+map mesh: stage 15 quads=21540 chunks=9x8 1009 KB
+music: track app0:music_15.wav (stage 15)
+stage 15: Necropolis (timelimit=1500s clock=1 pspd=1 espd=1 gold=1 hp=1 zoom=2.85 camscale=1.193 destr=0)
+reset hero=Neave Blacktalon weapon=Tempest Axes lv=1 player_level=1 hp=142 speed=99 magnet=30 pos=1025,1739 open=1 roam=0
+hero death atlas hero=22 app0:hdeath22.lzt load=0
+map objects: 2 of 3
+finale 2 begins, relics put aside
+FIN phase 0 after 0 s
+finale 2: phase 1 at 26s (level 1, 1 weapons, 0 followers, kills 0)
+FIN phase 1 after 26 s
+milestone t=30s kills=0 level=1 hp=142 enemies=1
+finale 2: phase 2 at 31s (level 1, 1 weapons, 0 followers, kills 0)
+FIN phase 2 after 33 s
+LEVEL UP -> level 2, choices: Flintlock Pistols | Brace of Pistols | Twin-Tailed Cat | 
+Hanniver Toll follows with Flintlock Pistols
+choice applied: Flintlock Pistols (weapons=2 hp=142/142 might=1.12)
+LEVEL UP -> level 3, choices: Brace of Pistols | Gauntlet | Fusil-Cannon | 
+Armand Callis follows with Brace of Pistols
+choice applied: Brace of Pistols (weapons=3 hp=142/142 might=1.12)
+LEVEL UP -> level 4, choices: Tempest Axes | Brazier Staff | Grandblade | 
+Ulgromthier follows with Brazier Staff
+choice applied: Brazier Staff (weapons=4 hp=142/142 might=1.12)
+LEVEL UP -> level 5, choices: Brazier Staff | Mystical Ward | Tempest Axes | 
+Valius The Keeper Aqshian follows with Mystical Ward
+choice applied: Mystical Ward (weapons=5 hp=142/142 might=1.12)
+LEVEL UP -> level 6, choices: Fusil-Cannon | Flintlock Pistols | Tempest Axes | 
+Freeguild Fusilier follows with Fusil-Cannon
+choice applied: Fusil-Cannon (weapons=6 hp=142/142 might=1.12)
+LEVEL UP -> level 7, choices: Tempest Axes | Gauntlet | Brazier Staff | 
+choice applied: Tempest Axes (weapons=6 hp=142/142 might=1.12)
+LEVEL UP -> level 8, choices: Flintlock Pistols | Liquid Green Stuff | Tempest Axes | 
+choice applied: Flintlock Pistols (weapons=6 hp=142/142 might=1.12)
+LEVEL UP -> level 9, choices: Fusil-Cannon | Mystical Ward | Tempest Axes | 
+choice applied: Fusil-Cannon (weapons=6 hp=142/142 might=1.12)
+LEVEL UP -> level 10, choices: Gauntlet | Fusil-Cannon | Tempest Axes | 
+choice applied: Fusil-Cannon (weapons=6 hp=142/142 might=1.12)
+LEVEL UP -> level 11, choices: Fusil-Cannon | Brazier Staff | Tempest Axes | 
+choice applied: Fusil-Cannon (weapons=6 hp=142/142 might=1.12)
+LEVEL UP -> level 12, choices: Gauntlet | Flintlock Pistols | Tempest Axes | 
+choice applied: Flintlock Pistols (weapons=6 hp=142/142 might=1.12)
+LEVEL UP -> level 13, choices: Gauntlet | Tempest Axes | Liquid Green Stuff | 
+choice applied: Tempest Axes (weapons=6 hp=142/142 might=1.12)
+LEVEL UP -> level 14, choices: Brace of Pistols | Brazier Staff | Flintlock Pistols | 
+choice applied: Brace of Pistols (weapons=6 hp=142/142 might=1.12)
+LEVEL UP -> level 15, choices: Mystical Ward | Gauntlet | Brazier Staff | 
+choice applied: Mystical Ward (weapons=6 hp=142/142 might=1.12)
+LEVEL UP -> level 16, choices: Gauntlet | Liquid Green Stuff | Fusil-Cannon | 
+choice applied: Fusil-Cannon (weapons=6 hp=142/142 might=1.12)
+LEVEL UP -> level 17, choices: Mystical Ward | Gauntlet | Brace of Pistols | 
+choice applied: Mystical Ward (weapons=6 hp=142/142 might=1.12)
+LEVEL UP -> level 18, choices: Flintlock Pistols | Brazier Staff | Fusil-Cannon | 
+choice applied: Flintlock Pistols (weapons=6 hp=142/142 might=1.12)
+LEVEL UP -> level 19, choices: Flintlock Pistols | Brazier Staff | Mystical Ward | 
+choice applied: Flintlock Pistols (weapons=6 hp=142/142 might=1.12)
+LEVEL UP -> level 20, choices: Flintlock Pistols | Brazier Staff | Tempest Axes | 
+choice applied: Flintlock Pistols (weapons=6 hp=142/142 might=1.12)
+LEVEL UP -> level 21, choices: Brace of Pistols | Brazier Staff | Tempest Axes | 
+choice applied: Brace of Pistols (weapons=6 hp=142/142 might=1.12)
+LEVEL UP -> level 22, choices: Tempest Axes | Liquid Green Stuff | Fusil-Cannon | 
+choice applied: Tempest Axes (weapons=6 hp=142/142 might=1.12)
+LEVEL UP -> level 23, choices: Flintlock Pistols | Brazier Staff | Tempest Axes | 
+choice applied: Flintlock Pistols (weapons=6 hp=142/142 might=1.12)
+LEVEL UP -> level 24, choices: Brazier Staff | Fusil-Cannon | Tempest Axes | 
+choice applied: Brazier Staff (weapons=6 hp=127/142 might=1.12)
+LEVEL UP -> level 25, choices: Gauntlet | Flintlock Pistols | Brace of Pistols | 
+choice applied: Flintlock Pistols (weapons=6 hp=142/142 might=1.12)
+LEVEL UP -> level 26, choices: Tempest Axes | Gauntlet | Mystical Ward | 
+choice applied: Tempest Axes (weapons=6 hp=120/142 might=1.12)
+LEVEL UP -> level 27, choices: Tempest Axes | Liquid Green Stuff | Brace of Pistols | 
+choice applied: Tempest Axes (weapons=6 hp=97/142 might=1.12)
+milestone t=60s kills=0 level=27 hp=97 enemies=1
+item weapon: Everblaze Comet
+objective complete: WS_AOS_Survive_Small
+objective complete: WS_AOS_TakeDamage
+objective complete: WS_AOS_Carry_Weapons_Max
+objective complete: WS_AOS_HaveFollowers_Small
+objective complete: WS_AOS_HaveFollowers_Med
+objective complete: WS_AOS_ReachLevel
+objective complete: WS_AOS_Collect_Warscroll
+LEVEL UP -> level 28, choices: Bugman's Tankard | Glue | Tempest Axes | 
+choice applied: Tempest Axes (weapons=6 hp=120/142 might=1.12)
+LEVEL UP -> level 29, choices: Figure Case | Bugman's Tankard | Gauntlet | 
+choice applied: Figure Case (weapons=6 hp=127/142 might=1.12)
+milestone t=90s kills=0 level=29 hp=112 enemies=1
+LEVEL UP -> level 30, choices: White Dwarf | Gauntlet | Tempest Axes | 
+choice applied: Tempest Axes (weapons=6 hp=142/142 might=1.12)
+LEVEL UP -> level 31, choices: Liquid Green Stuff | Mystical Ward | Brace of Pistols | 
+choice applied: Mystical Ward (weapons=6 hp=127/142 might=1.12)
+milestone t=120s kills=0 level=31 hp=142 enemies=1
+LEVEL UP -> level 32, choices: Fusil-Cannon | Glue | Figure Case | 
+choice applied: Fusil-Cannon (weapons=6 hp=79/142 might=1.12)
+LEVEL UP -> level 33, choices: Liquid Green Stuff | Sabaton | Fusil-Cannon | 
+choice applied: Fusil-Cannon (weapons=6 hp=90/142 might=1.12)
+milestone t=150s kills=0 level=33 hp=75 enemies=1
+finale 2: phase 3 at 151s (level 33, 6 weapons, 5 followers, kills 0)
+FIN phase 3 after 176 s
+finale: Valius The Keeper Aqshian is taken
+milestone t=180s kills=0 level=33 hp=97 enemies=1
+LEVEL UP -> level 34, choices: Grandblade | Figure Case | Fusil-Cannon | 
+Sharynn Azurwrath follows with Grandblade
+choice applied: Grandblade (weapons=6 hp=82/142 might=1.12)
+finale: Armand Callis is taken
+finale: Hanniver Toll is taken
+milestone t=210s kills=0 level=34 hp=142 enemies=1
+finale 2: phase 4 at 213s (level 34, 4 weapons, 3 followers, kills 0)
+FIN phase 4 after 238 s
+player death anim start hero=22 frames=8 fps=16
+finale 2: phase 5 at 220s (level 34, 4 weapons, 3 followers, kills 0)
+FIN phase 5 after 245 s
+Shakana Goldenblade follows with Boltstorm Pistol
+Neave Blacktalon follows with Tempest Axes
+Hendrick The Silver Wolf follows with Cyclone Sword
+Lorai Child of the Abyss follows with Nebulous Sea-Fog
+Rostus Oxenhammer follows with Stormcharged Warhammer
+Gotrek Gurnisson follows with Fyrestorm Greataxe
+Yndrasta The Celestial Spear follows with Blade of the High Heavens
+Bastian Carthalos follows with Uskavar the Sunderer
+Celestant Prime follows with Ghal Maraz
+LEVEL UP -> level 35, choices: Rope & Grapnel | Grandblade | Brazier Staff | 
+Lyssa Revenya follows with Rope & Grapnel
+choice applied: Rope & Grapnel (weapons=5 hp=109/142 might=1.12)
+milestone t=240s kills=0 level=35 hp=106 enemies=1
+boss slain (Nagash) kills=1 time=257s
+finale 2: the boss has fallen at 257s
+LEVEL UP -> level 36, choices: Dice Cube | Poisoned Throwing Knives | Brazier Staff | 
+Maleneth Witchblade follows with Poisoned Throwing Knives
+choice applied: Poisoned Throwing Knives (weapons=6 hp=81/142 might=1.12)
+finale: 106 gems and 110 coins lie about, 1574 coins earned (gold 1.00 x 1.00)
+relic found: Oathstone
+objective complete: WS_AOS_DealDamage
+objective complete: WS_AOS_Destroy_LightSources
+objective complete: WS_AOS_Defeat_Nagash
+finale: 100 gems and 101 coins lie about, 3074 coins earned (gold 1.00 x 1.00)
+LEVEL UP -> level 37, choices: Glue | Lightning Bolt | Brazier Staff | 
+choice applied: Brazier Staff (weapons=6 hp=81/142 might=1.12)
+LEVEL UP -> level 38, choices: Liquid Green Stuff | Null Pendant | Figure Case | 
+choice applied: Liquid Green Stuff (weapons=6 hp=109/171 might=1.12)
+LEVEL UP -> level 39, choices: White Dwarf | Rope & Grapnel | Brazier Staff | 
+choice applied: Rope & Grapnel (weapons=6 hp=109/171 might=1.12)
+finale: 0 gems and 0 coins lie about, 19907 coins earned (gold 1.00 x 1.00)
+milestone t=270s kills=1 level=39 hp=109 enemies=0
+objective complete: WS_AOS_CompleteStage_Necropolis
+objective complete: WS_AOS_CompleteStageWithRetinue_Gotrek_Maleneth
+objective complete: WS_Shared_Collect_Currency_InRun
+run end won=1 coins earned=20507 purse=20507 objectives=13
+VICTORY: finale 2 won at 277s, kills 1, level 39, coins 20507
+FINCHECK 2: WON after 307 s of play, victory=1 coins=20507 followers=14 enemies=0 (1284 ms)
+TOUR 2 fincheck state=10
+SIMHASH f663eeb0 rng=df3252a6 kills=1
+TEXMEM count=31 failed=0 cdram_kb=79872 main_kb=168448; with buffers: video 88064 KB now, 110592 at most, of 114688, refused 2 times; main 175480 KB at most; heap 41097 of 49152 KB
+exit clean frames=179 draw_calls=12 tris=180 vertex_kb=5/1024

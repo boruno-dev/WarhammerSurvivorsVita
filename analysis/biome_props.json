@@ -1,0 +1,2900 @@
+[
+ {
+  "file": "props2/40K_DEATHWORLD_Prop_Barricade_Shardwrack_A_01.png",
+  "w": 64,
+  "h": 256,
+  "biome": "40K_DEATHWORLD",
+  "name": "Prop_Barricade_Shardwrack_A_01"
+ },
+ {
+  "file": "props2/40K_DEATHWORLD_Prop_Tree_Jungle_D_01.png",
+  "w": 96,
+  "h": 128,
+  "biome": "40K_DEATHWORLD",
+  "name": "Prop_Tree_Jungle_D_01"
+ },
+ {
+  "file": "props2/40K_DEATHWORLD_Prop_Barricade_Shardwrack_B_01.png",
+  "w": 64,
+  "h": 160,
+  "biome": "40K_DEATHWORLD",
+  "name": "Prop_Barricade_Shardwrack_B_01"
+ },
+ {
+  "file": "props2/40K_DEATHWORLD_Prop_Cactus_Giant_A_01.png",
+  "w": 128,
+  "h": 160,
+  "biome": "40K_DEATHWORLD",
+  "name": "Prop_Cactus_Giant_A_01"
+ },
+ {
+  "file": "props2/40K_DEATHWORLD_Prop_Tree_Jungle_B_01.png",
+  "w": 96,
+  "h": 128,
+  "biome": "40K_DEATHWORLD",
+  "name": "Prop_Tree_Jungle_B_01"
+ },
+ {
+  "file": "props2/40K_DEATHWORLD_Prop_Tree_Jungle_C_01.png",
+  "w": 96,
+  "h": 128,
+  "biome": "40K_DEATHWORLD",
+  "name": "Prop_Tree_Jungle_C_01"
+ },
+ {
+  "file": "props2/40K_DEATHWORLD_Prop_Cactus_Giant_B_01.png",
+  "w": 96,
+  "h": 128,
+  "biome": "40K_DEATHWORLD",
+  "name": "Prop_Cactus_Giant_B_01"
+ },
+ {
+  "file": "props2/40K_DEATHWORLD_Prop_Tree_DeathWorld_B_01.png",
+  "w": 224,
+  "h": 288,
+  "biome": "40K_DEATHWORLD",
+  "name": "Prop_Tree_DeathWorld_B_01"
+ },
+ {
+  "file": "props2/40K_DEATHWORLD_Prop_Cactus_Giant_C_01.png",
+  "w": 128,
+  "h": 96,
+  "biome": "40K_DEATHWORLD",
+  "name": "Prop_Cactus_Giant_C_01"
+ },
+ {
+  "file": "props2/40K_DEATHWORLD_Prop_Barricade_Shardwrack_C_01.png",
+  "w": 96,
+  "h": 64,
+  "biome": "40K_DEATHWORLD",
+  "name": "Prop_Barricade_Shardwrack_C_01"
+ },
+ {
+  "file": "props2/40K_DEATHWORLD_Prop_Tree_DeathWorld_A_01.png",
+  "w": 256,
+  "h": 320,
+  "biome": "40K_DEATHWORLD",
+  "name": "Prop_Tree_DeathWorld_A_01"
+ },
+ {
+  "file": "props2/40K_DEATHWORLD_Prop_Barricade_Shardwrack_D_01.png",
+  "w": 192,
+  "h": 64,
+  "biome": "40K_DEATHWORLD",
+  "name": "Prop_Barricade_Shardwrack_D_01"
+ },
+ {
+  "file": "props2/40K_DEATHWORLD_Prop_Tree_Jungle_A_01.png",
+  "w": 128,
+  "h": 128,
+  "biome": "40K_DEATHWORLD",
+  "name": "Prop_Tree_Jungle_A_01"
+ },
+ {
+  "file": "props2/40K_DEATHWORLD_Prop_Tree_DeathWorld_C_01.png",
+  "w": 224,
+  "h": 288,
+  "biome": "40K_DEATHWORLD",
+  "name": "Prop_Tree_DeathWorld_C_01"
+ },
+ {
+  "file": "props2/40K_DESERT_Prop_Mountain_C_01.png",
+  "w": 100,
+  "h": 100,
+  "biome": "40K_DESERT",
+  "name": "Prop_Mountain_C_01"
+ },
+ {
+  "file": "props2/40K_DESERT_Prop_DeadTree_B_01.png",
+  "w": 66,
+  "h": 134,
+  "biome": "40K_DESERT",
+  "name": "Prop_DeadTree_B_01"
+ },
+ {
+  "file": "props2/40K_DESERT_Prop_Mountain_B_01.png",
+  "w": 168,
+  "h": 134,
+  "biome": "40K_DESERT",
+  "name": "Prop_Mountain_B_01"
+ },
+ {
+  "file": "props2/40K_DESERT_Prop_Mountain_A_01.png",
+  "w": 202,
+  "h": 168,
+  "biome": "40K_DESERT",
+  "name": "Prop_Mountain_A_01"
+ },
+ {
+  "file": "props2/40K_DESERT_Prop_DeadTree_A_01.png",
+  "w": 100,
+  "h": 134,
+  "biome": "40K_DESERT",
+  "name": "Prop_DeadTree_A_01"
+ },
+ {
+  "file": "props2/40K_DESERT_Prop_DeadTree_C_01.png",
+  "w": 66,
+  "h": 66,
+  "biome": "40K_DESERT",
+  "name": "Prop_DeadTree_C_01"
+ },
+ {
+  "file": "props2/40K_GALLOWDARK_Prop_Crates_B_01.png",
+  "w": 64,
+  "h": 64,
+  "biome": "40K_GALLOWDARK",
+  "name": "Prop_Crates_B_01"
+ },
+ {
+  "file": "props2/40K_GALLOWDARK_Prop_Rubble_B_01.png",
+  "w": 96,
+  "h": 64,
+  "biome": "40K_GALLOWDARK",
+  "name": "Prop_Rubble_B_01"
+ },
+ {
+  "file": "props2/40K_GALLOWDARK_Prop_Crates_C_01.png",
+  "w": 96,
+  "h": 64,
+  "biome": "40K_GALLOWDARK",
+  "name": "Prop_Crates_C_01"
+ },
+ {
+  "file": "props2/40K_GALLOWDARK_Prop_Crates_A_01.png",
+  "w": 64,
+  "h": 128,
+  "biome": "40K_GALLOWDARK",
+  "name": "Prop_Crates_A_01"
+ },
+ {
+  "file": "props2/40K_GALLOWDARK_Prop_Airlock_Door_B_01.png",
+  "w": 256,
+  "h": 64,
+  "biome": "40K_GALLOWDARK",
+  "name": "Prop_Airlock_Door_B_01"
+ },
+ {
+  "file": "props2/40K_GALLOWDARK_Prop_Airlock_Door_A_01.png",
+  "w": 256,
+  "h": 96,
+  "biome": "40K_GALLOWDARK",
+  "name": "Prop_Airlock_Door_A_01"
+ },
+ {
+  "file": "props2/40K_GALLOWDARK_Prop_Airlock_A_01.png",
+  "w": 384,
+  "h": 384,
+  "biome": "40K_GALLOWDARK",
+  "name": "Prop_Airlock_A_01"
+ },
+ {
+  "file": "props2/40K_GALLOWDARK_Prop_Rubble_C_01.png",
+  "w": 128,
+  "h": 160,
+  "biome": "40K_GALLOWDARK",
+  "name": "Prop_Rubble_C_01"
+ },
+ {
+  "file": "props2/40K_GALLOWDARK_Prop_Airlock_Space_A_01.png",
+  "w": 256,
+  "h": 128,
+  "biome": "40K_GALLOWDARK",
+  "name": "Prop_Airlock_Space_A_01"
+ },
+ {
+  "file": "props2/40K_GALLOWDARK_Prop_Crates_D_01.png",
+  "w": 64,
+  "h": 96,
+  "biome": "40K_GALLOWDARK",
+  "name": "Prop_Crates_D_01"
+ },
+ {
+  "file": "props2/40K_GALLOWDARK_Prop_Rubble_D_01.png",
+  "w": 128,
+  "h": 64,
+  "biome": "40K_GALLOWDARK",
+  "name": "Prop_Rubble_D_01"
+ },
+ {
+  "file": "props2/40K_GALLOWDARK_Prop_Rubble_A_01.png",
+  "w": 64,
+  "h": 96,
+  "biome": "40K_GALLOWDARK",
+  "name": "Prop_Rubble_A_01"
+ },
+ {
+  "file": "props2/40K_IMPERIALGOTHIC_Prop_Container_Grey_H_A_01.png",
+  "w": 192,
+  "h": 160,
+  "biome": "40K_IMPERIALGOTHIC",
+  "name": "Prop_Container_Grey_H_A_01"
+ },
+ {
+  "file": "props2/40K_IMPERIALGOTHIC_Prop_Skytalon_A_01.png",
+  "w": 384,
+  "h": 256,
+  "biome": "40K_IMPERIALGOTHIC",
+  "name": "Prop_Skytalon_A_01"
+ },
+ {
+  "file": "props2/40K_IMPERIALGOTHIC_Prop_Container_Blue_H_B_01.png",
+  "w": 192,
+  "h": 160,
+  "biome": "40K_IMPERIALGOTHIC",
+  "name": "Prop_Container_Blue_H_B_01"
+ },
+ {
+  "file": "props2/40K_IMPERIALGOTHIC_Prop_Container_Green_H_A_01.png",
+  "w": 192,
+  "h": 160,
+  "biome": "40K_IMPERIALGOTHIC",
+  "name": "Prop_Container_Green_H_A_01"
+ },
+ {
+  "file": "props2/40K_IMPERIALGOTHIC_Prop_Container_Green_V_A_01.png",
+  "w": 128,
+  "h": 224,
+  "biome": "40K_IMPERIALGOTHIC",
+  "name": "Prop_Container_Green_V_A_01"
+ },
+ {
+  "file": "props2/40K_IMPERIALGOTHIC_Prop_Container_Red_H_A_01.png",
+  "w": 202,
+  "h": 168,
+  "biome": "40K_IMPERIALGOTHIC",
+  "name": "Prop_Container_Red_H_A_01"
+ },
+ {
+  "file": "props2/40K_IMPERIALGOTHIC_Prop_Container_Yellow_H_A_01.png",
+  "w": 192,
+  "h": 160,
+  "biome": "40K_IMPERIALGOTHIC",
+  "name": "Prop_Container_Yellow_H_A_01"
+ },
+ {
+  "file": "props2/40K_IMPERIALGOTHIC_Prop_Container_Red_V_B_01.png",
+  "w": 128,
+  "h": 224,
+  "biome": "40K_IMPERIALGOTHIC",
+  "name": "Prop_Container_Red_V_B_01"
+ },
+ {
+  "file": "props2/40K_IMPERIALGOTHIC_Prop_Container_Green_V_C_01.png",
+  "w": 128,
+  "h": 224,
+  "biome": "40K_IMPERIALGOTHIC",
+  "name": "Prop_Container_Green_V_C_01"
+ },
+ {
+  "file": "props2/40K_IMPERIALGOTHIC_Prop_Container_Blue_V_C_01.png",
+  "w": 128,
+  "h": 224,
+  "biome": "40K_IMPERIALGOTHIC",
+  "name": "Prop_Container_Blue_V_C_01"
+ },
+ {
+  "file": "props2/40K_IMPERIALGOTHIC_Prop_Container_Green_H_D_01.png",
+  "w": 192,
+  "h": 160,
+  "biome": "40K_IMPERIALGOTHIC",
+  "name": "Prop_Container_Green_H_D_01"
+ },
+ {
+  "file": "props2/40K_IMPERIALGOTHIC_Prop_Container_Blue_V_B_01.png",
+  "w": 128,
+  "h": 224,
+  "biome": "40K_IMPERIALGOTHIC",
+  "name": "Prop_Container_Blue_V_B_01"
+ },
+ {
+  "file": "props2/40K_IMPERIALGOTHIC_Prop_Container_Green_V_B_01.png",
+  "w": 128,
+  "h": 224,
+  "biome": "40K_IMPERIALGOTHIC",
+  "name": "Prop_Container_Green_V_B_01"
+ },
+ {
+  "file": "props2/40K_IMPERIALGOTHIC_Prop_Container_Red_V_A_01.png",
+  "w": 128,
+  "h": 224,
+  "biome": "40K_IMPERIALGOTHIC",
+  "name": "Prop_Container_Red_V_A_01"
+ },
+ {
+  "file": "props2/40K_IMPERIALGOTHIC_Prop_Container_Blue_V_D_01.png",
+  "w": 128,
+  "h": 224,
+  "biome": "40K_IMPERIALGOTHIC",
+  "name": "Prop_Container_Blue_V_D_01"
+ },
+ {
+  "file": "props2/40K_IMPERIALGOTHIC_Prop_Container_Blue_H_A_01.png",
+  "w": 192,
+  "h": 160,
+  "biome": "40K_IMPERIALGOTHIC",
+  "name": "Prop_Container_Blue_H_A_01"
+ },
+ {
+  "file": "props2/40K_IMPERIALGOTHIC_Prop_Container_Red_H_C_01.png",
+  "w": 192,
+  "h": 160,
+  "biome": "40K_IMPERIALGOTHIC",
+  "name": "Prop_Container_Red_H_C_01"
+ },
+ {
+  "file": "props2/40K_IMPERIALGOTHIC_Prop_Container_Green_H_B_01.png",
+  "w": 192,
+  "h": 160,
+  "biome": "40K_IMPERIALGOTHIC",
+  "name": "Prop_Container_Green_H_B_01"
+ },
+ {
+  "file": "props2/40K_IMPERIALGOTHIC_Prop_Container_Yellow_V_A_01.png",
+  "w": 128,
+  "h": 224,
+  "biome": "40K_IMPERIALGOTHIC",
+  "name": "Prop_Container_Yellow_V_A_01"
+ },
+ {
+  "file": "props2/40K_IMPERIALGOTHIC_Prop_Container_Black_V_A_01.png",
+  "w": 128,
+  "h": 224,
+  "biome": "40K_IMPERIALGOTHIC",
+  "name": "Prop_Container_Black_V_A_01"
+ },
+ {
+  "file": "props2/40K_IMPERIALGOTHIC_Prop_Container_Green_V_D_01.png",
+  "w": 128,
+  "h": 224,
+  "biome": "40K_IMPERIALGOTHIC",
+  "name": "Prop_Container_Green_V_D_01"
+ },
+ {
+  "file": "props2/40K_IMPERIALGOTHIC_Prop_Container_Grey_V_A_01.png",
+  "w": 128,
+  "h": 224,
+  "biome": "40K_IMPERIALGOTHIC",
+  "name": "Prop_Container_Grey_V_A_01"
+ },
+ {
+  "file": "props2/40K_IMPERIALGOTHIC_Prop_Container_Blue_V_A_01.png",
+  "w": 128,
+  "h": 224,
+  "biome": "40K_IMPERIALGOTHIC",
+  "name": "Prop_Container_Blue_V_A_01"
+ },
+ {
+  "file": "props2/40K_IMPERIALGOTHIC_Prop_Container_Black_H_A_01.png",
+  "w": 192,
+  "h": 160,
+  "biome": "40K_IMPERIALGOTHIC",
+  "name": "Prop_Container_Black_H_A_01"
+ },
+ {
+  "file": "props2/40K_IMPERIALGOTHIC_Prop_Container_Green_H_C_01.png",
+  "w": 192,
+  "h": 160,
+  "biome": "40K_IMPERIALGOTHIC",
+  "name": "Prop_Container_Green_H_C_01"
+ },
+ {
+  "file": "props2/40K_IMPERIALGOTHIC_Prop_Container_Red_H_D_01.png",
+  "w": 192,
+  "h": 160,
+  "biome": "40K_IMPERIALGOTHIC",
+  "name": "Prop_Container_Red_H_D_01"
+ },
+ {
+  "file": "props2/40K_IMPERIALGOTHIC_Prop_Container_Red_H_B_01.png",
+  "w": 192,
+  "h": 160,
+  "biome": "40K_IMPERIALGOTHIC",
+  "name": "Prop_Container_Red_H_B_01"
+ },
+ {
+  "file": "props2/40K_IMPERIALGUARD_Prop_ImperialBastion_A_01.png",
+  "w": 224,
+  "h": 320,
+  "biome": "40K_IMPERIALGUARD",
+  "name": "Prop_ImperialBastion_A_01"
+ },
+ {
+  "file": "props2/40K_IMPERIALGUARD_Prop_MountedGun_A_01.png",
+  "w": 64,
+  "h": 96,
+  "biome": "40K_IMPERIALGUARD",
+  "name": "Prop_MountedGun_A_01"
+ },
+ {
+  "file": "props2/40K_IMPERIALGUARD_Prop_MountedGun_B_01.png",
+  "w": 96,
+  "h": 96,
+  "biome": "40K_IMPERIALGUARD",
+  "name": "Prop_MountedGun_B_01"
+ },
+ {
+  "file": "props2/40K_IMPERIALSHIPYARD_Prop_PlasmaRegulator_A_01.png",
+  "w": 128,
+  "h": 192,
+  "biome": "40K_IMPERIALSHIPYARD",
+  "name": "Prop_PlasmaRegulator_A_01"
+ },
+ {
+  "file": "props2/40K_IMPERIALSHIPYARD_Prop_PlasmaRegulator_B_01.png",
+  "w": 128,
+  "h": 192,
+  "biome": "40K_IMPERIALSHIPYARD",
+  "name": "Prop_PlasmaRegulator_B_01"
+ },
+ {
+  "file": "props2/40K_IMPERIALSHIPYARD_Prop_Crates_D_01.png",
+  "w": 64,
+  "h": 96,
+  "biome": "40K_IMPERIALSHIPYARD",
+  "name": "Prop_Crates_D_01"
+ },
+ {
+  "file": "props2/40K_IMPERIALSHIPYARD_Prop_Console_Elevator_A_04.png",
+  "w": 96,
+  "h": 96,
+  "biome": "40K_IMPERIALSHIPYARD",
+  "name": "Prop_Console_Elevator_A_04"
+ },
+ {
+  "file": "props2/40K_IMPERIALSHIPYARD_Prop_Crates_A_01.png",
+  "w": 96,
+  "h": 64,
+  "biome": "40K_IMPERIALSHIPYARD",
+  "name": "Prop_Crates_A_01"
+ },
+ {
+  "file": "props2/40K_IMPERIALSHIPYARD_Prop_Rubble_D_01.png",
+  "w": 64,
+  "h": 96,
+  "biome": "40K_IMPERIALSHIPYARD",
+  "name": "Prop_Rubble_D_01"
+ },
+ {
+  "file": "props2/40K_IMPERIALSHIPYARD_Prop_Console_Elevator_A_02.png",
+  "w": 96,
+  "h": 96,
+  "biome": "40K_IMPERIALSHIPYARD",
+  "name": "Prop_Console_Elevator_A_02"
+ },
+ {
+  "file": "props2/40K_IMPERIALSHIPYARD_Prop_Rubble_B_01.png",
+  "w": 128,
+  "h": 64,
+  "biome": "40K_IMPERIALSHIPYARD",
+  "name": "Prop_Rubble_B_01"
+ },
+ {
+  "file": "props2/40K_IMPERIALSHIPYARD_Prop_Crates_B_01.png",
+  "w": 64,
+  "h": 64,
+  "biome": "40K_IMPERIALSHIPYARD",
+  "name": "Prop_Crates_B_01"
+ },
+ {
+  "file": "props2/40K_IMPERIALSHIPYARD_Prop_Console_Elevator_A_03.png",
+  "w": 96,
+  "h": 96,
+  "biome": "40K_IMPERIALSHIPYARD",
+  "name": "Prop_Console_Elevator_A_03"
+ },
+ {
+  "file": "props2/40K_IMPERIALSHIPYARD_Prop_Crates_C_01.png",
+  "w": 64,
+  "h": 128,
+  "biome": "40K_IMPERIALSHIPYARD",
+  "name": "Prop_Crates_C_01"
+ },
+ {
+  "file": "props2/40K_IMPERIALSHIPYARD_Prop_Rubble_A_01.png",
+  "w": 128,
+  "h": 160,
+  "biome": "40K_IMPERIALSHIPYARD",
+  "name": "Prop_Rubble_A_01"
+ },
+ {
+  "file": "props2/40K_IMPERIALSHIPYARD_Prop_Rubble_C_01.png",
+  "w": 96,
+  "h": 64,
+  "biome": "40K_IMPERIALSHIPYARD",
+  "name": "Prop_Rubble_C_01"
+ },
+ {
+  "file": "props2/40K_IMPERIALSHIPYARD_Prop_Console_Elevator_A_01.png",
+  "w": 96,
+  "h": 96,
+  "biome": "40K_IMPERIALSHIPYARD",
+  "name": "Prop_Console_Elevator_A_01"
+ },
+ {
+  "file": "props2/40K_ORK_Prop_Barricade_Ork_A_01.png",
+  "w": 64,
+  "h": 128,
+  "biome": "40K_ORK",
+  "name": "Prop_Barricade_Ork_A_01"
+ },
+ {
+  "file": "props2/40K_ORK_Prop_ScrapPile_A_01.png",
+  "w": 128,
+  "h": 64,
+  "biome": "40K_ORK",
+  "name": "Prop_ScrapPile_A_01"
+ },
+ {
+  "file": "props2/40K_ORK_Prop_Barricade_Ork_B_01.png",
+  "w": 64,
+  "h": 128,
+  "biome": "40K_ORK",
+  "name": "Prop_Barricade_Ork_B_01"
+ },
+ {
+  "file": "props2/40K_ORK_Prop_Barricade_Ork_H_01.png",
+  "w": 160,
+  "h": 64,
+  "biome": "40K_ORK",
+  "name": "Prop_Barricade_Ork_H_01"
+ },
+ {
+  "file": "props2/40K_ORK_Prop_Barricade_Ork_E_01.png",
+  "w": 128,
+  "h": 64,
+  "biome": "40K_ORK",
+  "name": "Prop_Barricade_Ork_E_01"
+ },
+ {
+  "file": "props2/40K_ORK_Prop_ExplosiveBarrel_B_01.png",
+  "w": 32,
+  "h": 32,
+  "biome": "40K_ORK",
+  "name": "Prop_ExplosiveBarrel_B_01"
+ },
+ {
+  "file": "props2/40K_ORK_Prop_Barricade_Ork_F_01.png",
+  "w": 128,
+  "h": 64,
+  "biome": "40K_ORK",
+  "name": "Prop_Barricade_Ork_F_01"
+ },
+ {
+  "file": "props2/40K_ORK_Prop_BossBunka_B_01.png",
+  "w": 288,
+  "h": 288,
+  "biome": "40K_ORK",
+  "name": "Prop_BossBunka_B_01"
+ },
+ {
+  "file": "props2/40K_ORK_Prop_BossBunka_A_01.png",
+  "w": 288,
+  "h": 288,
+  "biome": "40K_ORK",
+  "name": "Prop_BossBunka_A_01"
+ },
+ {
+  "file": "props2/40K_ORK_Prop_ExplosiveBarrel_A_01.png",
+  "w": 32,
+  "h": 32,
+  "biome": "40K_ORK",
+  "name": "Prop_ExplosiveBarrel_A_01"
+ },
+ {
+  "file": "props2/40K_ORK_Prop_Barricade_Ork_G_01.png",
+  "w": 160,
+  "h": 64,
+  "biome": "40K_ORK",
+  "name": "Prop_Barricade_Ork_G_01"
+ },
+ {
+  "file": "props2/40K_ORK_Prop_ScrapPile_B_01.png",
+  "w": 128,
+  "h": 64,
+  "biome": "40K_ORK",
+  "name": "Prop_ScrapPile_B_01"
+ },
+ {
+  "file": "props2/40K_ORK_Prop_ScrapPile_D_01.png",
+  "w": 64,
+  "h": 32,
+  "biome": "40K_ORK",
+  "name": "Prop_ScrapPile_D_01"
+ },
+ {
+  "file": "props2/40K_ORK_Prop_Loudspeaker_B_01.png",
+  "w": 96,
+  "h": 160,
+  "biome": "40K_ORK",
+  "name": "Prop_Loudspeaker_B_01"
+ },
+ {
+  "file": "props2/40K_ORK_Prop_Barricade_Ork_C_01.png",
+  "w": 64,
+  "h": 128,
+  "biome": "40K_ORK",
+  "name": "Prop_Barricade_Ork_C_01"
+ },
+ {
+  "file": "props2/40K_ORK_Prop_ScrapPile_C_01.png",
+  "w": 64,
+  "h": 32,
+  "biome": "40K_ORK",
+  "name": "Prop_ScrapPile_C_01"
+ },
+ {
+  "file": "props2/40K_ORK_Prop_ScrapPile_F_01.png",
+  "w": 64,
+  "h": 32,
+  "biome": "40K_ORK",
+  "name": "Prop_ScrapPile_F_01"
+ },
+ {
+  "file": "props2/40K_ORK_Prop_Barricade_Ork_D_01.png",
+  "w": 64,
+  "h": 128,
+  "biome": "40K_ORK",
+  "name": "Prop_Barricade_Ork_D_01"
+ },
+ {
+  "file": "props2/40K_ORK_Prop_ScrapPile_E_01.png",
+  "w": 128,
+  "h": 64,
+  "biome": "40K_ORK",
+  "name": "Prop_ScrapPile_E_01"
+ },
+ {
+  "file": "props2/40K_ORK_Prop_Loudspeaker_A_01.png",
+  "w": 96,
+  "h": 160,
+  "biome": "40K_ORK",
+  "name": "Prop_Loudspeaker_A_01"
+ },
+ {
+  "file": "props2/40K_TYRANID_Prop_GestationSac_B_01.png",
+  "w": 96,
+  "h": 64,
+  "biome": "40K_TYRANID",
+  "name": "Prop_GestationSac_B_01"
+ },
+ {
+  "file": "props2/40K_TYRANID_Prop_CapillaryTower_C_01.png",
+  "w": 64,
+  "h": 96,
+  "biome": "40K_TYRANID",
+  "name": "Prop_CapillaryTower_C_01"
+ },
+ {
+  "file": "props2/40K_TYRANID_Prop_HiveNode_B_01.png",
+  "w": 96,
+  "h": 64,
+  "biome": "40K_TYRANID",
+  "name": "Prop_HiveNode_B_01"
+ },
+ {
+  "file": "props2/40K_TYRANID_Prop_CapillaryTower_E_01.png",
+  "w": 64,
+  "h": 96,
+  "biome": "40K_TYRANID",
+  "name": "Prop_CapillaryTower_E_01"
+ },
+ {
+  "file": "props2/40K_TYRANID_Prop_HiveNode_A_01.png",
+  "w": 96,
+  "h": 64,
+  "biome": "40K_TYRANID",
+  "name": "Prop_HiveNode_A_01"
+ },
+ {
+  "file": "props2/40K_TYRANID_Prop_CapillaryTower_B_01.png",
+  "w": 64,
+  "h": 96,
+  "biome": "40K_TYRANID",
+  "name": "Prop_CapillaryTower_B_01"
+ },
+ {
+  "file": "props2/40K_TYRANID_Prop_CapillaryTower_A_01.png",
+  "w": 96,
+  "h": 128,
+  "biome": "40K_TYRANID",
+  "name": "Prop_CapillaryTower_A_01"
+ },
+ {
+  "file": "props2/40K_TYRANID_Prop_CapillaryTower_D_01.png",
+  "w": 96,
+  "h": 128,
+  "biome": "40K_TYRANID",
+  "name": "Prop_CapillaryTower_D_01"
+ },
+ {
+  "file": "props2/40K_TYRANID_Prop_CapillaryTower_F_01.png",
+  "w": 64,
+  "h": 96,
+  "biome": "40K_TYRANID",
+  "name": "Prop_CapillaryTower_F_01"
+ },
+ {
+  "file": "props2/40K_TYRANID_Prop_GestationSac_A_01.png",
+  "w": 96,
+  "h": 64,
+  "biome": "40K_TYRANID",
+  "name": "Prop_GestationSac_A_01"
+ },
+ {
+  "file": "props2/40K_TYRANID_Prop_BroodNest_B_01.png",
+  "w": 128,
+  "h": 96,
+  "biome": "40K_TYRANID",
+  "name": "Prop_BroodNest_B_01"
+ },
+ {
+  "file": "props2/40K_TYRANID_Prop_BroodNest_A_01.png",
+  "w": 128,
+  "h": 96,
+  "biome": "40K_TYRANID",
+  "name": "Prop_BroodNest_A_01"
+ },
+ {
+  "file": "props2/AOS_AQSHY_Prop_Rocks_B_01.png",
+  "w": 160,
+  "h": 96,
+  "biome": "AOS_AQSHY",
+  "name": "Prop_Rocks_B_01"
+ },
+ {
+  "file": "props2/AOS_AQSHY_Prop_Rocks_A_01.png",
+  "w": 160,
+  "h": 96,
+  "biome": "AOS_AQSHY",
+  "name": "Prop_Rocks_A_01"
+ },
+ {
+  "file": "props2/AOS_AQSHY_Prop_Rocks_F_01.png",
+  "w": 96,
+  "h": 64,
+  "biome": "AOS_AQSHY",
+  "name": "Prop_Rocks_F_01"
+ },
+ {
+  "file": "props2/AOS_AQSHY_Prop_LavaCracks_D_01.png",
+  "w": 128,
+  "h": 64,
+  "biome": "AOS_AQSHY",
+  "name": "Prop_LavaCracks_D_01"
+ },
+ {
+  "file": "props2/AOS_AQSHY_Prop_LavaCracks_A_01.png",
+  "w": 224,
+  "h": 96,
+  "biome": "AOS_AQSHY",
+  "name": "Prop_LavaCracks_A_01"
+ },
+ {
+  "file": "props2/AOS_AQSHY_Prop_Rocks_C_01.png",
+  "w": 160,
+  "h": 96,
+  "biome": "AOS_AQSHY",
+  "name": "Prop_Rocks_C_01"
+ },
+ {
+  "file": "props2/AOS_AQSHY_Prop_LavaCracks_B_01.png",
+  "w": 192,
+  "h": 96,
+  "biome": "AOS_AQSHY",
+  "name": "Prop_LavaCracks_B_01"
+ },
+ {
+  "file": "props2/AOS_AQSHY_Prop_LavaCracks_C_01.png",
+  "w": 128,
+  "h": 64,
+  "biome": "AOS_AQSHY",
+  "name": "Prop_LavaCracks_C_01"
+ },
+ {
+  "file": "props2/AOS_AQSHY_Prop_Rocks_D_01.png",
+  "w": 160,
+  "h": 96,
+  "biome": "AOS_AQSHY",
+  "name": "Prop_Rocks_D_01"
+ },
+ {
+  "file": "props2/AOS_AQSHY_Prop_Rocks_E_01.png",
+  "w": 96,
+  "h": 64,
+  "biome": "AOS_AQSHY",
+  "name": "Prop_Rocks_E_01"
+ },
+ {
+  "file": "props2/AOS_BLOODWINDSPOIL_Prop_Barricade_B_01.png",
+  "w": 192,
+  "h": 96,
+  "biome": "AOS_BLOODWINDSPOIL",
+  "name": "Prop_Barricade_B_01"
+ },
+ {
+  "file": "props2/AOS_BLOODWINDSPOIL_Prop_SkullPile_I_01.png",
+  "w": 32,
+  "h": 32,
+  "biome": "AOS_BLOODWINDSPOIL",
+  "name": "Prop_SkullPile_I_01"
+ },
+ {
+  "file": "props2/AOS_BLOODWINDSPOIL_Prop_Barricade_E_01.png",
+  "w": 32,
+  "h": 128,
+  "biome": "AOS_BLOODWINDSPOIL",
+  "name": "Prop_Barricade_E_01"
+ },
+ {
+  "file": "props2/AOS_BLOODWINDSPOIL_Prop_SkullPile_B_01.png",
+  "w": 32,
+  "h": 32,
+  "biome": "AOS_BLOODWINDSPOIL",
+  "name": "Prop_SkullPile_B_01"
+ },
+ {
+  "file": "props2/AOS_BLOODWINDSPOIL_Prop_SkullPile_H_01.png",
+  "w": 32,
+  "h": 32,
+  "biome": "AOS_BLOODWINDSPOIL",
+  "name": "Prop_SkullPile_H_01"
+ },
+ {
+  "file": "props2/AOS_BLOODWINDSPOIL_Prop_LavaBubble_A_05.png",
+  "w": 96,
+  "h": 64,
+  "biome": "AOS_BLOODWINDSPOIL",
+  "name": "Prop_LavaBubble_A_05"
+ },
+ {
+  "file": "props2/AOS_BLOODWINDSPOIL_Prop_SkullPile_E_01.png",
+  "w": 32,
+  "h": 32,
+  "biome": "AOS_BLOODWINDSPOIL",
+  "name": "Prop_SkullPile_E_01"
+ },
+ {
+  "file": "props2/AOS_BLOODWINDSPOIL_Prop_Barricade_A_01.png",
+  "w": 160,
+  "h": 96,
+  "biome": "AOS_BLOODWINDSPOIL",
+  "name": "Prop_Barricade_A_01"
+ },
+ {
+  "file": "props2/AOS_BLOODWINDSPOIL_Prop_SkullPile_D_01.png",
+  "w": 32,
+  "h": 32,
+  "biome": "AOS_BLOODWINDSPOIL",
+  "name": "Prop_SkullPile_D_01"
+ },
+ {
+  "file": "props2/AOS_BLOODWINDSPOIL_Prop_LavaBubble_A_06.png",
+  "w": 96,
+  "h": 64,
+  "biome": "AOS_BLOODWINDSPOIL",
+  "name": "Prop_LavaBubble_A_06"
+ },
+ {
+  "file": "props2/AOS_BLOODWINDSPOIL_Prop_LavaBubble_A_04.png",
+  "w": 96,
+  "h": 64,
+  "biome": "AOS_BLOODWINDSPOIL",
+  "name": "Prop_LavaBubble_A_04"
+ },
+ {
+  "file": "props2/AOS_BLOODWINDSPOIL_Prop_SkullPile_C_01.png",
+  "w": 32,
+  "h": 32,
+  "biome": "AOS_BLOODWINDSPOIL",
+  "name": "Prop_SkullPile_C_01"
+ },
+ {
+  "file": "props2/AOS_BLOODWINDSPOIL_Prop_SkullPile_A_01.png",
+  "w": 64,
+  "h": 64,
+  "biome": "AOS_BLOODWINDSPOIL",
+  "name": "Prop_SkullPile_A_01"
+ },
+ {
+  "file": "props2/AOS_BLOODWINDSPOIL_Prop_SkullPile_F_01.png",
+  "w": 32,
+  "h": 32,
+  "biome": "AOS_BLOODWINDSPOIL",
+  "name": "Prop_SkullPile_F_01"
+ },
+ {
+  "file": "props2/AOS_BLOODWINDSPOIL_Prop_LavaBubble_A_03.png",
+  "w": 96,
+  "h": 64,
+  "biome": "AOS_BLOODWINDSPOIL",
+  "name": "Prop_LavaBubble_A_03"
+ },
+ {
+  "file": "props2/AOS_BLOODWINDSPOIL_Prop_Barricade_C_01.png",
+  "w": 64,
+  "h": 96,
+  "biome": "AOS_BLOODWINDSPOIL",
+  "name": "Prop_Barricade_C_01"
+ },
+ {
+  "file": "props2/AOS_BLOODWINDSPOIL_Prop_LavaBubble_A_02.png",
+  "w": 96,
+  "h": 64,
+  "biome": "AOS_BLOODWINDSPOIL",
+  "name": "Prop_LavaBubble_A_02"
+ },
+ {
+  "file": "props2/AOS_BLOODWINDSPOIL_Prop_SkullPile_G_01.png",
+  "w": 32,
+  "h": 32,
+  "biome": "AOS_BLOODWINDSPOIL",
+  "name": "Prop_SkullPile_G_01"
+ },
+ {
+  "file": "props2/AOS_BLOODWINDSPOIL_Prop_Barricade_D_01.png",
+  "w": 32,
+  "h": 128,
+  "biome": "AOS_BLOODWINDSPOIL",
+  "name": "Prop_Barricade_D_01"
+ },
+ {
+  "file": "props2/AOS_BLOODWINDSPOIL_Prop_LavaBubble_A_01.png",
+  "w": 96,
+  "h": 64,
+  "biome": "AOS_BLOODWINDSPOIL",
+  "name": "Prop_LavaBubble_A_01"
+ },
+ {
+  "file": "props2/AOS_GNARLWOOD_Prop_Skullpile_A_01.png",
+  "w": 64,
+  "h": 64,
+  "biome": "AOS_GNARLWOOD",
+  "name": "Prop_Skullpile_A_01"
+ },
+ {
+  "file": "props2/AOS_GNARLWOOD_Prop_GnarlwoodTree_B_01.png",
+  "w": 192,
+  "h": 192,
+  "biome": "AOS_GNARLWOOD",
+  "name": "Prop_GnarlwoodTree_B_01"
+ },
+ {
+  "file": "props2/AOS_GNARLWOOD_Prop_Skullpile_G_01.png",
+  "w": 32,
+  "h": 32,
+  "biome": "AOS_GNARLWOOD",
+  "name": "Prop_Skullpile_G_01"
+ },
+ {
+  "file": "props2/AOS_GNARLWOOD_Prop_Skullpile_D_01.png",
+  "w": 32,
+  "h": 32,
+  "biome": "AOS_GNARLWOOD",
+  "name": "Prop_Skullpile_D_01"
+ },
+ {
+  "file": "props2/AOS_GNARLWOOD_Prop_AncientBones_B_01.png",
+  "w": 64,
+  "h": 96,
+  "biome": "AOS_GNARLWOOD",
+  "name": "Prop_AncientBones_B_01"
+ },
+ {
+  "file": "props2/AOS_GNARLWOOD_Prop_GnarlwoodTree_A_01.png",
+  "w": 128,
+  "h": 192,
+  "biome": "AOS_GNARLWOOD",
+  "name": "Prop_GnarlwoodTree_A_01"
+ },
+ {
+  "file": "props2/AOS_GNARLWOOD_Prop_Skullpile_C_01.png",
+  "w": 32,
+  "h": 32,
+  "biome": "AOS_GNARLWOOD",
+  "name": "Prop_Skullpile_C_01"
+ },
+ {
+  "file": "props2/AOS_GNARLWOOD_Prop_Skullpile_H_01.png",
+  "w": 32,
+  "h": 32,
+  "biome": "AOS_GNARLWOOD",
+  "name": "Prop_Skullpile_H_01"
+ },
+ {
+  "file": "props2/AOS_GNARLWOOD_Prop_AncientBones_C_01.png",
+  "w": 64,
+  "h": 32,
+  "biome": "AOS_GNARLWOOD",
+  "name": "Prop_AncientBones_C_01"
+ },
+ {
+  "file": "props2/AOS_GNARLWOOD_Prop_GnarlwoodTree_C_01.png",
+  "w": 128,
+  "h": 128,
+  "biome": "AOS_GNARLWOOD",
+  "name": "Prop_GnarlwoodTree_C_01"
+ },
+ {
+  "file": "props2/AOS_GNARLWOOD_Prop_AncientBones_A_01.png",
+  "w": 96,
+  "h": 96,
+  "biome": "AOS_GNARLWOOD",
+  "name": "Prop_AncientBones_A_01"
+ },
+ {
+  "file": "props2/AOS_GNARLWOOD_Prop_Skullpile_E_01.png",
+  "w": 32,
+  "h": 32,
+  "biome": "AOS_GNARLWOOD",
+  "name": "Prop_Skullpile_E_01"
+ },
+ {
+  "file": "props2/AOS_GNARLWOOD_Prop_Skullpile_I_01.png",
+  "w": 32,
+  "h": 32,
+  "biome": "AOS_GNARLWOOD",
+  "name": "Prop_Skullpile_I_01"
+ },
+ {
+  "file": "props2/AOS_GNARLWOOD_Prop_Skullpile_F_01.png",
+  "w": 32,
+  "h": 32,
+  "biome": "AOS_GNARLWOOD",
+  "name": "Prop_Skullpile_F_01"
+ },
+ {
+  "file": "props2/AOS_GNARLWOOD_Prop_Skullpile_B_01.png",
+  "w": 32,
+  "h": 32,
+  "biome": "AOS_GNARLWOOD",
+  "name": "Prop_Skullpile_B_01"
+ },
+ {
+  "file": "props2/AOS_HAMMERHAL_Prop_PortalPedestal_Ghyra_A_01.png",
+  "w": 352,
+  "h": 96,
+  "biome": "AOS_HAMMERHAL",
+  "name": "Prop_PortalPedestal_Ghyra_A_01"
+ },
+ {
+  "file": "props2/AOS_HAMMERHAL_Prop_Tree_Ghyra_B_01.png",
+  "w": 256,
+  "h": 288,
+  "biome": "AOS_HAMMERHAL",
+  "name": "Prop_Tree_Ghyra_B_01"
+ },
+ {
+  "file": "props2/AOS_HAMMERHAL_Prop_Tree_Ghyra_A_01.png",
+  "w": 288,
+  "h": 288,
+  "biome": "AOS_HAMMERHAL",
+  "name": "Prop_Tree_Ghyra_A_01"
+ },
+ {
+  "file": "props2/AOS_HAMMERHAL_Prop_Brazier_Aqshy_A_01.png",
+  "w": 64,
+  "h": 64,
+  "biome": "AOS_HAMMERHAL",
+  "name": "Prop_Brazier_Aqshy_A_01"
+ },
+ {
+  "file": "props2/AOS_HAMMERHAL_Prop_Portal_Ghyra_B_01.png",
+  "w": 384,
+  "h": 352,
+  "biome": "AOS_HAMMERHAL",
+  "name": "Prop_Portal_Ghyra_B_01"
+ },
+ {
+  "file": "props2/AOS_HAMMERHAL_Prop_Portal_Mask_A_01.png",
+  "w": 576,
+  "h": 224,
+  "biome": "AOS_HAMMERHAL",
+  "name": "Prop_Portal_Mask_A_01"
+ },
+ {
+  "file": "props2/AOS_HAMMERHAL_Prop_Portal_Aqshy_B_01.png",
+  "w": 384,
+  "h": 352,
+  "biome": "AOS_HAMMERHAL",
+  "name": "Prop_Portal_Aqshy_B_01"
+ },
+ {
+  "file": "props2/AOS_HAMMERHAL_Prop_Tree_Ghyra_C_01.png",
+  "w": 224,
+  "h": 256,
+  "biome": "AOS_HAMMERHAL",
+  "name": "Prop_Tree_Ghyra_C_01"
+ },
+ {
+  "file": "props2/AOS_HAMMERHAL_Prop_Portal_Ghyra_A_01.png",
+  "w": 384,
+  "h": 352,
+  "biome": "AOS_HAMMERHAL",
+  "name": "Prop_Portal_Ghyra_A_01"
+ },
+ {
+  "file": "props2/AOS_HAMMERHAL_Prop_Portal_Aqshy_A_01.png",
+  "w": 384,
+  "h": 352,
+  "biome": "AOS_HAMMERHAL",
+  "name": "Prop_Portal_Aqshy_A_01"
+ },
+ {
+  "file": "props2/AOS_HAMMERHAL_Prop_GuardianStatue_Aqshy_A_01.png",
+  "w": 128,
+  "h": 320,
+  "biome": "AOS_HAMMERHAL",
+  "name": "Prop_GuardianStatue_Aqshy_A_01"
+ },
+ {
+  "file": "props2/AOS_HAMMERHAL_Prop_Bush_Ghyra_A_01.png",
+  "w": 64,
+  "h": 64,
+  "biome": "AOS_HAMMERHAL",
+  "name": "Prop_Bush_Ghyra_A_01"
+ },
+ {
+  "file": "props2/AOS_HAMMERHAL_Prop_PortalKey_Ghyra_A_01.png",
+  "w": 32,
+  "h": 32,
+  "biome": "AOS_HAMMERHAL",
+  "name": "Prop_PortalKey_Ghyra_A_01"
+ },
+ {
+  "file": "props2/AOS_HAMMERHAL_Prop_PortalPedestal_Aqshy_A_01.png",
+  "w": 352,
+  "h": 96,
+  "biome": "AOS_HAMMERHAL",
+  "name": "Prop_PortalPedestal_Aqshy_A_01"
+ },
+ {
+  "file": "props2/AOS_HAMMERHAL_Prop_GuardianStatue_Ghyra_A_01.png",
+  "w": 128,
+  "h": 320,
+  "biome": "AOS_HAMMERHAL",
+  "name": "Prop_GuardianStatue_Ghyra_A_01"
+ },
+ {
+  "file": "props2/AOS_HAMMERHAL_Prop_PortalKey_Aqshy_A_01.png",
+  "w": 32,
+  "h": 32,
+  "biome": "AOS_HAMMERHAL",
+  "name": "Prop_PortalKey_Aqshy_A_01"
+ },
+ {
+  "file": "props2/AOS_NECROPOLIS_Prop_Skullpile_Small_D_01.png",
+  "w": 32,
+  "h": 32,
+  "biome": "AOS_NECROPOLIS",
+  "name": "Prop_Skullpile_Small_D_01"
+ },
+ {
+  "file": "props2/AOS_NECROPOLIS_Prop_Fire_Necropolis_B_04.png",
+  "w": 128,
+  "h": 96,
+  "biome": "AOS_NECROPOLIS",
+  "name": "Prop_Fire_Necropolis_B_04"
+ },
+ {
+  "file": "props2/AOS_NECROPOLIS_Prop_Skullpile_Large_H_01.png",
+  "w": 64,
+  "h": 64,
+  "biome": "AOS_NECROPOLIS",
+  "name": "Prop_Skullpile_Large_H_01"
+ },
+ {
+  "file": "props2/AOS_NECROPOLIS_Prop_Skullpile_Medium_G_01.png",
+  "w": 32,
+  "h": 32,
+  "biome": "AOS_NECROPOLIS",
+  "name": "Prop_Skullpile_Medium_G_01"
+ },
+ {
+  "file": "props2/AOS_NECROPOLIS_Prop_Skullpile_Large_F_01.png",
+  "w": 64,
+  "h": 64,
+  "biome": "AOS_NECROPOLIS",
+  "name": "Prop_Skullpile_Large_F_01"
+ },
+ {
+  "file": "props2/AOS_NECROPOLIS_Prop_Skullpile_Large_B_01.png",
+  "w": 64,
+  "h": 64,
+  "biome": "AOS_NECROPOLIS",
+  "name": "Prop_Skullpile_Large_B_01"
+ },
+ {
+  "file": "props2/AOS_NECROPOLIS_Prop_Skullpile_Large_M_01.png",
+  "w": 64,
+  "h": 64,
+  "biome": "AOS_NECROPOLIS",
+  "name": "Prop_Skullpile_Large_M_01"
+ },
+ {
+  "file": "props2/AOS_NECROPOLIS_Prop_Skullpile_Large_J_01.png",
+  "w": 64,
+  "h": 64,
+  "biome": "AOS_NECROPOLIS",
+  "name": "Prop_Skullpile_Large_J_01"
+ },
+ {
+  "file": "props2/AOS_NECROPOLIS_Prop_Skullpile_Large_K_01.png",
+  "w": 64,
+  "h": 64,
+  "biome": "AOS_NECROPOLIS",
+  "name": "Prop_Skullpile_Large_K_01"
+ },
+ {
+  "file": "props2/AOS_NECROPOLIS_Prop_Skullpile_Medium_I_01.png",
+  "w": 32,
+  "h": 32,
+  "biome": "AOS_NECROPOLIS",
+  "name": "Prop_Skullpile_Medium_I_01"
+ },
+ {
+  "file": "props2/AOS_NECROPOLIS_Prop_Objective_NagashSpawn_A_02.png",
+  "w": 160,
+  "h": 160,
+  "biome": "AOS_NECROPOLIS",
+  "name": "Prop_Objective_NagashSpawn_A_02"
+ },
+ {
+  "file": "props2/AOS_NECROPOLIS_Prop_Fire_Necropolis_B_01.png",
+  "w": 128,
+  "h": 96,
+  "biome": "AOS_NECROPOLIS",
+  "name": "Prop_Fire_Necropolis_B_01"
+ },
+ {
+  "file": "props2/AOS_NECROPOLIS_Prop_Fire_Necropolis_B_05.png",
+  "w": 128,
+  "h": 96,
+  "biome": "AOS_NECROPOLIS",
+  "name": "Prop_Fire_Necropolis_B_05"
+ },
+ {
+  "file": "props2/AOS_NECROPOLIS_Prop_Fire_Necropolis_C_03.png",
+  "w": 96,
+  "h": 64,
+  "biome": "AOS_NECROPOLIS",
+  "name": "Prop_Fire_Necropolis_C_03"
+ },
+ {
+  "file": "props2/AOS_NECROPOLIS_Prop_Skullpile_Large_C_01.png",
+  "w": 64,
+  "h": 64,
+  "biome": "AOS_NECROPOLIS",
+  "name": "Prop_Skullpile_Large_C_01"
+ },
+ {
+  "file": "props2/AOS_NECROPOLIS_Prop_Skullpile_Medium_H_01.png",
+  "w": 32,
+  "h": 32,
+  "biome": "AOS_NECROPOLIS",
+  "name": "Prop_Skullpile_Medium_H_01"
+ },
+ {
+  "file": "props2/AOS_NECROPOLIS_Prop_Skullpile_Medium_B_01.png",
+  "w": 32,
+  "h": 32,
+  "biome": "AOS_NECROPOLIS",
+  "name": "Prop_Skullpile_Medium_B_01"
+ },
+ {
+  "file": "props2/AOS_NECROPOLIS_Prop_Skullpile_Large_E_01.png",
+  "w": 64,
+  "h": 64,
+  "biome": "AOS_NECROPOLIS",
+  "name": "Prop_Skullpile_Large_E_01"
+ },
+ {
+  "file": "props2/AOS_NECROPOLIS_Prop_Fire_Necropolis_C_01.png",
+  "w": 96,
+  "h": 64,
+  "biome": "AOS_NECROPOLIS",
+  "name": "Prop_Fire_Necropolis_C_01"
+ },
+ {
+  "file": "props2/AOS_NECROPOLIS_Prop_Fire_Necropolis_A_04.png",
+  "w": 192,
+  "h": 96,
+  "biome": "AOS_NECROPOLIS",
+  "name": "Prop_Fire_Necropolis_A_04"
+ },
+ {
+  "file": "props2/AOS_NECROPOLIS_Prop_Skullpile_Medium_N_01.png",
+  "w": 32,
+  "h": 32,
+  "biome": "AOS_NECROPOLIS",
+  "name": "Prop_Skullpile_Medium_N_01"
+ },
+ {
+  "file": "props2/AOS_NECROPOLIS_Prop_Objective_NagashSpawn_A_01.png",
+  "w": 160,
+  "h": 160,
+  "biome": "AOS_NECROPOLIS",
+  "name": "Prop_Objective_NagashSpawn_A_01"
+ },
+ {
+  "file": "props2/AOS_NECROPOLIS_Prop_Fire_Necropolis_C_04.png",
+  "w": 96,
+  "h": 64,
+  "biome": "AOS_NECROPOLIS",
+  "name": "Prop_Fire_Necropolis_C_04"
+ },
+ {
+  "file": "props2/AOS_NECROPOLIS_Prop_Skullpile_Medium_C_01.png",
+  "w": 32,
+  "h": 32,
+  "biome": "AOS_NECROPOLIS",
+  "name": "Prop_Skullpile_Medium_C_01"
+ },
+ {
+  "file": "props2/AOS_NECROPOLIS_Prop_Fire_Necropolis_A_05.png",
+  "w": 192,
+  "h": 96,
+  "biome": "AOS_NECROPOLIS",
+  "name": "Prop_Fire_Necropolis_A_05"
+ },
+ {
+  "file": "props2/AOS_NECROPOLIS_Prop_Skullpile_Medium_D_01.png",
+  "w": 32,
+  "h": 32,
+  "biome": "AOS_NECROPOLIS",
+  "name": "Prop_Skullpile_Medium_D_01"
+ },
+ {
+  "file": "props2/AOS_NECROPOLIS_Prop_Objective_NagashSpawn_A_03.png",
+  "w": 160,
+  "h": 160,
+  "biome": "AOS_NECROPOLIS",
+  "name": "Prop_Objective_NagashSpawn_A_03"
+ },
+ {
+  "file": "props2/AOS_NECROPOLIS_Prop_Skullpile_Large_G_01.png",
+  "w": 64,
+  "h": 64,
+  "biome": "AOS_NECROPOLIS",
+  "name": "Prop_Skullpile_Large_G_01"
+ },
+ {
+  "file": "props2/AOS_NECROPOLIS_Prop_Objective_NagashSpawn_A_05.png",
+  "w": 160,
+  "h": 160,
+  "biome": "AOS_NECROPOLIS",
+  "name": "Prop_Objective_NagashSpawn_A_05"
+ },
+ {
+  "file": "props2/AOS_NECROPOLIS_Prop_Skullpile_Large_A_01.png",
+  "w": 64,
+  "h": 64,
+  "biome": "AOS_NECROPOLIS",
+  "name": "Prop_Skullpile_Large_A_01"
+ },
+ {
+  "file": "props2/AOS_NECROPOLIS_Prop_Skullpile_Medium_K_01.png",
+  "w": 32,
+  "h": 32,
+  "biome": "AOS_NECROPOLIS",
+  "name": "Prop_Skullpile_Medium_K_01"
+ },
+ {
+  "file": "props2/AOS_NECROPOLIS_Prop_Skullpile_Large_L_01.png",
+  "w": 64,
+  "h": 64,
+  "biome": "AOS_NECROPOLIS",
+  "name": "Prop_Skullpile_Large_L_01"
+ },
+ {
+  "file": "props2/AOS_NECROPOLIS_Prop_Fire_Necropolis_A_01.png",
+  "w": 192,
+  "h": 96,
+  "biome": "AOS_NECROPOLIS",
+  "name": "Prop_Fire_Necropolis_A_01"
+ },
+ {
+  "file": "props2/AOS_NECROPOLIS_Prop_Skullpile_Medium_A_01.png",
+  "w": 32,
+  "h": 32,
+  "biome": "AOS_NECROPOLIS",
+  "name": "Prop_Skullpile_Medium_A_01"
+ },
+ {
+  "file": "props2/AOS_NECROPOLIS_Prop_Fire_Necropolis_A_03.png",
+  "w": 192,
+  "h": 96,
+  "biome": "AOS_NECROPOLIS",
+  "name": "Prop_Fire_Necropolis_A_03"
+ },
+ {
+  "file": "props2/AOS_NECROPOLIS_Prop_Skullpile_Medium_J_01.png",
+  "w": 32,
+  "h": 32,
+  "biome": "AOS_NECROPOLIS",
+  "name": "Prop_Skullpile_Medium_J_01"
+ },
+ {
+  "file": "props2/AOS_NECROPOLIS_Prop_Fire_Necropolis_A_02.png",
+  "w": 192,
+  "h": 96,
+  "biome": "AOS_NECROPOLIS",
+  "name": "Prop_Fire_Necropolis_A_02"
+ },
+ {
+  "file": "props2/AOS_NECROPOLIS_Prop_Skullpile_Medium_F_01.png",
+  "w": 32,
+  "h": 32,
+  "biome": "AOS_NECROPOLIS",
+  "name": "Prop_Skullpile_Medium_F_01"
+ },
+ {
+  "file": "props2/AOS_NECROPOLIS_Prop_Fire_Necropolis_B_03.png",
+  "w": 128,
+  "h": 96,
+  "biome": "AOS_NECROPOLIS",
+  "name": "Prop_Fire_Necropolis_B_03"
+ },
+ {
+  "file": "props2/AOS_NECROPOLIS_Prop_Skullpile_Small_B_01.png",
+  "w": 32,
+  "h": 32,
+  "biome": "AOS_NECROPOLIS",
+  "name": "Prop_Skullpile_Small_B_01"
+ },
+ {
+  "file": "props2/AOS_NECROPOLIS_Prop_Skullpile_Medium_L_01.png",
+  "w": 32,
+  "h": 32,
+  "biome": "AOS_NECROPOLIS",
+  "name": "Prop_Skullpile_Medium_L_01"
+ },
+ {
+  "file": "props2/AOS_NECROPOLIS_Prop_Skullpile_Medium_E_01.png",
+  "w": 32,
+  "h": 32,
+  "biome": "AOS_NECROPOLIS",
+  "name": "Prop_Skullpile_Medium_E_01"
+ },
+ {
+  "file": "props2/AOS_NECROPOLIS_Prop_Skullpile_Large_D_01.png",
+  "w": 64,
+  "h": 64,
+  "biome": "AOS_NECROPOLIS",
+  "name": "Prop_Skullpile_Large_D_01"
+ },
+ {
+  "file": "props2/AOS_NECROPOLIS_Prop_Fire_Necropolis_B_02.png",
+  "w": 128,
+  "h": 96,
+  "biome": "AOS_NECROPOLIS",
+  "name": "Prop_Fire_Necropolis_B_02"
+ },
+ {
+  "file": "props2/AOS_NECROPOLIS_Prop_Fire_Necropolis_C_05.png",
+  "w": 96,
+  "h": 64,
+  "biome": "AOS_NECROPOLIS",
+  "name": "Prop_Fire_Necropolis_C_05"
+ },
+ {
+  "file": "props2/AOS_NECROPOLIS_Prop_Skullpile_Large_N_01.png",
+  "w": 64,
+  "h": 64,
+  "biome": "AOS_NECROPOLIS",
+  "name": "Prop_Skullpile_Large_N_01"
+ },
+ {
+  "file": "props2/AOS_NECROPOLIS_Prop_Skullpile_Small_A_01.png",
+  "w": 32,
+  "h": 32,
+  "biome": "AOS_NECROPOLIS",
+  "name": "Prop_Skullpile_Small_A_01"
+ },
+ {
+  "file": "props2/AOS_NECROPOLIS_Prop_Fire_Necropolis_C_02.png",
+  "w": 96,
+  "h": 64,
+  "biome": "AOS_NECROPOLIS",
+  "name": "Prop_Fire_Necropolis_C_02"
+ },
+ {
+  "file": "props2/AOS_NECROPOLIS_Prop_Skullpile_Medium_M_01.png",
+  "w": 32,
+  "h": 32,
+  "biome": "AOS_NECROPOLIS",
+  "name": "Prop_Skullpile_Medium_M_01"
+ },
+ {
+  "file": "props2/AOS_NECROPOLIS_Prop_Objective_NagashSpawn_A_04.png",
+  "w": 160,
+  "h": 160,
+  "biome": "AOS_NECROPOLIS",
+  "name": "Prop_Objective_NagashSpawn_A_04"
+ },
+ {
+  "file": "props2/AOS_NECROPOLIS_Prop_Skullpile_Large_I_01.png",
+  "w": 64,
+  "h": 64,
+  "biome": "AOS_NECROPOLIS",
+  "name": "Prop_Skullpile_Large_I_01"
+ },
+ {
+  "file": "props2/AOS_NECROPOLIS_Prop_Skullpile_Small_C_01.png",
+  "w": 32,
+  "h": 32,
+  "biome": "AOS_NECROPOLIS",
+  "name": "Prop_Skullpile_Small_C_01"
+ },
+ {
+  "file": "props2/AOS_SKAVEN_Prop_Skaven_Lever_B_01.png",
+  "w": 64,
+  "h": 64,
+  "biome": "AOS_SKAVEN",
+  "name": "Prop_Skaven_Lever_B_01"
+ },
+ {
+  "file": "props2/AOS_SKAVEN_Prop_WarpstoneCrystal_C_01.png",
+  "w": 64,
+  "h": 64,
+  "biome": "AOS_SKAVEN",
+  "name": "Prop_WarpstoneCrystal_C_01"
+ },
+ {
+  "file": "props2/AOS_SKAVEN_Prop_Skaven_Bell_B_01.png",
+  "w": 64,
+  "h": 96,
+  "biome": "AOS_SKAVEN",
+  "name": "Prop_Skaven_Bell_B_01"
+ },
+ {
+  "file": "props2/AOS_SKAVEN_Prop_Gnawhole_Edge_A_01.png",
+  "w": 224,
+  "h": 192,
+  "biome": "AOS_SKAVEN",
+  "name": "Prop_Gnawhole_Edge_A_01"
+ },
+ {
+  "file": "props2/AOS_SKAVEN_Prop_Skaven_Lever_A_01.png",
+  "w": 64,
+  "h": 64,
+  "biome": "AOS_SKAVEN",
+  "name": "Prop_Skaven_Lever_A_01"
+ },
+ {
+  "file": "props2/AOS_SKAVEN_Prop_Gnawhole_Lighting_B_01.png",
+  "w": 192,
+  "h": 192,
+  "biome": "AOS_SKAVEN",
+  "name": "Prop_Gnawhole_Lighting_B_01"
+ },
+ {
+  "file": "props2/AOS_SKAVEN_Prop_Gnawhole_Lighting_A_01.png",
+  "w": 224,
+  "h": 160,
+  "biome": "AOS_SKAVEN",
+  "name": "Prop_Gnawhole_Lighting_A_01"
+ },
+ {
+  "file": "props2/AOS_SKAVEN_Prop_SkavenEyes_C_01.png",
+  "w": 32,
+  "h": 32,
+  "biome": "AOS_SKAVEN",
+  "name": "Prop_SkavenEyes_C_01"
+ },
+ {
+  "file": "props2/AOS_SKAVEN_Prop_Gallows_C_01.png",
+  "w": 128,
+  "h": 160,
+  "biome": "AOS_SKAVEN",
+  "name": "Prop_Gallows_C_01"
+ },
+ {
+  "file": "props2/AOS_SKAVEN_Prop_Gnawhole_SwirlMask_A_01.png",
+  "w": 192,
+  "h": 192,
+  "biome": "AOS_SKAVEN",
+  "name": "Prop_Gnawhole_SwirlMask_A_01"
+ },
+ {
+  "file": "props2/AOS_SKAVEN_Prop_SkavenEyes_A_01.png",
+  "w": 32,
+  "h": 32,
+  "biome": "AOS_SKAVEN",
+  "name": "Prop_SkavenEyes_A_01"
+ },
+ {
+  "file": "props2/AOS_SKAVEN_Prop_Skaven_Bell_A_01.png",
+  "w": 64,
+  "h": 96,
+  "biome": "AOS_SKAVEN",
+  "name": "Prop_Skaven_Bell_A_01"
+ },
+ {
+  "file": "props2/AOS_SKAVEN_Prop_Gallows_A_01.png",
+  "w": 160,
+  "h": 160,
+  "biome": "AOS_SKAVEN",
+  "name": "Prop_Gallows_A_01"
+ },
+ {
+  "file": "props2/AOS_SKAVEN_Prop_Gallows_B_01.png",
+  "w": 160,
+  "h": 128,
+  "biome": "AOS_SKAVEN",
+  "name": "Prop_Gallows_B_01"
+ },
+ {
+  "file": "props2/AOS_SKAVEN_Prop_WarpstoneCrystal_A_01.png",
+  "w": 96,
+  "h": 128,
+  "biome": "AOS_SKAVEN",
+  "name": "Prop_WarpstoneCrystal_A_01"
+ },
+ {
+  "file": "props2/AOS_SKAVEN_Prop_SkavenEyes_B_01.png",
+  "w": 32,
+  "h": 32,
+  "biome": "AOS_SKAVEN",
+  "name": "Prop_SkavenEyes_B_01"
+ },
+ {
+  "file": "props2/AOS_SKAVEN_Prop_Gnawhole_Collapsed_A_01.png",
+  "w": 96,
+  "h": 96,
+  "biome": "AOS_SKAVEN",
+  "name": "Prop_Gnawhole_Collapsed_A_01"
+ },
+ {
+  "file": "props2/AOS_SKAVEN_Prop_WarpstoneCrystal_B_01.png",
+  "w": 64,
+  "h": 128,
+  "biome": "AOS_SKAVEN",
+  "name": "Prop_WarpstoneCrystal_B_01"
+ },
+ {
+  "file": "props2/AOS_SKAVEN_Prop_Gnawhole_LightMask_B_01.png",
+  "w": 192,
+  "h": 192,
+  "biome": "AOS_SKAVEN",
+  "name": "Prop_Gnawhole_LightMask_B_01"
+ },
+ {
+  "file": "props2/AOS_SKAVEN_SILHOUETTES_Prop_Sil_Wheel_A_01.png",
+  "w": 704,
+  "h": 544,
+  "biome": "AOS_SKAVEN_SILHOUETTES",
+  "name": "Prop_Sil_Wheel_A_01"
+ },
+ {
+  "file": "props2/AOS_SKAVEN_SILHOUETTES_Prop_Sil_Gantry_A_01.png",
+  "w": 672,
+  "h": 160,
+  "biome": "AOS_SKAVEN_SILHOUETTES",
+  "name": "Prop_Sil_Gantry_A_01"
+ },
+ {
+  "file": "props2/AOS_SKAVEN_SILHOUETTES_Prop_Sil_Chains_F_01.png",
+  "w": 352,
+  "h": 192,
+  "biome": "AOS_SKAVEN_SILHOUETTES",
+  "name": "Prop_Sil_Chains_F_01"
+ },
+ {
+  "file": "props2/AOS_SKAVEN_SILHOUETTES_Prop_Sil_Gantry_B_01.png",
+  "w": 544,
+  "h": 160,
+  "biome": "AOS_SKAVEN_SILHOUETTES",
+  "name": "Prop_Sil_Gantry_B_01"
+ },
+ {
+  "file": "props2/AOS_SKAVEN_SILHOUETTES_Prop_Sil_Chains_I_01.png",
+  "w": 320,
+  "h": 192,
+  "biome": "AOS_SKAVEN_SILHOUETTES",
+  "name": "Prop_Sil_Chains_I_01"
+ },
+ {
+  "file": "props2/AOS_SKAVEN_SILHOUETTES_Prop_Sil_Chains_E_01.png",
+  "w": 64,
+  "h": 192,
+  "biome": "AOS_SKAVEN_SILHOUETTES",
+  "name": "Prop_Sil_Chains_E_01"
+ },
+ {
+  "file": "props2/AOS_SKAVEN_SILHOUETTES_Prop_Sil_Chains_C_01.png",
+  "w": 320,
+  "h": 192,
+  "biome": "AOS_SKAVEN_SILHOUETTES",
+  "name": "Prop_Sil_Chains_C_01"
+ },
+ {
+  "file": "props2/AOS_SKAVEN_SILHOUETTES_Prop_Sil_Chains_B_01.png",
+  "w": 352,
+  "h": 192,
+  "biome": "AOS_SKAVEN_SILHOUETTES",
+  "name": "Prop_Sil_Chains_B_01"
+ },
+ {
+  "file": "props2/AOS_SKAVEN_SILHOUETTES_Prop_Sil_Gantry_C_01.png",
+  "w": 160,
+  "h": 128,
+  "biome": "AOS_SKAVEN_SILHOUETTES",
+  "name": "Prop_Sil_Gantry_C_01"
+ },
+ {
+  "file": "props2/AOS_SKAVEN_SILHOUETTES_Prop_Sil_Chains_H_01.png",
+  "w": 64,
+  "h": 192,
+  "biome": "AOS_SKAVEN_SILHOUETTES",
+  "name": "Prop_Sil_Chains_H_01"
+ },
+ {
+  "file": "props2/AOS_SKAVEN_SILHOUETTES_Prop_Sil_Chains_A_01.png",
+  "w": 672,
+  "h": 160,
+  "biome": "AOS_SKAVEN_SILHOUETTES",
+  "name": "Prop_Sil_Chains_A_01"
+ },
+ {
+  "file": "props2/AOS_SKAVEN_SILHOUETTES_Prop_Sil_Chains_D_01.png",
+  "w": 64,
+  "h": 192,
+  "biome": "AOS_SKAVEN_SILHOUETTES",
+  "name": "Prop_Sil_Chains_D_01"
+ },
+ {
+  "file": "props2/AOS_SKAVEN_SILHOUETTES_Prop_Sil_Tech_Pipes_A_01.png",
+  "w": 512,
+  "h": 608,
+  "biome": "AOS_SKAVEN_SILHOUETTES",
+  "name": "Prop_Sil_Tech_Pipes_A_01"
+ },
+ {
+  "file": "props2/AOS_SKAVEN_SILHOUETTES_Prop_Sil_Tech_Pipes_B_01.png",
+  "w": 512,
+  "h": 768,
+  "biome": "AOS_SKAVEN_SILHOUETTES",
+  "name": "Prop_Sil_Tech_Pipes_B_01"
+ },
+ {
+  "file": "props2/AOS_SKRAPPASPILL_Prop_Mushroom_Med_B_01.png",
+  "w": 64,
+  "h": 64,
+  "biome": "AOS_SKRAPPASPILL",
+  "name": "Prop_Mushroom_Med_B_01"
+ },
+ {
+  "file": "props2/AOS_SKRAPPASPILL_Prop_Mushroom_Large_B_01.png",
+  "w": 160,
+  "h": 224,
+  "biome": "AOS_SKRAPPASPILL",
+  "name": "Prop_Mushroom_Large_B_01"
+ },
+ {
+  "file": "props2/AOS_SKRAPPASPILL_Prop_Mushroom_Med_A_01.png",
+  "w": 64,
+  "h": 64,
+  "biome": "AOS_SKRAPPASPILL",
+  "name": "Prop_Mushroom_Med_A_01"
+ },
+ {
+  "file": "props2/AOS_SKRAPPASPILL_Prop_Stalagmite_A_01.png",
+  "w": 160,
+  "h": 192,
+  "biome": "AOS_SKRAPPASPILL",
+  "name": "Prop_Stalagmite_A_01"
+ },
+ {
+  "file": "props2/AOS_SKRAPPASPILL_Prop_Mushroom_Large_C_01.png",
+  "w": 160,
+  "h": 192,
+  "biome": "AOS_SKRAPPASPILL",
+  "name": "Prop_Mushroom_Large_C_01"
+ },
+ {
+  "file": "props2/AOS_SKRAPPASPILL_Prop_Mushroom_Large_A_01.png",
+  "w": 256,
+  "h": 288,
+  "biome": "AOS_SKRAPPASPILL",
+  "name": "Prop_Mushroom_Large_A_01"
+ },
+ {
+  "file": "props2/AOS_SKRAPPASPILL_Prop_Rocks_Plain_A_01.png",
+  "w": 64,
+  "h": 64,
+  "biome": "AOS_SKRAPPASPILL",
+  "name": "Prop_Rocks_Plain_A_01"
+ },
+ {
+  "file": "props2/AOS_SKRAPPASPILL_Prop_Rocks_Plain_B_01.png",
+  "w": 64,
+  "h": 64,
+  "biome": "AOS_SKRAPPASPILL",
+  "name": "Prop_Rocks_Plain_B_01"
+ },
+ {
+  "file": "props2/AOS_SKRAPPASPILL_Prop_Stalagmite_D_01.png",
+  "w": 64,
+  "h": 64,
+  "biome": "AOS_SKRAPPASPILL",
+  "name": "Prop_Stalagmite_D_01"
+ },
+ {
+  "file": "props2/AOS_SKRAPPASPILL_Prop_ScrapPile_A_01.png",
+  "w": 224,
+  "h": 96,
+  "biome": "AOS_SKRAPPASPILL",
+  "name": "Prop_ScrapPile_A_01"
+ },
+ {
+  "file": "props2/AOS_SKRAPPASPILL_Prop_ScrapPile_C_01.png",
+  "w": 128,
+  "h": 96,
+  "biome": "AOS_SKRAPPASPILL",
+  "name": "Prop_ScrapPile_C_01"
+ },
+ {
+  "file": "props2/AOS_SKRAPPASPILL_Prop_ScrapPile_B_01.png",
+  "w": 160,
+  "h": 96,
+  "biome": "AOS_SKRAPPASPILL",
+  "name": "Prop_ScrapPile_B_01"
+ },
+ {
+  "file": "props2/AOS_SKRAPPASPILL_Prop_Stalagmite_C_01.png",
+  "w": 96,
+  "h": 128,
+  "biome": "AOS_SKRAPPASPILL",
+  "name": "Prop_Stalagmite_C_01"
+ },
+ {
+  "file": "props2/AOS_SKRAPPASPILL_Prop_Rocks_Plain_C_01.png",
+  "w": 32,
+  "h": 32,
+  "biome": "AOS_SKRAPPASPILL",
+  "name": "Prop_Rocks_Plain_C_01"
+ },
+ {
+  "file": "props2/AOS_SKRAPPASPILL_Prop_Mushroom_Small_B_01.png",
+  "w": 32,
+  "h": 32,
+  "biome": "AOS_SKRAPPASPILL",
+  "name": "Prop_Mushroom_Small_B_01"
+ },
+ {
+  "file": "props2/AOS_SKRAPPASPILL_Prop_Mushroom_Large_D_01.png",
+  "w": 96,
+  "h": 128,
+  "biome": "AOS_SKRAPPASPILL",
+  "name": "Prop_Mushroom_Large_D_01"
+ },
+ {
+  "file": "props2/AOS_SKRAPPASPILL_Prop_Stalagmite_B_01.png",
+  "w": 128,
+  "h": 160,
+  "biome": "AOS_SKRAPPASPILL",
+  "name": "Prop_Stalagmite_B_01"
+ },
+ {
+  "file": "props2/AOS_SKRAPPASPILL_Prop_Mushroom_Small_A_01.png",
+  "w": 32,
+  "h": 32,
+  "biome": "AOS_SKRAPPASPILL",
+  "name": "Prop_Mushroom_Small_A_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_WarmGreen_G_01.png",
+  "w": 32,
+  "h": 66,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_WarmGreen_G_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_Cobalt_M_01.png",
+  "w": 134,
+  "h": 100,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_Cobalt_M_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_Azure_F_01.png",
+  "w": 66,
+  "h": 66,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_Azure_F_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_CoolGreen_C_01.png",
+  "w": 32,
+  "h": 66,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_CoolGreen_C_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_WarmGreen_C_01.png",
+  "w": 32,
+  "h": 66,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_WarmGreen_C_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_Violet_G_01.png",
+  "w": 32,
+  "h": 66,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_Violet_G_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_Red_G_01.png",
+  "w": 32,
+  "h": 66,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_Red_G_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_CoolGreen_H_01.png",
+  "w": 66,
+  "h": 66,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_CoolGreen_H_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_WarmGreen_D_01.png",
+  "w": 32,
+  "h": 66,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_WarmGreen_D_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_Cobalt_K_01.png",
+  "w": 32,
+  "h": 66,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_Cobalt_K_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_Azure_L_01.png",
+  "w": 66,
+  "h": 66,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_Azure_L_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_Yellow_B_01.png",
+  "w": 32,
+  "h": 66,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_Yellow_B_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_Red_C_01.png",
+  "w": 32,
+  "h": 66,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_Red_C_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_Pink_G_01.png",
+  "w": 32,
+  "h": 66,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_Pink_G_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_Red_N_01.png",
+  "w": 100,
+  "h": 32,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_Red_N_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_Yellow_E_01.png",
+  "w": 32,
+  "h": 66,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_Yellow_E_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_Cobalt_G_01.png",
+  "w": 32,
+  "h": 66,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_Cobalt_G_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_Glue_A_01.png",
+  "w": 64,
+  "h": 128,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_Glue_A_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_Red_H_01.png",
+  "w": 66,
+  "h": 66,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_Red_H_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_Azure_K_01.png",
+  "w": 32,
+  "h": 66,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_Azure_K_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_Violet_F_01.png",
+  "w": 66,
+  "h": 66,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_Violet_F_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_CoolGreen_I_01.png",
+  "w": 66,
+  "h": 66,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_CoolGreen_I_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_Brown_E_01.png",
+  "w": 32,
+  "h": 66,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_Brown_E_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_WarmGreen_L_01.png",
+  "w": 66,
+  "h": 66,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_WarmGreen_L_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_CoolGreen_G_01.png",
+  "w": 32,
+  "h": 66,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_CoolGreen_G_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_Violet_H_01.png",
+  "w": 66,
+  "h": 66,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_Violet_H_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_WarmGreen_K_01.png",
+  "w": 32,
+  "h": 66,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_WarmGreen_K_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_Knife_V_A_01.png",
+  "w": 32,
+  "h": 192,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_Knife_V_A_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_Brown_C_01.png",
+  "w": 32,
+  "h": 66,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_Brown_C_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_Brown_L_01.png",
+  "w": 66,
+  "h": 66,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_Brown_L_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PinVice_H_A_01.png",
+  "w": 224,
+  "h": 64,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PinVice_H_A_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_CoolGreen_J_01.png",
+  "w": 32,
+  "h": 66,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_CoolGreen_J_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_Yellow_M_01.png",
+  "w": 134,
+  "h": 100,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_Yellow_M_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_Violet_B_01.png",
+  "w": 32,
+  "h": 66,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_Violet_B_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_WarmGreen_F_01.png",
+  "w": 66,
+  "h": 66,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_WarmGreen_F_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_Yellow_L_01.png",
+  "w": 66,
+  "h": 66,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_Yellow_L_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_Violet_J_01.png",
+  "w": 32,
+  "h": 66,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_Violet_J_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_Yellow_N_01.png",
+  "w": 100,
+  "h": 32,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_Yellow_N_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_Pink_H_01.png",
+  "w": 66,
+  "h": 66,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_Pink_H_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_Brown_K_01.png",
+  "w": 32,
+  "h": 66,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_Brown_K_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_Violet_I_01.png",
+  "w": 66,
+  "h": 66,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_Violet_I_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_Cobalt_I_01.png",
+  "w": 66,
+  "h": 66,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_Cobalt_I_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_Yellow_H_01.png",
+  "w": 66,
+  "h": 66,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_Yellow_H_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_Red_J_01.png",
+  "w": 32,
+  "h": 66,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_Red_J_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_Red_M_01.png",
+  "w": 134,
+  "h": 100,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_Red_M_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_Azure_B_01.png",
+  "w": 32,
+  "h": 66,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_Azure_B_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_Yellow_D_01.png",
+  "w": 32,
+  "h": 66,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_Yellow_D_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_Red_E_01.png",
+  "w": 32,
+  "h": 66,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_Red_E_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_Pink_C_01.png",
+  "w": 32,
+  "h": 66,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_Pink_C_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_Remover_H_A_01.png",
+  "w": 224,
+  "h": 64,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_Remover_H_A_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_CoolGreen_F_01.png",
+  "w": 66,
+  "h": 66,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_CoolGreen_F_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_Pink_M_01.png",
+  "w": 134,
+  "h": 100,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_Pink_M_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_Cobalt_D_01.png",
+  "w": 32,
+  "h": 66,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_Cobalt_D_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_Azure_J_01.png",
+  "w": 32,
+  "h": 66,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_Azure_J_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_Violet_N_01.png",
+  "w": 100,
+  "h": 32,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_Violet_N_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_Yellow_I_01.png",
+  "w": 66,
+  "h": 66,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_Yellow_I_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_Yellow_A_01.png",
+  "w": 66,
+  "h": 66,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_Yellow_A_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_CoolGreen_D_01.png",
+  "w": 32,
+  "h": 66,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_CoolGreen_D_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_Azure_H_01.png",
+  "w": 66,
+  "h": 66,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_Azure_H_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_Yellow_K_01.png",
+  "w": 32,
+  "h": 66,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_Yellow_K_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_Violet_C_01.png",
+  "w": 32,
+  "h": 66,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_Violet_C_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_Violet_E_01.png",
+  "w": 32,
+  "h": 66,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_Violet_E_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_WarmGreen_B_01.png",
+  "w": 32,
+  "h": 66,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_WarmGreen_B_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_Brown_I_01.png",
+  "w": 66,
+  "h": 66,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_Brown_I_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_Pink_A_01.png",
+  "w": 66,
+  "h": 66,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_Pink_A_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_WarmGreen_J_01.png",
+  "w": 32,
+  "h": 66,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_WarmGreen_J_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_Azure_I_01.png",
+  "w": 66,
+  "h": 66,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_Azure_I_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_WarmGreen_A_01.png",
+  "w": 66,
+  "h": 66,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_WarmGreen_A_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_Azure_C_01.png",
+  "w": 32,
+  "h": 66,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_Azure_C_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_CoolGreen_B_01.png",
+  "w": 32,
+  "h": 66,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_CoolGreen_B_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_Cobalt_A_01.png",
+  "w": 66,
+  "h": 66,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_Cobalt_A_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_Cobalt_J_01.png",
+  "w": 32,
+  "h": 66,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_Cobalt_J_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_CoolGreen_A_01.png",
+  "w": 66,
+  "h": 66,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_CoolGreen_A_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_Violet_D_01.png",
+  "w": 32,
+  "h": 66,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_Violet_D_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_CoolGreen_K_01.png",
+  "w": 32,
+  "h": 66,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_CoolGreen_K_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_WarmGreen_M_01.png",
+  "w": 134,
+  "h": 100,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_WarmGreen_M_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_Brown_M_01.png",
+  "w": 134,
+  "h": 100,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_Brown_M_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_Pink_B_01.png",
+  "w": 32,
+  "h": 66,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_Pink_B_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_Red_B_01.png",
+  "w": 32,
+  "h": 66,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_Red_B_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintPot_Blue_A_01.png",
+  "w": 64,
+  "h": 96,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintPot_Blue_A_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_Violet_M_01.png",
+  "w": 134,
+  "h": 100,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_Violet_M_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_Brown_G_01.png",
+  "w": 32,
+  "h": 66,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_Brown_G_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_Violet_L_01.png",
+  "w": 66,
+  "h": 66,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_Violet_L_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_Yellow_J_01.png",
+  "w": 32,
+  "h": 66,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_Yellow_J_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_WarmGreen_N_01.png",
+  "w": 100,
+  "h": 32,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_WarmGreen_N_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_Pink_E_01.png",
+  "w": 32,
+  "h": 66,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_Pink_E_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_Violet_A_01.png",
+  "w": 66,
+  "h": 66,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_Violet_A_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_WarmGreen_I_01.png",
+  "w": 66,
+  "h": 66,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_WarmGreen_I_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_Pink_K_01.png",
+  "w": 32,
+  "h": 66,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_Pink_K_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_Pink_F_01.png",
+  "w": 66,
+  "h": 66,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_Pink_F_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_Azure_E_01.png",
+  "w": 32,
+  "h": 66,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_Azure_E_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_Brown_F_01.png",
+  "w": 66,
+  "h": 66,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_Brown_F_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_Red_K_01.png",
+  "w": 32,
+  "h": 66,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_Red_K_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_Red_A_01.png",
+  "w": 66,
+  "h": 66,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_Red_A_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_Cobalt_E_01.png",
+  "w": 32,
+  "h": 66,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_Cobalt_E_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintHandle_A_01.png",
+  "w": 128,
+  "h": 192,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintHandle_A_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintPot_Yellow_A_01.png",
+  "w": 64,
+  "h": 96,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintPot_Yellow_A_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_Cobalt_F_01.png",
+  "w": 66,
+  "h": 66,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_Cobalt_F_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_Azure_G_01.png",
+  "w": 32,
+  "h": 66,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_Azure_G_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_Cobalt_H_01.png",
+  "w": 66,
+  "h": 66,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_Cobalt_H_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_Knife_H_A_01.png",
+  "w": 192,
+  "h": 32,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_Knife_H_A_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_CoolGreen_M_01.png",
+  "w": 134,
+  "h": 100,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_CoolGreen_M_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_Mug_A_01.png",
+  "w": 224,
+  "h": 224,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_Mug_A_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_Clippers_A_01.png",
+  "w": 224,
+  "h": 160,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_Clippers_A_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_WarmGreen_H_01.png",
+  "w": 66,
+  "h": 66,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_WarmGreen_H_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_Yellow_C_01.png",
+  "w": 32,
+  "h": 66,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_Yellow_C_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_Brown_D_01.png",
+  "w": 32,
+  "h": 66,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_Brown_D_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_Pink_D_01.png",
+  "w": 32,
+  "h": 66,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_Pink_D_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_Cobalt_L_01.png",
+  "w": 66,
+  "h": 66,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_Cobalt_L_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_CoolGreen_N_01.png",
+  "w": 100,
+  "h": 32,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_CoolGreen_N_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_Azure_M_01.png",
+  "w": 134,
+  "h": 100,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_Azure_M_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_Remover_V_A_01.png",
+  "w": 64,
+  "h": 192,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_Remover_V_A_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_Pink_N_01.png",
+  "w": 100,
+  "h": 32,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_Pink_N_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_Violet_K_01.png",
+  "w": 32,
+  "h": 66,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_Violet_K_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_Spray_A_01.png",
+  "w": 128,
+  "h": 384,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_Spray_A_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_Azure_A_01.png",
+  "w": 66,
+  "h": 66,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_Azure_A_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_Red_L_01.png",
+  "w": 66,
+  "h": 66,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_Red_L_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_Yellow_G_01.png",
+  "w": 32,
+  "h": 66,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_Yellow_G_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_Azure_D_01.png",
+  "w": 32,
+  "h": 66,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_Azure_D_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_Pink_J_01.png",
+  "w": 32,
+  "h": 66,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_Pink_J_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_Yellow_F_01.png",
+  "w": 66,
+  "h": 66,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_Yellow_F_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_Brown_J_01.png",
+  "w": 32,
+  "h": 66,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_Brown_J_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_CoolGreen_L_01.png",
+  "w": 66,
+  "h": 66,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_CoolGreen_L_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_Brown_H_01.png",
+  "w": 66,
+  "h": 66,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_Brown_H_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_Cobalt_N_01.png",
+  "w": 100,
+  "h": 32,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_Cobalt_N_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_CoolGreen_E_01.png",
+  "w": 32,
+  "h": 66,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_CoolGreen_E_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_WaterPot_A_01.png",
+  "w": 160,
+  "h": 224,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_WaterPot_A_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_Brown_N_01.png",
+  "w": 100,
+  "h": 32,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_Brown_N_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_Brown_A_01.png",
+  "w": 66,
+  "h": 66,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_Brown_A_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_Brown_B_01.png",
+  "w": 32,
+  "h": 66,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_Brown_B_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_Pink_I_01.png",
+  "w": 66,
+  "h": 66,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_Pink_I_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_Red_F_01.png",
+  "w": 66,
+  "h": 66,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_Red_F_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_Cobalt_B_01.png",
+  "w": 32,
+  "h": 66,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_Cobalt_B_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_Red_I_01.png",
+  "w": 66,
+  "h": 66,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_Red_I_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_Red_D_01.png",
+  "w": 32,
+  "h": 66,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_Red_D_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_WarmGreen_E_01.png",
+  "w": 32,
+  "h": 66,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_WarmGreen_E_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_Azure_N_01.png",
+  "w": 100,
+  "h": 32,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_Azure_N_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PinVice_V_A_01.png",
+  "w": 64,
+  "h": 192,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PinVice_V_A_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_Pink_L_01.png",
+  "w": 66,
+  "h": 66,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_Pink_L_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintPot_Green_A_01.png",
+  "w": 64,
+  "h": 96,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintPot_Green_A_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE_Prop_PaintMark_Cobalt_C_01.png",
+  "w": 32,
+  "h": 66,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE",
+  "name": "Prop_PaintMark_Cobalt_C_01"
+ },
+ {
+  "file": "props2/BIOMES_SHARED_ASSETS_SHARED_UTILITY_Prop_Utility_Placeholder_A_01.png",
+  "w": 32,
+  "h": 32,
+  "biome": "BIOMES_SHARED_ASSETS_SHARED_UTILITY",
+  "name": "Prop_Utility_Placeholder_A_01"
+ }
+]

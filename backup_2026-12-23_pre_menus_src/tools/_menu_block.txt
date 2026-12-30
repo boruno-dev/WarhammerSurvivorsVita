@@ -1,0 +1,64 @@
+static const char *MENU_ITEMS[] = {"START", "Collection", "Enhancements", "Paint Pots", "Bestiary", "Options", "Universe"};
+#define MENU_COUNT 7
+static void draw_menu(void) {
+  // PC layout: hero panel left (sprite, name, passive, stats), buttons right
+  Tex *bg = (silo_sel == SILO_AOS) ? tex_bgaos : tex_bg;
+  vita2d_draw_texture_scale(bg, 0, 0, (float)SCREEN_W / 960.0f, (float)SCREEN_H / 512.0f);
+  vita2d_draw_rectangle(0, 0, SCREEN_W, SCREEN_H, RGBA8(0, 0, 0, 60));
+  // gold (top-right, above the icon buttons)
+  draw_sprite(tex_gem, SCREEN_W - 52, 14, 1.1f, 1.1f, 0, COL_GOLD);
+  text_right(SCREEN_W - 32, 6, 1.05f, COL_WHITE, "%d", display_gold());
+  // hero panel (left)
+  {
+    const HeroDef *hd = &HERO_DEFS[hero_sel];
+    Tex *wt = &hero_frames_all[hero_sel][0];
+    if (wt->data) {
+      float sh = 150.0f / fmaxf(1.0f, (float)HERO_WALK_DIMS[hero_sel][1]);
+      float sw = sh * (float)wt->w;
+      if (sw > 240.0f) sh = 240.0f / (float)wt->w;
+      draw_sprite(wt, 160, 256, sh, sh, 0, COL_WHITE);
+    }
+    text_draw(48, 356, 1.4f, COL_GOLD, "%s", hd->name);
+    draw_text_wrap(48, 384, 280, 0.8f, COL_WHITE, hd->desc[0] ? hd->desc : hd->title, 2);
+    StatRow rows[24];
+    int nr = build_stat_rows(hd, 0, rows);
+    draw_stat_rows(rows, nr > 10 ? 10 : nr, 48, 424, 15);
+    draw_stat_rows(rows + 10, nr > 10 ? nr - 10 : 0, 190, 424, 15);
+  }
+  // right button column: START, Collection, Enhancements, Paint Pots, Bestiary
+  draw_menu_button(620, 84, 300, 54, "START", menu_sel == 0, 0);
+  if (tex_startskull->data)
+    draw_sprite(tex_startskull, 770, 84, 300.0f / 367.0f, 30.0f / 75.0f, 0, COL_WHITE);
+  draw_menu_button(620, 152, 300, 48, MENU_ITEMS[1], menu_sel == 1, 0);
+  draw_menu_button(620, 212, 300, 48, MENU_ITEMS[2], menu_sel == 2, 0);
+  draw_menu_button(620, 272, 300, 48, MENU_ITEMS[3], menu_sel == 3, 0);
+  draw_menu_button(620, 332, 300, 48, MENU_ITEMS[4], menu_sel == 4, 0);
+  // Options / Universe icon buttons at the right edge (PC)
+  {
+    const float ix = SCREEN_W - 52;
+    for (int k = 0; k < 2; k++) {
+      float iy = 64 + k * 56;
+      int foc = (menu_sel == 5 + k);
+      unsigned int bc2 = foc ? COL_GOLD : RGBA8(46, 150, 72, 255);
+      vita2d_draw_rectangle(ix, iy, 44, 44, foc ? RGBA8(50, 78, 50, 255) : RGBA8(18, 26, 18, 235));
+      vita2d_draw_rectangle(ix, iy, 44, 2, bc2);
+      vita2d_draw_rectangle(ix, iy + 42, 44, 2, bc2);
+      vita2d_draw_rectangle(ix, iy, 2, 44, bc2);
+      vita2d_draw_rectangle(ix + 42, iy, 2, 44, bc2);
+      if (k == 0) { // gear: ring + spokes
+        vita2d_draw_fill_circle(ix + 22, iy + 22, 11, COL_WHITE);
+        vita2d_draw_fill_circle(ix + 22, iy + 22, 6, RGBA8(18, 26, 18, 255));
+        vita2d_draw_rectangle(ix + 20, iy + 6, 4, 32, COL_WHITE);
+        vita2d_draw_rectangle(ix + 6, iy + 20, 32, 4, COL_WHITE);
+      } else { // globe: circle + meridians
+        vita2d_draw_fill_circle(ix + 22, iy + 22, 13, COL_WHITE);
+        vita2d_draw_fill_circle(ix + 22, iy + 22, 10, RGBA8(18, 26, 18, 255));
+        vita2d_draw_rectangle(ix + 21, iy + 10, 2, 24, COL_WHITE);
+        vita2d_draw_rectangle(ix + 10, iy + 21, 24, 2, COL_WHITE);
+      }
+    }
+  }
+  text_right(SCREEN_W - 12, SCREEN_H - 24, 0.7f, RGBA8(170, 175, 180, 255), "v2.1.6");
+  draw_bottom_bar();
+  prompt_at(36, SCREEN_H - 36, GLYPH_CROSS, "Select", 0.8f, RGBA8(210, 215, 220, 255));
+}

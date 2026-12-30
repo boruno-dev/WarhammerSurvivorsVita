@@ -1,0 +1,21 @@
+ BACK CONTROLLER - DO NOT D [425,-113 293x50] IMG Button_Default t1 s1.00
+  Glyph BASE [552,-106 32x35] IMG Glyph_XBox_A t0 s0.25
+  Text [591,-106 0x35] TXT '<!-Missing Translation [Back]-!>' 32~12 al2 c1.00,1.00,1.00,1.00
+ IgnoresSafeArea [0,0 960x544] 
+   Desktop [0,0 960x544] 
+    PageContents [0,0 960x494] 
+      Background Border [0,0 959x63] IMG Frame_Main_FloatingTop t1 s1.00
+         T-Title [40,18 0x24] TXT '<!-Missing Translation [Page Header Name]-!>' 21 al1 c1.00,1.00,1.00,1.00 | COL  {secret 40K:ffffff 0:ffffff AOS:ffffff} {default 0:ffffff 40K:ffffff AOS:2a281f}
+          CurrencyBackground [520,10 100x40] IMG Frame_Main_CurrencyContainer t1 s1.00 | ONLY[2]
+          Icon [527,10 21x40] IMG Element_Header_Currency t0 s0.66
+          T-Currency Value [558,10 51x40] TXT '??????' 18 al4 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:2a281f
+         B-Options [637,15 129x30] IMG Button_Default t1 s1.00
+          Glyph BASE [652,20 20x20] IMG Glyph_XBox_A t0 s0.16
+          Icon [677,23 16x15] IMG Icon_Settings t0 s0.47
+          Text [698,23 53x15] TXT 'Options' 16 al2 c1.00,1.00,1.00,1.00
+         B-Quit [783,15 136x30] IMG Button_Destructive t1 s1.00
+          Glyph BASE [798,20 20x20] IMG Glyph_XBox_A t0 s0.16
+          Icon [823,23 16x15] IMG Icon_Exit t0 s0.47
+          Text [844,23 60x15] TXT 'Universe' 16 al2 c1.00,1.00,1.00,1.00
+    BottomBorderButtonRow [0,504 960x40] 
+      Background Border [0,504 959x40] IMG Frame_Main_FloatingBottom t1 s1.00

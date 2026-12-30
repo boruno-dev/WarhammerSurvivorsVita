@@ -1,0 +1,45 @@
+  Background - ExtendBeyondS [0,-0 960x544] 
+   ShadowedParticleBackground [0,-0 960x544] 
+    SiloSelectBackground [-125,-0 1209x544] IMG Frame_Main_BGTexture t0 s4.03
+    ShadowedBackground [0,-0 960x544] IMG white t0 s240.00 c1.00,1.00,1.00,0.57 | COL 40K:691300 AOS:004669 0:691300
+    PFX_AOS [0,509 960x50] ONLY[2]
+  Desktop [0,0 960x544] 
+   PageContents [20,68 920x426] 
+      Scroll View - Vertical [20,68 312x268] IMG Background t1 s0.25 c1.00,1.00,1.00,0.39 OFF
+        Mask [20,336 0x0] IMG UIMask t1 s0.25
+            SiloImage [-61,340 163x92] IMG 40K_SiloSelectButton_Landscape_0 t0 s0.26
+           SiloTextContainer [28,343 -8x21] IMG - t0 c0.00,0.00,0.00,0.67
+            T-Silo Label [36,345 -28x19] TXT 'Silo Title' 18~10 al1 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:2a281f
+           ButtonBorder [20,336 0x100] IMG Frame_SiloSelect_Default t1 s1.00
+            SiloImage [-61,447 163x92] IMG AOS_SiloSelectButton_Landscape_0 t0 s0.26
+           SiloTextContainer [28,450 -8x21] IMG - t0 c0.00,0.00,0.00,0.67
+            T-Silo Label [36,452 -28x19] TXT 'Silo Title' 18~10 al1 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:2a281f
+           ButtonBorder [20,443 0x100] IMG Frame_SiloSelect_Default t1 s1.00
+       Scrollbar Vertical [322,68 10x268] IMG Element_Scrollbar t1 s1.00
+         Handle [322,326 10x10] IMG Element_Slider t1 s1.00
+       ShadowedBG [25,346 302x146] IMG - t0 c0.00,0.00,0.00,0.48
+       B-Reset Save [30,353 292x35] IMG Button_Destructive t1 s1.00
+        Glyph BASE [125,360 20x20] IMG Glyph_XBox_A t0 s0.16
+        Text [152,361 75x18] TXT 'Reset Save' 16 al2 c0.00,0.00,0.00,1.00 | COL  {hover AOS:000000@0.00 40K:000000@0.00}
+       B-Quit [30,393 292x35] IMG Button_Destructive t1 s1.00
+        Glyph BASE [147,400 20x20] IMG Glyph_XBox_A t0 s0.16
+        Text [175,401 30x18] TXT 'Quit' 16 al2 c0.00,0.00,0.00,1.00 | COL  {hover AOS:000000@0.00 40K:000000@0.00}
+       Divider - Horizontal Short [141,433 71x6] IMG Element_Divider_HorizontalShort t0 s1.00
+       B-Start [30,444 292x40] IMG Button_Default t1 s1.00
+        Glyph BASE [133,446 20x35] IMG Glyph_XBox_A t0 s0.16
+        Text [161,450 59x29] TXT 'START' 25 al2 c0.00,0.00,0.00,1.00 | COL  {hover 40K:000000}
+       Frame [20,343 312x151] IMG Frame_Content_Thick t1 s1.00
+      Background [138,72 1004x418] IMG 40K_BG_MainMenu_MobileLandscape_0 t0 s0.39
+     Title Banner [345,72 590x36] IMG - t0 c0.00,0.00,0.00,0.67
+      T-Silo Title [352,78 99x24] TXT 'Silo Title' 21 al1 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:2a281f
+      StatsColumns [352,385 232x62] IMG - t0 c0.00,0.00,0.00,0.67
+         Icon [360,392 14x14] IMG Element_Bullet_Diamond t0 s1.56
+         T-Completion Label [382,392 75x18] TXT 'Completion' 16 al1 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:2a281f
+         Icon [360,421 14x14] IMG Element_Bullet_Diamond t0 s1.56
+         T-Time Played Label [382,421 83x18] TXT 'Time Played' 16 al1 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:2a281f
+        T-Completion Value [562,392 15x18] TXT '0%' 16 al4 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:2a281f
+        T-Time Played Value [517,421 60x18] TXT '00:00:00' 16 al4 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:2a281f
+     Description Banner [345,457 590x32] IMG - t0 c0.00,0.00,0.00,0.67
+      T-Description [352,464 113x17] TXT 'Silo Description' 15 al1 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:2a281f
+     Frame [340,68 600x426] IMG Frame_Content_Thick t1 s1.00
+   BottomBorderButtonRow [20,504 920x40] 

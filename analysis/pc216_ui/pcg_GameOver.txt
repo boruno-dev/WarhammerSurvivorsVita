@@ -1,0 +1,45 @@
+  Background [0,0 960x544] 
+   TiledSkullBackground [0,0 960x544] IMG Tile_Skulls t2 s1.00
+   ShadowedBackground [0,0 960x544] IMG white t0 s240.00 | COL 40K:691300 AOS:004669
+   PFX_40K [0,508 960x50] ONLY[1]
+   PFX_AOS [0,508 960x50] ONLY[2]
+  Desktop [0,0 960x544] 
+   Page Container [0,0 960x544] 
+       BottomWires [252,273 455x40] IMG Decal_Frame_Bottom t0 s0.96
+       BottomChain1 [280,273 146x40] IMG Decal_Frame_Chain t0 s1.12
+       BottomChain2 [331,267 146x40] IMG Decal_Frame_Chain t0 s1.12
+     Page Content Frame [242,84 475x203] IMG Frame_Mini_Winged t1 s1.00
+       AOS BG Texture [250,90 461x194] IMG Frame_Main_BGTexture t0 s0.96 | ONLY[2]
+        AstralMap [209,-22 543x417] IMG Decal_AstralMap t0 s1.06 c1.00,1.00,1.00,0.06
+        ScreenCracks [254,98 197x170] IMG Frame_Main_CracksCropped t0 s1.02
+        Scuffed Edge [647,258 54x9] IMG Frame_Main_ScuffedEdge t0 s0.97
+       T-Title [378,119 203x55] TXT 'GAME OVER' 48 al2 c0.00,1.00,0.38,1.00 | COL 0:ffffff 40K:00ff62 AOS:5b2d00
+        T-Revives Count [405,187 150x18] TXT 'Revives Remaining: 2' 16 al1 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:2a281f
+         T-Revives cash in text [330,223 301x18] TXT 'Quit to cash in remaining Redeployments:' 16 al2 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:2a281f
+          Coin Icon [458,250 16x16] IMG Element_Header_Currency t0 s0.50
+          T-Cash in value [479,249 23x18] TXT '???' 16 al1 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:2a281f
+        SkullHeader [432,48 97x56] IMG Decal_Frame_Header t0 s1.00
+        WiresL [245,68 151x65] IMG Decal_Frame_TopL t0 s1.09
+        WiresR [566,67 151x65] IMG Decal_Frame_TopR t0 s1.10
+        Seal1 [220,98 50x50] IMG Decal_Seal1 t0 s0.83
+        Seal2 [224,109 50x65] IMG Decal_Seal2 t0 s0.65
+        Seal3 [672,116 76x99] IMG Decal_Seal3 t0 s0.94
+        Seal5 [240,268 65x81] IMG Decal_Seal5 t0 s0.84
+        Seal4 [264,265 43x65] IMG Decal_Seal4 t0 s0.79
+        Seal1 (1) [294,276 18x47] IMG Decal_Seal1 t0 s0.75
+        Seal4 (1) [696,265 29x69] IMG Decal_Seal4 t0 s0.84
+        Seal1 (2) [686,274 18x47] IMG Decal_Seal1 t0 s0.75
+        ChainL [288,68 151x65] IMG Decal_Frame_Chain t0 s1.16
+        ChainR [518,68 151x65] s-1.00 IMG Decal_Frame_Chain t0 s1.16
+        SkullHeader [432,37 97x56] s1.50 IMG Decal_Frame_Header t0 s0.70
+        CandlesL [264,236 55x55] IMG Decal_CandlesL t0 s0.87
+        CandlesR [665,230 55x61] IMG Decal_CandlesR t0 s0.94
+        Sword [212,134 50x187] IMG Decal_Sword t0 s1.00
+    ButtonRow [335,337 290x30] 
+     B-Revive [335,337 148x30] IMG Button_Dataslate_Default t1 s1.00
+      Glyph BASE [365,342 20x20] IMG Glyph_XBox_A t0 s0.16
+      Text [392,345 60x15] TXT 'Redeploy' 16 al2 c1.00,1.00,1.00,1.00 | COL  {hover 40K:000000}
+     B-Quit [508,337 118x30] IMG Button_Dataslate_Destructive t1 s1.00
+      Glyph BASE [538,342 20x20] IMG Glyph_XBox_A t0 s0.16
+      Text [565,345 30x15] TXT 'Quit' 16 al2 c1.00,1.00,1.00,1.00 | COL  {hover AOS:000000@0.00 40K:000000@0.00}
+     T-Countermeasure [397,422 165x12] TXT 'Evolution Requirements' 16 al1 c0.00,1.00,0.38,1.00 | COL 0:ffffff 40K:00ff60 AOS:0050aa

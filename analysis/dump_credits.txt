@@ -1,0 +1,38 @@
+# objects: 14081  gameobjects: 2568  recttransforms: 2514
+
+## hit View - Credits WS - NEW [name:View - Credits WS - NEW]
+## path: Canvas - App > Safe Area > RestrictToMaxWidth > RestrictedWidthContainer > View - Credits WS - NEW
+View - Credits WS - NEW an=(0,0)..(1,1) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+  WS - Credits Content an=(0,0)..(1,1) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+    WS Layout Root - Full Screen Page an=(0,0)..(1,1) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+      WSUISiloBackground an=(0,0)..(1,1) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+        ExtendBeyondSafeArea an=(0,0)..(1,1) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+          40k an=(0,0)..(1,1) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+            Decals an=(0,0)..(1,1) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+              Scanlines an=(0,0)..(1,1) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+              Cracks an=(0,0.5)..(0.5,1) pos=(-17.2371,21.2935) size=(0,0) piv=(0,1)
+          AoS an=(0,0)..(1,1) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+        AoS Entire Screen an=(0,0)..(1,1) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+          Skulls Background an=(0,0)..(1,1) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+        AoS Within Safe Area an=(0,0)..(1,1) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+          BGTexture an=(0,0)..(1,1) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+          Decals an=(0,0)..(1,1) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+            Astral Map an=(0,0)..(1,1) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+      Mobile - Landscape an=(0,0)..(1,1) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+        Scroll View an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+          Viewport an=(0,0)..(1,1) pos=(0,0) size=(-17,0) piv=(0,1)
+            Content an=(0,1)..(1,1) pos=(0,0) size=(0,0) piv=(0,1)
+        Button - Back an=(1,0)..(1,0) pos=(-170,120) size=(300,100) piv=(0.5,0.5)
+          Spacer an=(0,1)..(0,1) pos=(133.748,-79) size=(207.495,0) piv=(0.5,0.5)
+          Glyph BASE an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+          Text an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5) text=['Back', 'lang/ws_menu_back']
+          Spacer an=(0,1)..(0,1) pos=(455.005,-79) size=(429.99,0) piv=(0.5,0.5)
+      Mobile - Portrait an=(0,0)..(1,1) pos=(0,0) size=(-0.00927734,0.382324) piv=(0.5,0.5)
+        Scroll View an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+          Viewport an=(0,0)..(1,1) pos=(0,0) size=(-17,0) piv=(0,1)
+            Content an=(0,1)..(1,1) pos=(0,0) size=(0,0) piv=(0,1)
+        Button - Back an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+          Spacer an=(0,1)..(0,1) pos=(133.748,-79) size=(207.495,0) piv=(0.5,0.5)
+          Glyph BASE an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5)
+          Text an=(0,0)..(0,0) pos=(0,0) size=(0,0) piv=(0.5,0.5) text=['Back', 'lang/ws_menu_back']
+          Spacer an=(0,1)..(0,1) pos=(455.005,-79) size=(429.99,0) piv=(0.5,0.5)

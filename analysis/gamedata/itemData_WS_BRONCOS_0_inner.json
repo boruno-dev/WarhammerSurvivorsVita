@@ -1,0 +1,24 @@
+{
+ "WS_40K_DNA_CAPSULE": {
+  "name": "DNA Strand",
+  "sortOrderInMenu": 130,
+  "description": "PLACEHOLDER",
+  "placeholder": true,
+  "tips": "PLACEHOLDER",
+  "texture": "40K_VFX_Broncos",
+  "frameName": "VFX_Vivispectrum_DNAPickup",
+  "pickedupAmount": 0,
+  "rarity": 1,
+  "unlocksAt": 100000,
+  "value": 300,
+  "isRare": true,
+  "sealable": true,
+  "excludeFromDefaultLootTable": true,
+  "silos": [
+   "WH_40K"
+  ],
+  "keywords": [
+   "Apothecary"
+  ]
+ }
+}

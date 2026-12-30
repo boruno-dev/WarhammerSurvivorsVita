@@ -1,0 +1,74 @@
+ Background [0,0 960x544] 
+  ShadowedBackground [0,0 960x544] IMG white t0 s240.00 | COL 40K:691300 AOS:004669
+  PFX_40K [0,508 960x50] ONLY[1]
+  PFX_AOS [0,508 960x50] ONLY[2]
+  Desktop [0,0 960x544] 
+   PageContents [20,0 920x544] 
+    T-Page  Header [20,12 920x24] TXT '#N/A' 21 al2 c0.00,1.00,0.38,1.00 | COL 0:ffffff 40K:00ff60 AOS:00a3f2
+    ContentsContainer [20,49 920x441] 
+     CurrencyPanel [415,49 130x50] IMG Frame_Mini_Winged t1 s1.00
+      CurrencyIcon [445,64 24x24] IMG Element_Header_Currency t0 s0.75
+       T-Inline Header [481,68 34x21] TXT '1000' 18 al4 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:2a281f
+      ShopPanel [42,90 875x400] IMG Frame_Mini_Winged t1 s1.00
+         Background [58,110 350x365] IMG Frame_Filled t1 s1.00
+          Mask [62,480 -10x-10] IMG UIMask t1 s0.25
+            WSShopListItem [70,487 -25x60] IMG Frame_Content_Default t1 s1.00
+             Icon Frame [75,495 45x45] IMG Frame_Mini_Default t1 s1.00
+              Icon [80,500 35x35] IMG W_Boltgun t0 s1.75
+              T-Statistics [128,496 71x18] TXT 'Item Name' 16 al1 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:2a281f
+               CurrencyIcon [128,521 16x16] IMG Element_Header_Currency t0 s0.50
+               T-Statistics [148,520 50x18] TXT '200,000' 16 al2 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:2a281f
+            WSShopListItem (1) [70,555 -25x60] IMG Frame_Content_Default t1 s1.00
+             Icon Frame [75,562 45x45] IMG Frame_Mini_Default t1 s1.00
+              Icon [80,567 35x35] IMG W_Boltgun t0 s1.75
+              T-Statistics [128,564 71x18] TXT 'Item Name' 16 al1 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:2a281f
+               CurrencyIcon [128,588 16x16] IMG Element_Header_Currency t0 s0.50
+               T-Statistics [148,587 50x18] TXT '200,000' 16 al2 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:2a281f
+            WSShopListItem (2) [70,622 -25x60] IMG Frame_Content_Default t1 s1.00
+             Icon Frame [75,630 45x45] IMG Frame_Mini_Default t1 s1.00
+              Icon [80,635 35x35] IMG W_Boltgun t0 s1.75
+              T-Statistics [128,631 71x18] TXT 'Item Name' 16 al1 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:2a281f
+               CurrencyIcon [128,656 16x16] IMG Element_Header_Currency t0 s0.50
+               T-Statistics [148,655 50x18] TXT '200,000' 16 al2 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:2a281f
+            WSShopListItem (3) [70,690 -25x60] IMG Frame_Content_Default t1 s1.00
+             Icon Frame [75,697 45x45] IMG Frame_Mini_Default t1 s1.00
+              Icon [80,702 35x35] IMG W_Boltgun t0 s1.75
+              T-Statistics [128,699 71x18] TXT 'Item Name' 16 al1 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:2a281f
+               CurrencyIcon [128,723 16x16] IMG Element_Header_Currency t0 s0.50
+               T-Statistics [148,722 50x18] TXT '200,000' 16 al2 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:2a281f
+         Scrollbar Vertical [386,122 10x340] IMG Element_Scrollbar t1 s1.00
+           Handle [386,452 10x10] IMG Element_Slider t1 s1.00
+         T-Name [415,110 404x21] TXT 'Item Name' 18 al1 c0.00,1.00,0.38,1.00 | COL 0:ffffff 40K:00ff60 AOS:0050aa
+          CurrencyIcon [826,113 16x16] IMG Element_Header_Currency t0 s0.50
+          T-Statistics [847,112 53x18] TXT '100,000' 16 al2 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:2a281f
+          Icon Frame [415,136 50x50] IMG Frame_Content_OpaqueDark t1 s1.00
+           Icon [421,142 38x38] IMG W_BrazierOfHolyFire t0 s2.11
+          Follower Frame [458,144 35x35] IMG Frame_Content_OpaqueDark t1 s1.00
+           Icon - Follower Gained [460,147 29x29] IMG Portrait_MalumCaedo t0 s0.91
+         T-Paragraph Larger [500,136 400x52] TXT 'Lorem ipsum dolor sit amet, consectetur adipiscing' 13 al1 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:2a281f
+         T-Statistics [415,197 38x18] TXT '기타 정보' 16 al1 c0.00,1.00,0.38,1.00 | COL 0:ffffff 40K:00ff60 AOS:0050aa
+         T-Paragraph Larger [415,223 0x15] TXT '<!-Missing Translation [Lorem ipsum dolor sit amet' 13 al1 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:2a281f
+         Divider - Basic [415,246 485x3] COL 40K:08421d AOS:91581f@0.50 | IMG Element_Divider_DashedLine_Horizontal t2 s1.43 c0.03,0.25,0.11,1.00
+        StatusEffects Group [415,253 485x0] GRID [150, 36] sp[0, 0] con1/2
+         Divider - Basic [415,262 485x3] COL 40K:08421d AOS:91581f@0.50 | IMG Element_Divider_DashedLine_Horizontal t2 s1.43 c0.03,0.25,0.11,1.00
+         T-Statistics [415,272 38x18] TXT '진화 조건' 16 al1 c0.00,1.00,0.38,1.00 | COL 0:ffffff 40K:00ff60 AOS:0050aa
+           EncompassingFrame [415,309 147x32] IMG Frame_Armory_Sliceable t1 s1.00 c0.65,0.65,0.30,1.00
+             WSEvolutionWeaponIcon [415,309 32x32] IMG Frame_Armory t0 s1.33 c0.65,0.65,0.35,1.00
+              WeaponIcon [420,313 23x23] IMG Element_QuestionMark t0 s1.44
+            WSEvolutionTextCharacter [454,309 11x32] TXT '+' 23 al2 c1.00,1.00,1.00,1.00 | COL 40K:ffffff AOS:2a281f
+             T-Statistics [466,295 45x14] TXT 'МАКСИМУМ' 12 al1 c0.00,1.00,0.38,1.00 | COL 0:ffffff 40K:00ff60 AOS:0050aa
+             WSEvolutionWeaponIcon [473,309 32x32] IMG Frame_Armory t0 s1.33 c0.65,0.65,0.35,1.00
+              WeaponIcon [477,313 23x23] IMG Element_QuestionMark t0 s1.44
+            WSEvolutionTextCharacter ( [512,309 11x32] TXT '+' 23 al2 c1.00,1.00,1.00,1.00 | COL 40K:ffffff AOS:2a281f
+             WSEvolutionWeaponIcon [530,309 32x32] IMG Frame_Armory t0 s1.33 c0.65,0.65,0.35,1.00
+              WeaponIcon [535,313 23x23] IMG Element_QuestionMark t0 s1.44
+    ButtonRow [20,502 920x30] 
+     B-Exit [310,502 103x30] IMG Button_Dataslate_Destructive t1 s1.00
+      Glyph BASE [340,507 20x20] IMG Glyph_XBox_A t0 s0.16
+      Text [367,510 15x15] TXT '닫기' 16 al2 c1.00,1.00,1.00,1.00 | COL  {hover AOS:000000@0.00 40K:000000@0.00}
+     B-Armory [425,502 110x30] IMG Button_Dataslate_Default t1 s1.00
+      Glyph BASE [455,507 20x20] IMG Glyph_XBox_A t0 s0.16
+      Text [482,510 23x15] TXT '무기고' 16 al2 c1.00,1.00,1.00,1.00 | COL  {hover 40K:000000}
+     B-Purchase [548,502 103x30] IMG Button_Dataslate_Default t1 s1.00
+      Glyph BASE [578,507 20x20] IMG Glyph_XBox_A t0 s0.16
+      Text [605,510 15x15] TXT '구매' 16 al2 c1.00,1.00,1.00,1.00 | COL  {hover 40K:000000}

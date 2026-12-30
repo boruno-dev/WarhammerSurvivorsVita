@@ -1,0 +1,93 @@
+View - CharacterSelection  [0,0 960x544] 
+  SiloBackground [0,0 960x544] 
+   ExtendBeyondSafeArea [0,0 960x544] 
+    40k [0,0 960x544] IMG Frame_Main_BG t1 s1.00 c0.06,0.07,0.06,1.00 | ONLY[1]
+      Scanlines [0,0 960x544] IMG Frame_Main_Scanlines t2 s1.00
+      Cracks [-9,-11 480x272] IMG Frame_Main_Cracks t0 s1.40
+    AoS [0,0 960x544] IMG - t1 c0.10,0.10,0.12,1.00 | ONLY[2]
+    Skulls Background [0,0 960x544] IMG Tile_Skulls t2 s1.00 c0.42,0.42,0.42,1.00
+  Desktop [0,0 960x544] 
+   PageContents [20,68 920x426] 
+       Background [20,68 330x426] IMG Frame_Filled t1 s1.00
+        Mask [25,499 -10x-10] IMG UIMask t1 s0.25
+         Content [25,494 -10x93] GRID [68, 68] sp[5, 5] con0/4
+           Frame [33,506 68x68] IMG Frame_Mini_Default t1 s1.00
+           Mask [33,506 68x68] IMG UIMask t1 s0.25
+            CharacterIcon [42,514 44x51] IMG Portrait_MalumCaedo t0 s1.36
+            WeaponBackground [66,541 30x30] IMG Element_LightlyDistressedCircle24px t0 s1.25 c0.00,0.00,0.00,0.80
+            WeaponIcon [69,543 25x25] IMG - t0
+            LockIcon [48,522 38x38] IMG Element_Lock t0 s2.35
+             Background [37,548 60x20] IMG Element_Banner t1 s1.00 c0.00,0.00,0.00,0.65
+             Icon [40,551 14x14] IMG Element_Header_Currency t0 s0.44
+             T-Paragraph Larger [57,551 37x15] TXT '120000' 13 al2 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:ffffff {default 40K:ffffff AOS:ffffff} {unaffordable 40K:ff0000 AOS:ff0000}
+       Scrollbar Vertical [330,80 9x402] IMG Element_Scrollbar t1 s1.00
+         Handle [330,472 10x10] IMG Element_Slider t1 s1.00
+           B-Previous Skin [356,101 25x25] s-1.00 IMG Element_CarouselArrow_2tone_Default t0 s1.04
+           Glyph - Previous [356,131 24x24] IMG Glyph_XBox_A t0 s0.19
+            Character Icon [393,98 68x60] IMG C_MalumCaedo_01 t0 s1.25
+            Lock [398,103 58x50] IMG Element_Lock t0 s3.12
+           Weapon Icon [463,132 26x26] IMG W_Chainsword t0 s1.30
+           B-Next Skin [502,101 25x25] IMG Element_CarouselArrow_2tone_Default t0 s1.04
+           Glyph - Next [502,131 24x24] IMG Glyph_XBox_A t0 s0.19
+         Skin Pip Row [444,166 -5x-14] GRID [14, 14] sp[5, 0] con2/1
+         T-Character Name [538,75 118x21] TXT 'Character Name' 18 al2 c0.00,1.00,0.38,1.00 | COL 40K:00ff60 AOS:0050aa
+         T-Statistics [538,101 827x82] TXT 'Lorem ipsum dolor sit amet, consectetur adipiscing' 16 al1 c1.00,1.00,1.00,1.00 | COL 40K:ffffff AOS:2a281f
+     Divider - Basic [355,188 1010x3] COL 40K:08421d AOS:91581f@0.50 | IMG Element_Divider_DashedLine_Horizontal t2 s1.43 c0.03,0.25,0.11,1.00
+        T-Stats Title [360,198 173x18] TXT 'Statistiche personaggio' 16 al1 c0.00,1.00,0.38,1.00 | COL 40K:00ff60 AOS:0050aa
+        Content [360,219 804x66] GRID [190, 16] sp[15, 5] con0/2
+          Icon [360,228 13x13] IMG Passive_Strength t0 s0.81
+          T-Label [380,227 127x15] TXT 'Name' 13 al1 c1.00,1.00,1.00,1.00 | COL 40K:ffffff AOS:2a281f
+          T-Value [515,227 35x15] TXT '???' 13 al4 c1.00,0.87,0.00,1.00 | COL 40K:ffdd00 AOS:735902
+          Icon [565,228 13x13] IMG Passive_Strength t0 s0.81
+          T-Label [585,227 127x15] TXT 'Name' 13 al1 c1.00,1.00,1.00,1.00 | COL 40K:ffffff AOS:2a281f
+          T-Value [719,227 35x15] TXT '???' 13 al4 c1.00,0.87,0.00,1.00 | COL 40K:ffdd00 AOS:735902
+          Icon [769,228 13x13] IMG Passive_Strength t0 s0.81
+          T-Label [790,227 127x15] TXT 'Name' 13 al1 c1.00,1.00,1.00,1.00 | COL 40K:ffffff AOS:2a281f
+          T-Value [924,227 35x15] TXT '???' 13 al4 c1.00,0.87,0.00,1.00 | COL 40K:ffdd00 AOS:735902
+          Icon [974,228 13x13] IMG Passive_Strength t0 s0.81
+          T-Label [995,227 127x15] TXT 'Name' 13 al1 c1.00,1.00,1.00,1.00 | COL 40K:ffffff AOS:2a281f
+          T-Value [1129,227 35x15] TXT '???' 13 al4 c1.00,0.87,0.00,1.00 | COL 40K:ffdd00 AOS:735902
+          Icon [360,249 13x13] IMG Passive_Strength t0 s0.81
+          T-Label [380,248 127x15] TXT 'Name' 13 al1 c1.00,1.00,1.00,1.00 | COL 40K:ffffff AOS:2a281f
+          T-Value [515,248 35x15] TXT '???' 13 al4 c1.00,0.87,0.00,1.00 | COL 40K:ffdd00 AOS:735902
+          Icon [565,249 13x13] IMG Passive_Strength t0 s0.81
+          T-Label [585,248 127x15] TXT 'Name' 13 al1 c1.00,1.00,1.00,1.00 | COL 40K:ffffff AOS:2a281f
+          T-Value [719,248 35x15] TXT '???' 13 al4 c1.00,0.87,0.00,1.00 | COL 40K:ffdd00 AOS:735902
+          Icon [769,249 13x13] IMG Passive_Strength t0 s0.81
+          T-Label [790,248 127x15] TXT 'Name' 13 al1 c1.00,1.00,1.00,1.00 | COL 40K:ffffff AOS:2a281f
+          T-Value [924,248 35x15] TXT '???' 13 al4 c1.00,0.87,0.00,1.00 | COL 40K:ffdd00 AOS:735902
+          Icon [974,249 13x13] IMG Passive_Strength t0 s0.81
+          T-Label [995,248 127x15] TXT 'Name' 13 al1 c1.00,1.00,1.00,1.00 | COL 40K:ffffff AOS:2a281f
+          T-Value [1129,248 35x15] TXT '???' 13 al4 c1.00,0.87,0.00,1.00 | COL 40K:ffdd00 AOS:735902
+          Icon [360,270 13x13] IMG Passive_Strength t0 s0.81
+          T-Label [380,269 127x15] TXT 'Name' 13 al1 c1.00,1.00,1.00,1.00 | COL 40K:ffffff AOS:2a281f
+          T-Value [515,269 35x15] TXT '???' 13 al4 c1.00,0.87,0.00,1.00 | COL 40K:ffdd00 AOS:735902
+          Icon [565,270 13x13] IMG Passive_Strength t0 s0.81
+          T-Label [585,269 127x15] TXT 'Name' 13 al1 c1.00,1.00,1.00,1.00 | COL 40K:ffffff AOS:2a281f
+          T-Value [719,269 35x15] TXT '???' 13 al4 c1.00,0.87,0.00,1.00 | COL 40K:ffdd00 AOS:735902
+        Right Divider [1175,198 3x240] COL 40K:08421d AOS:91581f@0.50 | IMG Element_Divider_DashedLine_Vertical t2 s1.43 c0.03,0.25,0.11,1.00
+        T-Game Options Title [1185,198 180x18] TXT 'Opzioni personaggio' 16 al2 c0.00,1.00,0.38,1.00 | COL 40K:00ff60 AOS:0050aa
+        Max Weapons Group [1185,234 180x70] IMG Frame_Content_Default t1 s1.00
+         T-Label [1185,241 180x18] TXT 'Armi massime' 16~14 al2 c1.00,1.00,1.00,1.00 | COL 40K:ffffff AOS:2a281f
+          Glyph - Previous [1195,272 24x24] IMG Glyph_XBox_A t0 s0.19
+          B-Minus [1231,272 24x24] IMG Button_Dataslate_Default t1 s1.00
+           Text [1239,275 8x18] TXT '-' 16 al2 c1.00,1.00,1.00,1.00 | COL  {hover 40K:000000}
+          T-Value [1268,275 12x18] TXT '6' 16 al2 c1.00,1.00,1.00,1.00 | COL 40K:00ff60 AOS:0050aa
+          B-Plus [1292,272 24x24] IMG Button_Dataslate_Default t1 s1.00
+           Text [1300,275 8x18] TXT '+' 16 al2 c1.00,1.00,1.00,1.00 | COL  {hover 40K:000000}
+          Glyph - Next [1329,276 26x18] IMG Glyph_XBox_A t0 s0.14
+        Mutagens Group [1185,321 180x24] IMG Frame_Content_Default t1 s1.00
+         Glyph - Toggle Mutagens [1195,321 24x24] IMG Glyph_XBox_A t0 s0.19
+          T-Statistics [1226,324 90x18] TXT 'Mutageni' 16~14 al1 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:2a281f
+          Tickbox - Frame [1331,321 24x24] COL 40K:00c34b AOS:ffb12c | IMG Input_Checkbox_Default t1 s1.00
+           Tick [1333,324 19x19] IMG Input_Checkbox_Tick_42 t0 s0.45 c0.00,1.00,0.38,1.00 | COL 40K:00ff60 AOS:e0c575
+           Cross [1333,324 19x19] IMG - t0 c0.75,0.15,0.03,0.00
+       B-Next [1185,444 180x50] IMG Button_Start_Default t1 s1.00
+        Glyph BASE [1227,464 20x22] IMG Glyph_XBox_A t0 s0.16
+        Text [1255,464 68x22] TXT 'Avanti' 24 al2 c1.00,1.00,1.00,1.00 | COL  {hover 40K:000000}
+   BottomBorderButtonRow [20,504 920x40] 
+    LeftButtons [20,512 513x30] 
+     B-Back [20,512 118x30] IMG Button_Dataslate_Destructive t1 s1.00
+      Glyph BASE [35,516 20x20] IMG Glyph_XBox_A t0 s0.16
+      Text [62,519 60x15] TXT 'Indietro' 16 al2 c1.00,1.00,1.00,1.00 | COL  {hover AOS:000000@0.00 40K:000000@0.00}
+    RightButtons [545,526 395x0] 

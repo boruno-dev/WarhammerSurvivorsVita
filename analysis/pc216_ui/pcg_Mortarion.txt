@@ -1,0 +1,4 @@
+View - Mortarion WS [0,0 960x544] IMG - t0 OFF
+ Panel [232,243 494x126] IMG frame5_c4 t1 s0.83
+  Title [248,258 461x95] TXT 'Tell us thy path. Hast thou struggled... or has th' 18~6 al2 c1.00,1.00,1.00,1.00
+ Content [248,402 464x92] 

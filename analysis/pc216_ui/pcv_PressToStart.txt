@@ -1,0 +1,7 @@
+ Desktop [0,0 960x544] 
+  Shadow [140,307 679x100] IMG BG_Splash_Mobile_TextShadow_0 t0 s0.63
+   PressToStartText [247,131 466x452] TXT 'Click to Start / Press any button' 18 al2 c1.00,1.00,1.00,1.00
+  Legal Notice Shadow [0,444 960x100] 
+   Shadow [-150,430 1261x122] IMG BG_Splash_Mobile_TextShadow_0 t0 s1.18
+   LegalNoticeText [25,456 910x75] TXT 'Warhammer Survivors © Copyright Games Workshop Lim' 10 al2 c1.00,1.00,1.00,1.00
+  GameName [276,200 408x145] IMG Logo_816x290_0 t0 s0.50

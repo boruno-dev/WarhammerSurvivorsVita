@@ -1,0 +1,41 @@
+View - Battle Report Unloc [0,0 960x544] 
+  Background [0,0 960x544] 
+   Background [0,0 960x544] 
+    TiledSkullBackground [0,0 960x544] IMG Tile_Skulls t2 s1.00
+    ShadowedBackground [0,0 960x544] IMG white t0 s240.00 | COL 40K:691300 AOS:004669
+    PFX_40K [0,509 960x50] ONLY[1]
+    PFX_AOS [0,509 960x50] ONLY[2]
+  Desktop [0,0 960x544] 
+   PageContents [20,68 920x426] 
+    PageFrame - Fixed Size [130,68 700x426] IMG Frame_Mini_Winged t1 s1.00
+     AOS BG Texture [138,74 684x416] IMG Frame_Main_BGTexture t0 s1.43 | ONLY[2]
+      Background [148,85 665x396] IMG Frame_Filled t1 s1.00
+       Decal [361,364 238x102] COL AOS:413931 40K:ffffff | IMG Element_Decal_SmallLogo t0 s2.00 c1.00,1.00,1.00,0.04
+        Mask [158,482 -10x-10] IMG UIMask t1 s0.25
+          UnlocksListItem [166,484 -26x60] IMG Frame_Content_NoFill t1 s1.00
+           CompletedDecal [166,493 -26x42] COL AOS:2a281f@0.15 40K:00ff60@0.15 | IMG Element_Decal_SmallLogo t0 s-0.22 c0.16,0.16,0.12,0.15
+           Icon Frame [166,544 0x0] IMG Frame_Mini_Default t1 s1.00
+            Inset Frame [166,544 0x0] COL 40K:00fe60 AOS:e19f28 | IMG Frame_Mini_BG_Passive t0 s0.00
+            Icon [176,554 -20x-20] IMG Passive_Strength t0 s-1.54
+            T-Title [224,494 0x18] TXT 'Unlock Name' 16 al1 c0.00,1.00,0.38,1.00 | COL 40K:00fe60 AOS:0050aa
+            T-Reward [224,520 0x14] TXT 'Unlocked: Reward' 12 al1 c0.72,0.62,0.00,1.00 | COL 0:ffffff 40K:b89f00 AOS:2a281f
+           Check Frame [101,500 29x29] COL 40K:00fe60 AOS:0050a7 | IMG Element_LevelPip_Empty t0 s1.81 c0.00,1.00,0.38,1.00
+            Check [106,504 19x19] IMG Input_CheckBox_Check_Holo t0 s1.06 c0.00,1.00,0.38,1.00 | COL 40K:00fe60 AOS:0050a7
+          UnlocksListItem (1) [166,552 -26x60] IMG Frame_Content_NoFill t1 s1.00
+           CompletedDecal [166,560 -26x42] IMG Element_Decal_SmallLogo t0 s-0.22 c0.16,0.16,0.12,0.15 | COL AOS:2a281f@0.15 40K:00ff60@0.15
+           Icon Frame [166,612 0x0] IMG Frame_Mini_Default t1 s1.00
+            Inset Frame [166,612 0x0] IMG Frame_Mini_BG_Passive t0 s0.00 | COL 40K:00fe60 AOS:e19f28
+            Icon [176,622 -20x-20] IMG Passive_Strength t0 s-1.54
+            T-Title [224,562 0x18] TXT 'Unlock Name' 16 al1 c0.00,1.00,0.38,1.00 | COL 40K:00fe60 AOS:0050aa
+            T-Reward [224,588 0x14] TXT 'Unlocked: Reward' 12 al1 c0.72,0.62,0.00,1.00 | COL 0:ffffff 40K:b89f00 AOS:2a281f
+           Check Frame [140,612 0x0] IMG Element_LevelPip_Empty t0 s0.00 c0.00,1.00,0.38,1.00 | COL 40K:00fe60 AOS:0050a7
+            Check [145,616 -10x-10] COL 40K:00fe60 AOS:0050a7 | IMG Input_CheckBox_Check_Holo t0 s-0.56 c0.00,1.00,0.38,1.00
+       Scrollbar Vertical [798,90 10x386] IMG Element_Scrollbar t1 s1.00
+         Handle [798,466 10x10] IMG Element_Slider t1 s1.00
+   BottomBorderButtonRow [20,504 920x40] 
+    LeftButtons [20,526 257x0] 
+    MiddleButtons [289,526 257x0] 
+    RightButtons [558,512 382x30] 
+     B-Next [815,512 125x30] IMG Button_Dataslate_Default t1 s1.00
+      Glyph BASE [849,516 20x20] IMG Glyph_XBox_A t0 s0.16
+      Text [876,519 30x15] TXT 'Next' 16 al2 c1.00,1.00,1.00,1.00 | COL  {hover 40K:000000}

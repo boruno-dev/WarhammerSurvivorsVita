@@ -1,0 +1,35 @@
+View - CharacterFound WS - [0,0 960x544] 
+ Root [0,0 960x544] 
+  WSCharacterReveal [0,0 960x544] 
+   Image_Background [0,0 960x544] IMG - t0 c0.00,0.00,0.00,1.00
+   Sprite_TiledSkulls [0,0 960x544] IMG Tile_Skulls t2 s3.33 c1.00,1.00,1.00,0.75
+   Particles_Parent [0,0 960x544] 
+    Background [0,0 960x544] 
+     ShadowedBackground [0,0 960x544] COL 40K:691300 AOS:004669 | IMG white t0 s240.00
+   Sprite_Glow [455,329 50x50] s15.00 COL 40K:451b11@0.50 AOS:004669@0.50 | IMG Button_Glow t1 s1.00 c1.00,1.00,1.00,0.35
+   Sprite_CharacterContainer [486,220 27x24] s10.00 
+    Sprite_CharacterSilhouette [486,220 27x24] IMG C_MalumCaedo_01 t0 s0.50 c0.00,0.00,0.00,1.00
+    Sprite_Character [486,220 27x24] IMG C_MalumCaedo_01 t0 s0.50
+   Group_Landscape [0,-0 960x532] 
+    Image_Banner_BG [80,354 800x100] IMG Element_Banner t1 s100.00 c0.00,0.00,0.00,0.48
+    Group_Text [0,-0 960x532] 
+     Text_Name_BG [44,336 875x100] TXT 'Malum Caedo' 150~40 al2 c0.00,0.00,0.00,1.00
+      Text_Name_FG [48,332 875x100] TXT 'Malum Caedo' 150~40 al2 c1.00,1.00,1.00,1.00
+     Text_Desc_BG [136,422 700x48] TXT 'Joins the Campaign!' 100~32 al2 c0.00,0.00,0.00,1.00
+      Text_Decc_FG [140,418 700x48] TXT 'Joins the Campaign!' 100~32 al2 c1.00,1.00,1.00,1.00
+   Group_Portrait [0,0 960x544] 
+    Image_Banner_BG [242,394 475x125] IMG Element_Banner t1 s100.00 c0.00,0.00,0.00,0.48
+    Group_Text [0,0 960x544] 
+     Text_Name_BG [264,-144 440x250] TXT 'Malum Caedo' 80~32 al2 c0.00,0.00,0.00,1.00
+      Text_Name_FG [268,-148 440x250] TXT 'Malum Caedo' 80~32 al2 c1.00,1.00,1.00,1.00
+     Text_Desc_BG [256,395 440x250] TXT 'Joins the Campaign!' 53~32 al2 c0.00,0.00,0.00,1.00
+      Text_Decc_FG [260,391 440x250] TXT 'Joins the Campaign!' 53~32 al2 c1.00,1.00,1.00,1.00
+   Text_Thanks [0,172 960x200] TXT 'Thanks for the rescue, Malum Caedo' 48~32 al2 c0.00,0.00,0.00,1.00
+    Text_Thanks_FG [4,168 956x200] TXT 'Thanks for the rescue, Malum Caedo' 48~32 al2 c1.00,1.00,1.00,1.00
+   Buttons_Container [0,544 960x0] 
+    B-Secondary - OK [349,484 262x40] IMG Button_Dataslate_Default t1 s1.00
+     Glyph BASE [452,492 20x25] IMG Glyph_XBox_A t0 s0.16
+     Text [480,492 28x23] TXT 'OK?' 20 al2 c1.00,1.00,1.00,1.00 | COL  {hover 40K:000000}
+    B-Secondary - Done [349,484 262x40] IMG Button_Dataslate_Default t1 s1.00
+     Glyph BASE [457,492 20x25] IMG Glyph_XBox_A t0 s0.16
+     Text [484,492 19x23] TXT '수락' 20 al2 c1.00,1.00,1.00,1.00 | COL  {hover 40K:000000}

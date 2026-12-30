@@ -1,0 +1,8 @@
+{
+	"m_CorrespondingSourceObject": { "m_FileID": 0, "m_PathID": 0 },
+	"m_HideFlags": 0,
+	"m_Name": "itemData_WS_BRONCOS",
+	"m_PrefabAsset": { "m_FileID": 0, "m_PathID": 0 },
+	"m_PrefabInstance": { "m_FileID": 0, "m_PathID": 0 },
+	"m_Script": "{\r\n  \"WS_40K_DNA_CAPSULE\": {\r\n    \"name\": \"DNA Strand\",\r\n    \"sortOrderInMenu\": 130,\r\n    \"description\": \"PLACEHOLDER\",\r\n    \"placeholder\": true,\r\n    \"tips\": \"PLACEHOLDER\",\r\n    \"texture\": \"40K_VFX_Broncos\",\r\n    \"frameName\": \"VFX_Vivispectrum_DNAPickup\",\r\n    \"pickedupAmount\": 0,\r\n    \"rarity\": 1,\r\n    \"unlocksAt\": 100000,\r\n    \"value\": 300,\r\n    \"isRare\": true,\r\n    \"sealable\": true,\r\n    \"excludeFromDefaultLootTable\": true,\r\n    \"silos\": [\r\n        \"WH_40K\"\r\n    ],\r\n    \"keywords\": [\r\n      \"Apothecary\"\r\n    ]\r\n  }\r\n}"
+}

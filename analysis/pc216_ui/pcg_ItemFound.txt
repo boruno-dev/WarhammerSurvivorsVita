@@ -1,0 +1,67 @@
+  Background [0,0 960x544] 
+   ShadowedBackground [0,0 960x544] COL 40K:691300 AOS:004669 | IMG white t0 s240.00
+   PFX_40K [0,508 960x50] ONLY[1]
+   PFX_AOS [0,508 960x50] ONLY[2]
+  Desktop [0,2 960x540] 
+   T-Standard Title [0,27 960x37] TXT 'Item Found!' 32 al2 c0.00,1.00,0.38,1.00 | COL 0:ffffff 40K:00ff60 AOS:00a3f2
+       Wires [271,416 418x40] IMG Decal_Frame_Bottom t0 s0.96
+     Page Content Frame [280,128 400x300] IMG Frame_Mini_Winged t1 s1.00
+      AOS Texture BG [288,134 384x290] ONLY[2] | IMG Frame_Main_BGTexture t0 s0.80
+        T-Item Name [298,158 365x18] TXT '32 Char, 2 Line Name Example www' 18~14 al2 c0.00,1.00,0.38,1.00 | COL 0:ffffff 40K:00ff60 AOS:0050aa {banish 40K:ff0000 AOS:ff0000}
+         Icon Frame [302,181 355x60] IMG Frame_Content_OpaqueDark t1 s1.00
+           Icon [460,191 40x40] IMG W_BrazierOfHolyFire t0 s2.22
+          Follower Frame [276,193 35x35] IMG Frame_Content_OpaqueDark t1 s1.00
+           Icon - Follower Gained [279,196 29x29] IMG Portrait_MalumCaedo t0 s0.91
+         T-Description [302,251 355x37] TXT '160 Character Placeholder Text. Lorem ipsum dolor ' 16~13 al2 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:2a281f
+          T-Evolution Label [302,298 355x9] TXT 'Evolution' 16 al2 c0.00,1.00,0.38,1.00 | COL 0:ffffff 40K:00ff60 AOS:0050aa {banish 40K:ff0000 AOS:ff0000}
+            T-Plus [424,319 8x18] TXT '+' 16 al2 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:2a281f
+            T-Equals [434,319 8x18] TXT '=' 16 al2 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:2a281f
+             T-Paragraph [453,309 14x6] TXT 'MAX' 10 al2 c0.00,1.00,0.38,1.00 | COL 0:ffffff 40K:00ff60 AOS:00a1ef
+             EquippedBackground [444,315 32x32] IMG Frame_Armory t0 s1.33 c1.00,0.83,0.23,1.00
+              Icon [444,347 32x0] IMG Passive_Range t0 s0.00
+            T-Plus [484,319 8x18] TXT '+' 16 al2 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:2a281f
+            T-Equals [494,319 8x18] TXT '=' 16 al2 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:2a281f
+             T-Paragraph [513,309 14x6] TXT 'MAX' 10 al2 c0.00,1.00,0.38,1.00 | COL 0:ffffff 40K:00ff60 AOS:00a1ef
+             EquippedBackground [504,315 32x32] IMG Frame_Armory t0 s1.33 c1.00,0.83,0.23,1.00
+              Icon [504,347 32x0] IMG Passive_Range t0 s0.00
+          EquippedBackground [430,359 100x24] IMG Frame_Content_OpaqueDark t1 s1.00 c1.00,0.83,0.23,1.00
+           Icon [433,359 24x24] IMG VFX_Hit_Fire_1 t0 s0.86
+           Text -Status [457,365 71x14] TXT 'Battle Shocked' 36~10 al2 c1.00,1.00,1.00,1.00 | COL 0:fdfdfd 40K:00ff60 AOS:00a1ef
+        BottomContainer [298,390 365x25] IMG Frame_Content_Default t1 s1.00 OFF
+         T-Item Level Text [298,390 365x25] TXT '10' 20 al2 c0.00,1.00,0.38,1.00 | COL 40K:00ff60 AOS:0050aa {default 40K:00ff60 AOS:0050aa} {banished 40K:b90706 AOS:b90706} {max 40K:ffdd00 AOS:3895ff}
+         Item Level Pips Container [298,390 365x25] GRID [15, 15] sp[5, 0] con2/1
+          UpgradeSlot [392,395 15x15] IMG Element_LevelPip_Empty t0 s0.94 c0.00,1.00,0.38,1.00 | COL 40K:00ff60 AOS:0050aa {default 40K:00ff60 AOS:f4bf46} {banished 40K:b90706 AOS:b90706} {max 40K:ffdd00 AOS:3895ff} {inactive 40K:097130 AOS:cdb67b} {banishblocked 40K:4a0101 AOS:4a0101} {bonusrank_current 40K:00bbff AOS:00bbff} {bonusrank_other 40K:ff8800 AOS:ff8800}
+          UpgradeSlot (1) [412,395 15x15] IMG Element_LevelPip_Empty t0 s0.94 c0.00,1.00,0.38,1.00 | COL 40K:00ff60 AOS:0050aa {default 40K:00ff60 AOS:f4bf46} {banished 40K:b90706 AOS:b90706} {max 40K:ffdd00 AOS:3895ff} {inactive 40K:097130 AOS:cdb67b} {banishblocked 40K:4a0101 AOS:4a0101} {bonusrank_current 40K:00bbff AOS:00bbff} {bonusrank_other 40K:ff8800 AOS:ff8800}
+          UpgradeSlot (2) [432,395 15x15] IMG Element_LevelPip_Empty t0 s0.94 c0.00,1.00,0.38,1.00 | COL 40K:00ff60 AOS:0050aa {default 40K:00ff60 AOS:f4bf46} {banished 40K:b90706 AOS:b90706} {max 40K:ffdd00 AOS:3895ff} {inactive 40K:097130 AOS:cdb67b} {banishblocked 40K:4a0101 AOS:4a0101} {bonusrank_current 40K:00bbff AOS:00bbff} {bonusrank_other 40K:ff8800 AOS:ff8800}
+          UpgradeSlot (3) [452,395 15x15] IMG Element_LevelPip_Empty t0 s0.94 c0.00,1.00,0.38,1.00 | COL 40K:00ff60 AOS:0050aa {default 40K:00ff60 AOS:f4bf46} {banished 40K:b90706 AOS:b90706} {max 40K:ffdd00 AOS:3895ff} {inactive 40K:097130 AOS:cdb67b} {banishblocked 40K:4a0101 AOS:4a0101} {bonusrank_current 40K:00bbff AOS:00bbff} {bonusrank_other 40K:ff8800 AOS:ff8800}
+          UpgradeSlot (4) [472,395 15x15] COL 40K:00ff60 AOS:0050aa {default 40K:00ff60 AOS:f4bf46} {banished 40K:b90706 AOS:b90706} {max 40K:ffdd00 AOS:3895ff} {inactive 40K:097130 AOS:cdb67b} {banishblocked 40K:4a0101 AOS:4a0101} {bonusrank_current 40K:00bbff AOS:00bbff} {bonusrank_other 40K:ff8800 AOS:ff8800} | IMG Element_LevelPip_Empty t0 s0.94 c0.00,1.00,0.38,1.00
+          UpgradeSlot (5) [492,395 15x15] IMG Element_LevelPip_Empty t0 s0.94 c0.00,1.00,0.38,1.00 | COL 40K:00ff60 AOS:0050aa {default 40K:00ff60 AOS:f4bf46} {banished 40K:b90706 AOS:b90706} {max 40K:ffdd00 AOS:3895ff} {inactive 40K:097130 AOS:cdb67b} {banishblocked 40K:4a0101 AOS:4a0101} {bonusrank_current 40K:00bbff AOS:00bbff} {bonusrank_other 40K:ff8800 AOS:ff8800}
+          UpgradeSlot (6) [512,395 15x15] COL 40K:00ff60 AOS:0050aa {default 40K:00ff60 AOS:f4bf46} {banished 40K:b90706 AOS:b90706} {max 40K:ffdd00 AOS:3895ff} {inactive 40K:097130 AOS:cdb67b} {banishblocked 40K:4a0101 AOS:4a0101} {bonusrank_current 40K:00bbff AOS:00bbff} {bonusrank_other 40K:ff8800 AOS:ff8800} | IMG Element_LevelPip_Empty t0 s0.94 c0.00,1.00,0.38,1.00
+          UpgradeSlot (7) [532,395 15x15] COL 40K:00ff60 AOS:0050aa {default 40K:00ff60 AOS:f4bf46} {banished 40K:b90706 AOS:b90706} {max 40K:ffdd00 AOS:3895ff} {inactive 40K:097130 AOS:cdb67b} {banishblocked 40K:4a0101 AOS:4a0101} {bonusrank_current 40K:00bbff AOS:00bbff} {bonusrank_other 40K:ff8800 AOS:ff8800} | IMG Element_LevelPip_Empty t0 s0.94 c0.00,1.00,0.38,1.00
+          UpgradeSlot (8) [552,395 15x15] COL 40K:00ff60 AOS:0050aa {default 40K:00ff60 AOS:f4bf46} {banished 40K:b90706 AOS:b90706} {max 40K:ffdd00 AOS:3895ff} {inactive 40K:097130 AOS:cdb67b} {banishblocked 40K:4a0101 AOS:4a0101} {bonusrank_current 40K:00bbff AOS:00bbff} {bonusrank_other 40K:ff8800 AOS:ff8800} | IMG Element_LevelPip_Empty t0 s0.94 c0.00,1.00,0.38,1.00
+        GameObject (2) [432,91 97x56] IMG Decal_Frame_Header t0 s1.00
+        GameObject (3) [282,112 151x65] IMG Decal_Frame_TopL t0 s1.09
+        GameObject (4) [528,111 151x65] IMG Decal_Frame_TopR t0 s1.10
+        GameObject [257,142 50x50] IMG Decal_Seal1 t0 s0.83
+        GameObject (1) [261,153 50x65] IMG Decal_Seal2 t0 s0.65
+        GameObject (5) [634,159 76x99] IMG Decal_Seal3 t0 s0.94
+        GameObject (6) [277,409 65x81] IMG Decal_Seal5 t0 s0.84
+        GameObject (7) [301,406 43x65] IMG Decal_Seal4 t0 s0.79
+        GameObject (8) [331,417 18x47] IMG Decal_Seal1 t0 s0.75
+        GameObject (10) [658,406 29x69] IMG Decal_Seal4 t0 s0.84
+        GameObject (9) [648,415 18x47] IMG Decal_Seal1 t0 s0.75
+        ChainL [289,112 151x65] IMG Decal_Frame_Chain t0 s1.16
+        ChainR [519,112 151x65] s-1.00 IMG Decal_Frame_Chain t0 s1.16
+        SkullHeader [432,81 97x56] s1.50 IMG Decal_Frame_Header t0 s0.70
+        CandlesL [288,377 55x55] IMG Decal_CandlesL t0 s0.87
+        CandlesR [627,371 55x61] IMG Decal_CandlesR t0 s0.94
+   ButtonRow [0,492 960x50] 
+    B-Armory [259,492 140x30] IMG Button_Dataslate_Default t1 s1.00
+     Glyph BASE [289,497 20x20] IMG Glyph_XBox_A t0 s0.16
+     Text [316,500 53x15] TXT 'Armoury' 16 al2 c1.00,1.00,1.00,1.00 | COL  {hover 40K:000000}
+    B-Discard [414,492 140x30] IMG Button_Dataslate_Destructive t1 s1.00
+     Glyph BASE [444,497 20x20] IMG Glyph_XBox_A t0 s0.16
+     Text [471,500 53x15] TXT 'Discard' 16 al2 c1.00,1.00,1.00,1.00 | COL  {hover AOS:000000@0.00 40K:000000@0.00}
+    B-Accept [569,492 133x30] IMG Button_Dataslate_Default t1 s1.00
+     Glyph BASE [599,497 20x20] IMG Glyph_XBox_A t0 s0.16
+     Text [626,500 45x15] TXT 'Accept' 16 al2 c1.00,1.00,1.00,1.00 | COL  {hover 40K:000000}

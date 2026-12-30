@@ -1,0 +1,587 @@
+save loaded: coins 0 / 0, objectives 0, victories 0 / 0
+stage banners missing=0 (fallback rects drawn for those)
+textures loaded failures=0 pages=18 video_kb=79872 main_kb=165888 in 4069 ms
+music: track app0:music_0.wav (stage 0)
+sfx ready: port=1 thread=1073741915 load_failures=0 wsfx=78 wsfx_failures=0 frames=[fire=37125 hit=3185 hurt=6998 pickup=52302 levelup=239587 boss=229720 boom=22992]
+boot dev=1 autotest=0 (file=0) stick=120,124
+walls: stage 0, 64x64 cells, repeats 1, 83 shapes in 770 places, walkable 0 flyable 0 runs
+map mesh: stage 0 quads=7544 chunks=4x4 353 KB
+stage 0: Imperial Bastion (timelimit=1500s clock=1 pspd=1.35 espd=1.25 gold=1.3 hp=1 zoom=1.15 camscale=1.193 destr=0)
+reset hero=Malum Caedo weapon=Chainsword lv=1 player_level=1 hp=120 speed=111 magnet=30 pos=908,1050 open=1 roam=0
+hero death atlas hero=0 app0:hdeath0.lzt load=0
+map objects: 15 of 28
+walls: stage 0, 64x64 cells, repeats 1, 83 shapes in 770 places, walkable 0 flyable 0 runs
+stage 0: Imperial Bastion (timelimit=1500s clock=1 pspd=1.35 espd=1.25 gold=1.3 hp=1 zoom=1.15 camscale=1.193 destr=0)
+reset hero=Malum Caedo weapon=Chainsword lv=1 player_level=1 hp=120 speed=111 magnet=30 pos=908,1050 open=1 roam=0
+hero death atlas hero=0 app0:hdeath0.lzt load=0
+map objects: 15 of 28
+walls: stage 0, 64x64 cells, repeats 1, 83 shapes in 770 places, walkable 0 flyable 0 runs
+stage 0: Imperial Bastion (timelimit=1500s clock=1 pspd=1.35 espd=1.25 gold=1.3 hp=1 zoom=1.15 camscale=1.193 destr=0)
+reset hero=Malum Caedo weapon=Chainsword lv=1 player_level=1 hp=171 speed=111 magnet=30 pos=908,1050 open=1 roam=0
+hero death atlas hero=0 app0:hdeath0.lzt load=0
+map objects: 16 of 28
+8 guards at map object 13
+HERO 0 Malum Caedo, level 13: pow+0.100 hs=0 berserk=0
+HERO 0 Malum Caedo, level 33: pow+0.200 hs=0 berserk=0
+Trooper Kozlowski follows with Lasgun
+boss slain (Ork Boyz) kills=1001 time=0s
+objective complete: WS_40K_DealDamage
+objective complete: WS_40K_ReachLevel
+objective complete: WS_40K_ReachLevel_ImperialBastion
+objective complete: WS_40K_Collect_MunitorumDataslate
+HERO 0 Malum Caedo, ur-gold: pow+0.200 spd+1.000 cd-0.500 move+0.200 hp+10.000 hs=0 berserk=5
+REDEPLOYMENT revive at 50% HP (kills=1001 t=0s, 0 left)
+HERO 0 Malum Caedo, redeployed: hs=0 berserk=5
+HERO 0 done: level 33 kills 1024 hp 89/171 weapons 1 damage 1000001335
+walls: stage 0, 64x64 cells, repeats 1, 83 shapes in 770 places, walkable 0 flyable 0 runs
+stage 0: Imperial Bastion (timelimit=1500s clock=1 pspd=1.35 espd=1.25 gold=1.3 hp=1 zoom=1.15 camscale=1.193 destr=0)
+reset hero=Trooper Kozlowski weapon=Lasgun lv=1 player_level=1 hp=142 speed=123 magnet=30 pos=908,1050 open=1 roam=0
+hero death atlas hero=1 app0:hdeath1.lzt load=0
+map objects: 16 of 28
+8 guards at map object 13
+HERO 1 Trooper Kozlowski, level 33: reviv+2.000 hs=0 berserk=0
+Malum Caedo follows with Chainsword
+HERO 1 Trooper Kozlowski, follower: grow+0.050 hs=0 berserk=0
+boss slain (Ork Boyz) kills=1001 time=0s
+HERO 1 Trooper Kozlowski, ur-gold: pow+0.200 spd+1.000 cd-0.500 move+0.200 hp+10.000 hs=0 berserk=5
+REDEPLOYMENT revive at 50% HP (kills=1001 t=0s, 2 left)
+HERO 1 Trooper Kozlowski, redeployed: hs=0 berserk=5
+HERO 1 done: level 33 kills 1018 hp 64/142 weapons 1 damage 1000000610
+walls: stage 0, 64x64 cells, repeats 1, 83 shapes in 770 places, walkable 0 flyable 0 runs
+stage 0: Imperial Bastion (timelimit=1500s clock=1 pspd=1.35 espd=1.25 gold=1.3 hp=1 zoom=1.15 camscale=1.193 destr=0)
+reset hero=Brother Luca weapon=Boltgun lv=1 player_level=1 hp=171 speed=111 magnet=30 pos=908,1050 open=1 roam=0
+hero death atlas hero=2 app0:hdeath2.lzt load=0
+map objects: 16 of 28
+8 guards at map object 13
+Malum Caedo follows with Chainsword
+boss slain (Ork Boyz) kills=1001 time=0s
+HERO 2 Brother Luca, ur-gold: pow+0.200 spd+1.000 cd-0.500 move+0.200 hp+10.000 hs=0 berserk=5
+REDEPLOYMENT revive at 50% HP (kills=1001 t=0s, 0 left)
+HERO 2 Brother Luca, redeployed: hs=0 berserk=5
+HERO 2 done: level 33 kills 1012 hp 90/171 weapons 1 damage 1000000519
+walls: stage 0, 64x64 cells, repeats 1, 83 shapes in 770 places, walkable 0 flyable 0 runs
+stage 0: Imperial Bastion (timelimit=1500s clock=1 pspd=1.35 espd=1.25 gold=1.3 hp=1 zoom=1.15 camscale=1.193 destr=0)
+reset hero=Amalia Novena weapon=Shield of Faith lv=1 player_level=1 hp=142 speed=106 magnet=36 pos=908,1050 open=1 roam=0
+hero death atlas hero=3 app0:hdeath3.lzt load=0
+map objects: 13 of 28
+8 guards at map object 10
+HERO 3 Amalia Novena, level 13: area+0.100 hs=0 berserk=0
+HERO 3 Amalia Novena, level 33: area+0.200 hs=0 berserk=0
+Malum Caedo follows with Chainsword
+HERO 3 Amalia Novena, 45% hp: luck+0.100 hs=0 berserk=0
+HERO 3 Amalia Novena, 1000 kills: luck-0.100 hs=0 berserk=0
+boss slain (Ork Boyz) kills=1001 time=0s
+HERO 3 Amalia Novena, ur-gold: pow+0.200 spd+1.000 cd-0.500 move+0.200 hp+10.000 hs=0 berserk=5
+REDEPLOYMENT revive at 50% HP (kills=1001 t=0s, 0 left)
+HERO 3 Amalia Novena, redeployed: hs=0 berserk=5
+HERO 3 done: level 33 kills 1023 hp 76/142 weapons 1 damage 1000000835
+walls: stage 0, 64x64 cells, repeats 1, 83 shapes in 770 places, walkable 0 flyable 0 runs
+stage 0: Imperial Bastion (timelimit=1500s clock=1 pspd=1.35 espd=1.25 gold=1.3 hp=1 zoom=1.15 camscale=1.193 destr=0)
+reset hero=Aurora Veritas weapon=Flamer lv=1 player_level=1 hp=142 speed=111 magnet=30 pos=908,1050 open=1 roam=0
+hero death atlas hero=4 app0:hdeath4.lzt load=0
+map objects: 15 of 28
+8 guards at map object 12
+HERO 4 Aurora Veritas, level 13: dur+0.100 hs=0 berserk=0
+HERO 4 Aurora Veritas, level 33: dur+0.200 hs=0 berserk=0
+Malum Caedo follows with Chainsword
+boss slain (Ork Boyz) kills=1001 time=0s
+HERO 4 Aurora Veritas, ur-gold: pow+0.200 spd+1.000 cd-0.500 move+0.200 hp+10.000 hs=0 berserk=5
+REDEPLOYMENT revive at 50% HP (kills=1001 t=0s, 0 left)
+HERO 4 Aurora Veritas, redeployed: hs=0 berserk=5
+HERO 4 done: level 33 kills 1022 hp 76/142 weapons 1 damage 1000000654
+walls: stage 0, 64x64 cells, repeats 1, 83 shapes in 770 places, walkable 0 flyable 0 runs
+stage 0: Imperial Bastion (timelimit=1500s clock=1 pspd=1.35 espd=1.25 gold=1.3 hp=1 zoom=1.15 camscale=1.193 destr=0)
+reset hero=Arbites Vigilant weapon=Combat Shotgun lv=1 player_level=1 hp=142 speed=123 magnet=30 pos=908,1050 open=1 roam=0
+hero death atlas hero=5 app0:hdeath5.lzt load=0
+map objects: 15 of 28
+8 guards at map object 12
+HERO 5 Arbites Vigilant, standing or walking: hs=8 berserk=0
+HERO 5 Arbites Vigilant, level 13: hs=8 berserk=0
+HERO 5 Arbites Vigilant, level 33: hs=8 berserk=0
+Malum Caedo follows with Chainsword
+HERO 5 Arbites Vigilant, follower: hs=8 berserk=0
+HERO 5 Arbites Vigilant, 45% hp: hs=8 berserk=0
+HERO 5 Arbites Vigilant, 8% hp: hs=8 berserk=0
+HERO 5 Arbites Vigilant, 1000 kills: hs=8 berserk=0
+boss slain (Ork Boyz) kills=1001 time=0s
+HERO 5 Arbites Vigilant, boss slain: hs=8 berserk=0
+HERO 5 Arbites Vigilant, reroll: hs=8 berserk=0
+HERO 5 Arbites Vigilant, 250 coins: hs=8 berserk=0
+HERO 5 Arbites Vigilant, ur-gold: pow+0.200 spd+1.000 cd-0.500 move+0.200 hp+10.000 hs=8 berserk=5
+REDEPLOYMENT revive at 50% HP (kills=1001 t=0s, 0 left)
+HERO 5 Arbites Vigilant, redeployed: hs=8 berserk=5
+HERO 5 done: level 33 kills 1004 hp 76/142 weapons 1 damage 1000000097
+walls: stage 0, 64x64 cells, repeats 1, 83 shapes in 770 places, walkable 0 flyable 0 runs
+stage 0: Imperial Bastion (timelimit=1500s clock=1 pspd=1.35 espd=1.25 gold=1.3 hp=1 zoom=1.15 camscale=1.193 destr=0)
+reset hero=Tor Garadon weapon=Whirlwind Battery lv=1 player_level=1 hp=199 speed=100 magnet=30 pos=908,1050 open=1 roam=0
+hero death atlas hero=6 app0:hdeath6.lzt load=0
+map objects: 16 of 28
+8 guards at map object 13
+HERO 6 Tor Garadon, level 13: amt+1.000 hs=0 berserk=0
+HERO 6 Tor Garadon, level 33: amt+1.000 hs=0 berserk=0
+Malum Caedo follows with Chainsword
+boss slain (Ork Boyz) kills=1001 time=0s
+objective complete: WS_40K_DealDamage_TorGaradon
+HERO 6 Tor Garadon, ur-gold: pow+0.200 spd+1.000 cd-0.500 move+0.200 hp+10.000 hs=0 berserk=5
+REDEPLOYMENT revive at 50% HP (kills=1001 t=0s, 0 left)
+HERO 6 Tor Garadon, redeployed: hs=0 berserk=5
+HERO 6 done: level 33 kills 1030 hp 101/199 weapons 1 damage 1000001608
+walls: stage 0, 64x64 cells, repeats 1, 83 shapes in 770 places, walkable 0 flyable 0 runs
+stage 0: Imperial Bastion (timelimit=1500s clock=1 pspd=1.35 espd=1.25 gold=1.3 hp=1 zoom=1.15 camscale=1.193 destr=0)
+reset hero=Legend Of Catachan weapon=Frag Grenade lv=1 player_level=1 hp=142 speed=123 magnet=30 pos=908,1050 open=1 roam=0
+hero death atlas hero=7 app0:hdeath7.lzt load=0
+map objects: 17 of 28
+8 guards at map object 14
+Malum Caedo follows with Chainsword
+hero rule at 1000 kills
+HERO 7 Legend Of Catachan, 1000 kills: pow+0.010 dur+0.025 hs=0 berserk=0
+boss slain (Ork Boyz) kills=1001 time=0s
+HERO 7 Legend Of Catachan, ur-gold: pow+0.200 spd+1.000 cd-0.500 move+0.200 hp+10.000 hs=0 berserk=5
+REDEPLOYMENT revive at 50% HP (kills=1001 t=0s, 0 left)
+HERO 7 Legend Of Catachan, redeployed: hs=0 berserk=5
+HERO 7 done: level 33 kills 1013 hp 60/142 weapons 1 damage 1000000612
+walls: stage 0, 64x64 cells, repeats 1, 83 shapes in 770 places, walkable 0 flyable 0 runs
+stage 0: Imperial Bastion (timelimit=1500s clock=1 pspd=1.35 espd=1.25 gold=1.3 hp=1 zoom=1.15 camscale=1.193 destr=0)
+reset hero=K9 Cyber Mastiff weapon=Mechanical Bite lv=1 player_level=1 hp=142 speed=145 magnet=30 pos=908,1050 open=1 roam=0
+hero death atlas hero=8 app0:hdeath8.lzt load=0
+map objects: 14 of 28
+8 guards at map object 11
+Malum Caedo follows with Chainsword
+HERO 8 K9 Cyber Mastiff, 1000 kills: pow+0.200 move+0.200 hp+14.233 hs=4 berserk=0
+boss slain (Ork Boyz) kills=1001 time=0s
+HERO 8 K9 Cyber Mastiff, boss slain: hs=4 berserk=0
+HERO 8 K9 Cyber Mastiff, reroll: hs=4 berserk=0
+HERO 8 K9 Cyber Mastiff, 250 coins: hs=4 berserk=0
+HERO 8 K9 Cyber Mastiff, ur-gold: pow+0.200 spd+1.000 cd-0.500 move+0.200 hp+11.000 hs=4 berserk=5
+REDEPLOYMENT revive at 50% HP (kills=1001 t=0s, 0 left)
+HERO 8 K9 Cyber Mastiff, redeployed: hs=4 berserk=5
+HERO 8 done: level 33 kills 1012 hp 84/142 weapons 1 damage 1000000660
+walls: stage 0, 64x64 cells, repeats 1, 83 shapes in 770 places, walkable 0 flyable 0 runs
+stage 0: Imperial Bastion (timelimit=1500s clock=1 pspd=1.35 espd=1.25 gold=1.3 hp=1 zoom=1.15 camscale=1.193 destr=0)
+reset hero=Yarrick weapon=Power Klaw lv=1 player_level=1 hp=157 speed=111 magnet=30 pos=908,1050 open=1 roam=0
+hero death atlas hero=9 app0:hdeath9.lzt load=0
+map objects: 14 of 28
+8 guards at map object 11
+Malum Caedo follows with Chainsword
+boss slain (Ork Boyz) kills=1001 time=0s
+HERO 9 Yarrick, ur-gold: pow+0.200 spd+1.000 cd-0.500 move+0.200 hp+10.000 hs=0 berserk=5
+REDEPLOYMENT revive at 50% HP (kills=1001 t=0s, 0 left)
+HERO 9 Yarrick, redeployed: pow+0.050 reg+0.050 curse+0.050 hs=0 berserk=5
+HERO 9 done: level 33 kills 1011 hp 84/157 weapons 1 damage 1000000788
+walls: stage 0, 64x64 cells, repeats 1, 83 shapes in 770 places, walkable 0 flyable 0 runs
+stage 0: Imperial Bastion (timelimit=1500s clock=1 pspd=1.35 espd=1.25 gold=1.3 hp=1 zoom=1.15 camscale=1.193 destr=0)
+reset hero=Marneus Calgar weapon=Power Fist lv=1 player_level=1 hp=256 speed=111 magnet=30 pos=908,1050 open=1 roam=0
+hero death atlas hero=10 app0:hdeath10.lzt load=0
+map objects: 14 of 28
+8 guards at map object 11
+Malum Caedo follows with Chainsword
+boss slain (Ork Boyz) kills=1001 time=0s
+HERO 10 Marneus Calgar, ur-gold: pow+0.200 spd+1.000 cd-0.500 move+0.200 hp+10.000 hs=0 berserk=5
+REDEPLOYMENT revive at 50% HP (kills=1001 t=0s, 0 left)
+HERO 10 Marneus Calgar, redeployed: hs=0 berserk=5
+HERO 10 done: level 33 kills 1020 hp 127/256 weapons 1 damage 1000001334
+walls: stage 0, 64x64 cells, repeats 1, 83 shapes in 770 places, walkable 0 flyable 0 runs
+stage 0: Imperial Bastion (timelimit=1500s clock=1 pspd=1.35 espd=1.25 gold=1.3 hp=1 zoom=1.15 camscale=1.193 destr=0)
+reset hero=Celestine weapon=Ardent Blade lv=1 player_level=1 hp=256 speed=156 magnet=30 pos=908,1050 open=1 roam=0
+hero death atlas hero=11 app0:hdeath11.lzt load=0
+map objects: 17 of 28
+8 guards at map object 14
+HERO 11 Celestine, level 13: pow+0.120 grow+0.120 luck+0.120 hs=0 berserk=0
+HERO 11 Celestine, level 33: pow+0.200 grow+0.200 luck+0.200 hs=0 berserk=0
+Malum Caedo follows with Chainsword
+boss slain (Ork Boyz) kills=1001 time=0s
+HERO 11 Celestine, ur-gold: pow+0.200 spd+1.000 cd-0.500 move+0.200 hp+10.000 hs=0 berserk=5
+REDEPLOYMENT revive at 50% HP (kills=1001 t=0s, 1 left)
+HERO 11 Celestine, redeployed: amt-1.000 hs=0 berserk=5
+HERO 11 done: level 33 kills 1012 hp 132/256 weapons 2 damage 1000000760
+walls: stage 0, 64x64 cells, repeats 1, 83 shapes in 770 places, walkable 0 flyable 0 runs
+stage 0: Imperial Bastion (timelimit=1500s clock=1 pspd=1.35 espd=1.25 gold=1.3 hp=1 zoom=1.15 camscale=1.193 destr=0)
+reset hero=Furan weapon=Storm Bolter lv=1 player_level=1 hp=213 speed=100 magnet=30 pos=908,1050 open=1 roam=0
+hero death atlas hero=12 app0:hdeath12.lzt load=0
+map objects: 14 of 28
+8 guards at map object 11
+HERO 12 Furan, level 13: spd+0.010 hs=0 berserk=0
+HERO 12 Furan, level 33: spd+0.010 hs=0 berserk=0
+Malum Caedo follows with Chainsword
+boss slain (Ork Boyz) kills=1001 time=0s
+objective complete: WS_40K_ReachLevel_SergeantFuran
+HERO 12 Furan, ur-gold: pow+0.200 spd+1.000 cd-0.500 move+0.200 hp+10.000 hs=0 berserk=5
+REDEPLOYMENT revive at 50% HP (kills=1001 t=0s, 0 left)
+HERO 12 Furan, redeployed: hs=0 berserk=5
+LEVEL UP -> level 34, choices: Boltgun | Gauntlet | Storm Bolter | 
+choice applied: Storm Bolter (weapons=1 hp=112/213 might=1.12)
+HERO 12 done: level 34 kills 1017 hp 112/213 weapons 1 damage 1000000442
+walls: stage 0, 64x64 cells, repeats 1, 83 shapes in 770 places, walkable 0 flyable 0 runs
+stage 0: Imperial Bastion (timelimit=1500s clock=1 pspd=1.35 espd=1.25 gold=1.3 hp=1 zoom=1.15 camscale=1.193 destr=0)
+reset hero=Pask weapon=Battle Cannon lv=1 player_level=1 hp=498 speed=84 magnet=38 pos=908,1050 open=1 roam=0
+hero death atlas hero=13 app0:hdeath13.lzt load=0
+map objects: 15 of 28
+8 guards at map object 12
+Malum Caedo follows with Chainsword
+boss slain (Ork Boyz) kills=1001 time=0s
+HERO 13 Pask, ur-gold: pow+0.200 spd+1.000 cd-0.500 move+0.200 hp+10.000 hs=0 berserk=5
+REDEPLOYMENT revive at 50% HP (kills=1001 t=0s, 0 left)
+HERO 13 Pask, redeployed: hs=0 berserk=5
+HERO 13 done: level 33 kills 1008 hp 254/498 weapons 1 damage 1000000450
+walls: stage 0, 64x64 cells, repeats 1, 83 shapes in 770 places, walkable 0 flyable 0 runs
+stage 0: Imperial Bastion (timelimit=1500s clock=1 pspd=1.35 espd=1.25 gold=1.3 hp=1 zoom=1.15 camscale=1.193 destr=0)
+reset hero=Aveline Aboye weapon=Spear of the Faithful lv=1 player_level=1 hp=142 speed=111 magnet=30 pos=908,1050 open=1 roam=0
+hero death atlas hero=14 app0:hdeath14.lzt load=0
+map objects: 15 of 28
+8 guards at map object 12
+Malum Caedo follows with Chainsword
+boss slain (Ork Boyz) kills=1001 time=0s
+HERO 14 Aveline Aboye, boss slain: area+0.050 move+0.050 hs=0 berserk=0
+HERO 14 Aveline Aboye, ur-gold: pow+0.200 spd+1.000 cd-0.500 move+0.200 hp+10.000 hs=0 berserk=5
+REDEPLOYMENT revive at 50% HP (kills=1001 t=0s, 0 left)
+HERO 14 Aveline Aboye, redeployed: hs=0 berserk=5
+HERO 14 done: level 33 kills 1019 hp 76/142 weapons 1 damage 1000001537
+walls: stage 0, 64x64 cells, repeats 1, 83 shapes in 770 places, walkable 0 flyable 0 runs
+stage 0: Imperial Bastion (timelimit=1500s clock=1 pspd=1.35 espd=1.25 gold=1.3 hp=1 zoom=1.15 camscale=1.193 destr=0)
+reset hero=Chaplain Fo'Baran weapon=Crozius Arcanum lv=1 player_level=1 hp=171 speed=111 magnet=30 pos=908,1050 open=1 roam=0
+hero death atlas hero=15 app0:hdeath15.lzt load=0
+map objects: 14 of 28
+8 guards at map object 11
+Malum Caedo follows with Chainsword
+HERO 15 Chaplain Fo'Baran, follower: area+0.050 reg+0.050 hs=0 berserk=0
+boss slain (Ork Boyz) kills=1001 time=0s
+HERO 15 Chaplain Fo'Baran, ur-gold: pow+0.200 spd+1.000 cd-0.500 move+0.200 hp+10.000 hs=0 berserk=5
+REDEPLOYMENT revive at 50% HP (kills=1001 t=0s, 0 left)
+HERO 15 Chaplain Fo'Baran, redeployed: hs=0 berserk=5
+HERO 15 done: level 33 kills 1028 hp 83/171 weapons 1 damage 1000001566
+walls: stage 0, 64x64 cells, repeats 1, 83 shapes in 770 places, walkable 0 flyable 0 runs
+stage 0: Imperial Bastion (timelimit=1500s clock=1 pspd=1.35 espd=1.25 gold=1.3 hp=1 zoom=1.15 camscale=1.193 destr=0)
+reset hero=The Castellan weapon=Boltgun lv=1 player_level=1 hp=171 speed=123 magnet=30 pos=908,1050 open=1 roam=0
+hero death atlas hero=16 app0:hdeath16.lzt load=0
+map objects: 16 of 28
+8 guards at map object 13
+Malum Caedo follows with Chainsword
+HERO 16 The Castellan, follower: spd+0.100 hs=0 berserk=0
+boss slain (Ork Boyz) kills=1001 time=0s
+HERO 16 The Castellan, ur-gold: pow+0.200 spd+1.000 cd-0.500 move+0.200 hp+10.000 hs=0 berserk=5
+REDEPLOYMENT revive at 50% HP (kills=1001 t=0s, 0 left)
+HERO 16 The Castellan, redeployed: hs=0 berserk=5
+HERO 16 done: level 33 kills 1011 hp 82/171 weapons 1 damage 1000000478
+walls: stage 0, 64x64 cells, repeats 1, 83 shapes in 770 places, walkable 0 flyable 0 runs
+stage 0: Imperial Bastion (timelimit=1500s clock=1 pspd=1.35 espd=1.25 gold=1.3 hp=1 zoom=1.15 camscale=1.193 destr=0)
+reset hero=Mephiston weapon=Smite lv=1 player_level=1 hp=213 speed=111 magnet=36 pos=908,1050 open=1 roam=0
+hero death atlas hero=17 app0:hdeath17.lzt load=0
+map objects: 15 of 28
+8 guards at map object 12
+HERO 17 Mephiston, level 13: pow+0.060 cd-0.030 move+0.120 curse+0.060 hs=0 berserk=0
+HERO 17 Mephiston, level 33: pow+0.100 cd-0.050 move+0.200 curse+0.100 hs=0 berserk=0
+Malum Caedo follows with Chainsword
+hero rule at 1000 kills
+HERO 17 Mephiston, 1000 kills: pow+0.300 cd-0.100 move+1.000 curse+0.100 hs=0 berserk=0
+boss slain (Ork Boyz) kills=1001 time=0s
+HERO 17 Mephiston, ur-gold: pow+0.200 spd+1.000 cd-0.500 move+0.200 hp+10.000 hs=0 berserk=5
+REDEPLOYMENT revive at 50% HP (kills=1001 t=0s, 0 left)
+HERO 17 Mephiston, redeployed: hs=0 berserk=5
+LEVEL UP -> level 34, choices: Chaos Sigil | Gauntlet | Smite | 
+choice applied: Smite (weapons=1 hp=108/213 might=1.58)
+HERO 17 done: level 34 kills 1010 hp 108/213 weapons 1 damage 1000001503
+walls: stage 0, 64x64 cells, repeats 1, 83 shapes in 770 places, walkable 0 flyable 0 runs
+stage 0: Imperial Bastion (timelimit=1500s clock=1 pspd=1.35 espd=1.25 gold=1.3 hp=1 zoom=1.15 camscale=1.193 destr=0)
+reset hero=Demetrian Titus weapon=Chainsword lv=2 player_level=2 hp=171 speed=123 magnet=30 pos=908,1050 open=1 roam=0
+hero death atlas hero=18 app0:hdeath18.lzt load=0
+map objects: 13 of 28
+8 guards at map object 10
+HERO 18 Demetrian Titus, level 13: curse+0.050 hs=0 berserk=0
+Malum Caedo follows with Chainsword
+boss slain (Ork Boyz) kills=1001 time=0s
+HERO 18 Demetrian Titus, ur-gold: pow+0.200 spd+1.000 cd-0.500 move+0.200 hp+10.000 hs=0 berserk=5
+REDEPLOYMENT revive at 50% HP (kills=1001 t=0s, 0 left)
+HERO 18 Demetrian Titus, redeployed: hs=0 berserk=5
+HERO 18 done: level 33 kills 1019 hp 90/171 weapons 2 damage 1000000855
+walls: stage 0, 64x64 cells, repeats 1, 83 shapes in 770 places, walkable 0 flyable 0 runs
+stage 0: Imperial Bastion (timelimit=1500s clock=1 pspd=1.35 espd=1.25 gold=1.3 hp=1 zoom=1.15 camscale=1.193 destr=0)
+reset hero=Daedalosus weapon=Archeotech lv=1 player_level=1 hp=114 speed=111 magnet=33 pos=908,1050 open=1 roam=0
+hero death atlas hero=19 app0:hdeath19.lzt load=0
+map objects: 14 of 28
+8 guards at map object 11
+Malum Caedo follows with Chainsword
+boss slain (Ork Boyz) kills=1001 time=0s
+HERO 19 Daedalosus, ur-gold: pow+0.200 spd+1.000 cd-0.500 move+0.200 hp+10.000 hs=0 berserk=5
+REDEPLOYMENT revive at 50% HP (kills=1001 t=0s, 0 left)
+HERO 19 Daedalosus, redeployed: hs=0 berserk=5
+HERO 19 done: level 33 kills 1003 hp 56/114 weapons 1 damage 1000000090
+walls: stage 0, 64x64 cells, repeats 1, 83 shapes in 770 places, walkable 0 flyable 0 runs
+stage 0: Imperial Bastion (timelimit=1500s clock=1 pspd=1.35 espd=1.25 gold=1.3 hp=1 zoom=1.15 camscale=1.193 destr=0)
+arcana: XV - The Tides of the Warp
+reset hero=Manipulus weapon=Reliquary lv=1 player_level=1 hp=114 speed=78 magnet=39 pos=908,1050 open=1 roam=0
+hero death atlas hero=20 app0:hdeath20.lzt load=0
+map objects: 16 of 28
+8 guards at map object 13
+Malum Caedo follows with Chainsword
+boss slain (Ork Boyz) kills=1001 time=0s
+objective complete: WS_Shared_Evolve_AnyWeapon
+HERO 20 Manipulus, ur-gold: pow+0.200 spd+1.000 cd-0.500 move+0.200 hp+10.000 hs=0 berserk=5
+REDEPLOYMENT revive at 50% HP (kills=1001 t=0s, 0 left)
+HERO 20 Manipulus, redeployed: hs=0 berserk=5
+HERO 20 done: level 33 kills 1004 hp 30/114 weapons 1 damage 1000000180
+walls: stage 0, 64x64 cells, repeats 1, 83 shapes in 770 places, walkable 0 flyable 0 runs
+stage 0: Imperial Bastion (timelimit=1500s clock=1 pspd=1.35 espd=1.25 gold=1.3 hp=1 zoom=1.15 camscale=1.193 destr=0)
+reset hero=Morvenn Vahl weapon=Fidelis lv=1 player_level=1 hp=285 speed=123 magnet=33 pos=908,1050 open=1 roam=0
+hero death atlas hero=21 app0:hdeath21.lzt load=0
+map objects: 15 of 28
+8 guards at map object 12
+Malum Caedo follows with Chainsword
+boss slain (Ork Boyz) kills=1001 time=0s
+HERO 21 Morvenn Vahl, ur-gold: pow+0.200 spd+1.000 cd-0.500 move+0.200 hp+10.000 hs=0 berserk=5
+REDEPLOYMENT revive at 50% HP (kills=1001 t=0s, 0 left)
+HERO 21 Morvenn Vahl, redeployed: hs=0 berserk=5
+item weapon: Promethium Canister
+HERO 21 done: level 33 kills 1038 hp 177/285 weapons 1 damage 1000004048
+walls: stage 0, 64x64 cells, repeats 1, 83 shapes in 770 places, walkable 0 flyable 0 runs
+stage 0: Imperial Bastion (timelimit=1500s clock=1 pspd=1.35 espd=1.25 gold=1.3 hp=1 zoom=1.15 camscale=1.193 destr=0)
+reset hero=Gallan Vesparin weapon=Condemnor Boltgun lv=1 player_level=1 hp=0 speed=0 magnet=30 pos=908,1050 open=1 roam=0
+hero death atlas hero=43 app0:hdeath43.lzt load=0
+map objects: 12 of 28
+8 guards at map object 9
+player down in autotest -> revived at full HP (kills=0 t=0s)
+player death anim start hero=43 frames=17 fps=16
+Malum Caedo follows with Chainsword
+boss slain (Ork Boyz) kills=1001 time=0s
+HERO 43 Gallan Vesparin, ur-gold: pow+0.200 spd+1.000 cd-0.500 move+0.200 hp+10.000 hs=0 berserk=5
+REDEPLOYMENT revive at 50% HP (kills=1001 t=0s, 0 left)
+HERO 43 Gallan Vesparin, redeployed: hs=0 berserk=5
+player death anim start hero=43 frames=17 fps=16
+run end won=0 coins earned=0 purse=7341 objectives=7
+GAME OVER t=9s kills=1001 level=33 victory=0
+HERO 43 done: level 33 kills 1001 hp 0/0 weapons 1 damage 1000000000
+walls: stage 0, 64x64 cells, repeats 1, 83 shapes in 770 places, walkable 0 flyable 0 runs
+stage 0: Imperial Bastion (timelimit=1500s clock=1 pspd=1.35 espd=1.25 gold=1.3 hp=1 zoom=1.15 camscale=1.193 destr=0)
+reset hero=Katarinya Greyfax weapon=Condemnor Boltgun lv=1 player_level=1 hp=0 speed=0 magnet=30 pos=908,1050 open=1 roam=0
+hero death atlas hero=44 app0:hdeath44.lzt load=0
+map objects: 12 of 28
+8 guards at map object 9
+player down in autotest -> revived at full HP (kills=0 t=0s)
+player death anim start hero=44 frames=17 fps=16
+Malum Caedo follows with Chainsword
+boss slain (Ork Boyz) kills=1001 time=0s
+HERO 44 Katarinya Greyfax, ur-gold: pow+0.200 spd+1.000 cd-0.500 move+0.200 hp+10.000 hs=0 berserk=5
+REDEPLOYMENT revive at 50% HP (kills=1001 t=0s, 0 left)
+HERO 44 Katarinya Greyfax, redeployed: hs=0 berserk=5
+player death anim start hero=44 frames=17 fps=16
+run end won=0 coins earned=0 purse=7341 objectives=7
+GAME OVER t=9s kills=1001 level=33 victory=0
+HERO 44 done: level 33 kills 1001 hp 0/0 weapons 1 damage 1000000000
+ready state=11 xp_next=50
+GAME OVER t=9s kills=1001 level=33 victory=0
+TOUR 0 herocheck state=14
+effects of universe 1 in video memory: 8 pages moved in 44 ms, video_kb=77824 main_kb=168448
+walls: stage 6, 64x64 cells, repeats 1, 43 shapes in 371 places, walkable 0 flyable 0 runs
+map mesh: stage 6 quads=4931 chunks=4x4 231 KB
+music: track app0:music_6.wav (stage 6)
+stage 6: The Great Parch (timelimit=1500s clock=1 pspd=1.1 espd=1.1 gold=1 hp=1 zoom=1.15 camscale=1.193 destr=3)
+reset hero=Neave Blacktalon weapon=Tempest Axes lv=1 player_level=1 hp=100 speed=109 magnet=30 pos=1285,1468 open=1 roam=0
+hero death atlas hero=22 app0:hdeath22.lzt load=0
+map objects: 14 of 23
+walls: stage 6, 64x64 cells, repeats 1, 43 shapes in 371 places, walkable 0 flyable 0 runs
+stage 6: The Great Parch (timelimit=1500s clock=1 pspd=1.1 espd=1.1 gold=1 hp=1 zoom=1.15 camscale=1.193 destr=3)
+reset hero=Neave Blacktalon weapon=Tempest Axes lv=1 player_level=1 hp=142 speed=109 magnet=30 pos=1285,1468 open=1 roam=0
+hero death atlas hero=22 app0:hdeath22.lzt load=0
+map objects: 14 of 23
+arcana: VI - Glimmerlust
+ARC WS_AOS_GLIMMERLUST taken: greed+0.250 hs=0
+ARC WS_AOS_GLIMMERLUST level: hs=0
+Armand Callis follows with Brace of Pistols
+ARC WS_AOS_GLIMMERLUST follower: hs=0
+13 guards at map object 13
+ARC WS_AOS_GLIMMERLUST 10 s: hs=0
+ARC WS_AOS_GLIMMERLUST critical: hs=0
+ARC WS_AOS_GLIMMERLUST 30 s: hs=0
+ARC   level 2 kills 1128 hp 18/142 fever 0.0 damage 2353
+REDEPLOYMENT revive at 50% HP (kills=1128 t=30s, 0 left)
+ARC WS_AOS_GLIMMERLUST redeployed: hs=0
+walls: stage 6, 64x64 cells, repeats 1, 43 shapes in 371 places, walkable 0 flyable 0 runs
+stage 6: The Great Parch (timelimit=1500s clock=1 pspd=1.1 espd=1.1 gold=1 hp=1 zoom=1.15 camscale=1.193 destr=3)
+reset hero=Neave Blacktalon weapon=Tempest Axes lv=1 player_level=1 hp=142 speed=109 magnet=30 pos=1285,1468 open=1 roam=0
+hero death atlas hero=22 app0:hdeath22.lzt load=0
+map objects: 14 of 23
+arcana: X - The Anvil of Apotheosis
+ARC WS_AOS_ANVIL_OF_APOTHEOSIS taken: hs=0
+ARC WS_AOS_ANVIL_OF_APOTHEOSIS level: reviv+1.000 hs=0
+Armand Callis follows with Brace of Pistols
+ARC WS_AOS_ANVIL_OF_APOTHEOSIS follower: hs=0
+13 guards at map object 13
+ARC WS_AOS_ANVIL_OF_APOTHEOSIS 10 s: hs=0
+ARC WS_AOS_ANVIL_OF_APOTHEOSIS critical: hs=0
+ARC WS_AOS_ANVIL_OF_APOTHEOSIS 30 s: hs=0
+ARC   level 2 kills 1118 hp 21/142 fever 0.0 damage 1232
+REDEPLOYMENT revive at 50% HP (kills=1118 t=30s, 0 left)
+ARC WS_AOS_ANVIL_OF_APOTHEOSIS redeployed: pow+0.100 spd+0.100 dur+0.100 grow+0.100 arm+1.000 hs=0
+walls: stage 6, 64x64 cells, repeats 1, 43 shapes in 371 places, walkable 0 flyable 0 runs
+stage 6: The Great Parch (timelimit=1500s clock=1 pspd=1.1 espd=1.1 gold=1 hp=1 zoom=1.15 camscale=1.193 destr=3)
+reset hero=Neave Blacktalon weapon=Tempest Axes lv=1 player_level=1 hp=142 speed=109 magnet=30 pos=1285,1468 open=1 roam=0
+hero death atlas hero=22 app0:hdeath22.lzt load=0
+map objects: 14 of 23
+arcana: VIII - The Eightpoints
+ARC WS_AOS_THE_EIGHTPOINTS taken: spd-0.900 hs=0
+ARC WS_AOS_THE_EIGHTPOINTS level: pow+0.020 hp+2.847 curse+0.020 hs=0
+Armand Callis follows with Brace of Pistols
+ARC WS_AOS_THE_EIGHTPOINTS follower: hs=0
+13 guards at map object 13
+ARC WS_AOS_THE_EIGHTPOINTS 10 s: hs=0
+ARC WS_AOS_THE_EIGHTPOINTS critical: hs=0
+ARC WS_AOS_THE_EIGHTPOINTS 30 s: hs=0
+ARC   level 2 kills 1104 hp 22/145 fever 0.0 damage 275
+REDEPLOYMENT revive at 50% HP (kills=1104 t=30s, 0 left)
+ARC WS_AOS_THE_EIGHTPOINTS redeployed: hs=0
+walls: stage 6, 64x64 cells, repeats 1, 43 shapes in 371 places, walkable 0 flyable 0 runs
+stage 6: The Great Parch (timelimit=1500s clock=1 pspd=1.1 espd=1.1 gold=1 hp=1 zoom=1.15 camscale=1.193 destr=3)
+reset hero=Neave Blacktalon weapon=Tempest Axes lv=1 player_level=1 hp=142 speed=109 magnet=30 pos=1285,1468 open=1 roam=0
+hero death atlas hero=22 app0:hdeath22.lzt load=0
+map objects: 14 of 23
+arcana: XIV - The Necroquake
+ARC WS_AOS_THE_NECROQUAKE taken: hs=0
+ARC WS_AOS_THE_NECROQUAKE level: hs=0
+Armand Callis follows with Brace of Pistols
+ARC WS_AOS_THE_NECROQUAKE follower: hs=0
+13 guards at map object 13
+ARC WS_AOS_THE_NECROQUAKE 10 s: hs=0
+ARC WS_AOS_THE_NECROQUAKE critical: hs=0
+LEVEL UP -> level 3, choices: Nuln Oil | Boltstorm Pistol | D6 Dice | 
+choice applied: Nuln Oil (weapons=2 hp=21/142 might=1.12)
+ARC WS_AOS_THE_NECROQUAKE 30 s: hs=0
+ARC   level 3 kills 1126 hp 21/142 fever 0.0 damage 2090
+REDEPLOYMENT revive at 50% HP (kills=1126 t=29s, 0 left)
+ARC WS_AOS_THE_NECROQUAKE redeployed: hs=0
+walls: stage 6, 64x64 cells, repeats 1, 43 shapes in 371 places, walkable 0 flyable 0 runs
+stage 6: The Great Parch (timelimit=1500s clock=1 pspd=1.1 espd=1.1 gold=1 hp=1 zoom=1.15 camscale=1.193 destr=3)
+reset hero=Neave Blacktalon weapon=Tempest Axes lv=1 player_level=1 hp=142 speed=109 magnet=30 pos=1285,1468 open=1 roam=0
+hero death atlas hero=22 app0:hdeath22.lzt load=0
+map objects: 14 of 23
+arcana: 0 - The Realm of Ulgu
+ARC WS_AOS_THE_REALM_OF_ULGU taken: pow+0.400 dur+0.400 reroll+2.000 skip+2.000 ban+2.000 hs=0
+ARC WS_AOS_THE_REALM_OF_ULGU level: hs=0
+Armand Callis follows with Brace of Pistols
+ARC WS_AOS_THE_REALM_OF_ULGU follower: pow-0.100 dur-0.100 hs=0
+13 guards at map object 13
+ARC WS_AOS_THE_REALM_OF_ULGU 10 s: hs=0
+ARC WS_AOS_THE_REALM_OF_ULGU critical: move+1.000 hs=10
+ARC WS_AOS_THE_REALM_OF_ULGU 30 s: move-1.000 hs=0
+ARC   level 2 kills 1118 hp 12/142 fever 0.0 damage 1578
+REDEPLOYMENT revive at 50% HP (kills=1118 t=30s, 0 left)
+ARC WS_AOS_THE_REALM_OF_ULGU redeployed: hs=0
+walls: stage 6, 64x64 cells, repeats 1, 43 shapes in 371 places, walkable 0 flyable 0 runs
+stage 6: The Great Parch (timelimit=1500s clock=1 pspd=1.1 espd=1.1 gold=1 hp=1 zoom=1.15 camscale=1.193 destr=3)
+reset hero=Neave Blacktalon weapon=Tempest Axes lv=1 player_level=1 hp=142 speed=109 magnet=30 pos=1285,1468 open=1 roam=0
+hero death atlas hero=22 app0:hdeath22.lzt load=0
+map objects: 14 of 23
+arcana: XV - The Realm of Azyr
+ARC WS_AOS_THE_REALM_OF_AZYR taken: hs=0
+ARC WS_AOS_THE_REALM_OF_AZYR level: hs=0
+Armand Callis follows with Brace of Pistols
+ARC WS_AOS_THE_REALM_OF_AZYR follower: hs=0
+13 guards at map object 13
+ARC WS_AOS_THE_REALM_OF_AZYR 10 s: hs=0
+ARC WS_AOS_THE_REALM_OF_AZYR critical: hs=0
+ARC WS_AOS_THE_REALM_OF_AZYR 30 s: hs=0
+ARC   level 2 kills 1122 hp 12/142 fever 0.0 damage 2236
+REDEPLOYMENT revive at 50% HP (kills=1122 t=30s, 0 left)
+ARC WS_AOS_THE_REALM_OF_AZYR redeployed: hs=0
+walls: stage 6, 64x64 cells, repeats 1, 43 shapes in 371 places, walkable 0 flyable 0 runs
+stage 6: The Great Parch (timelimit=1500s clock=1 pspd=1.1 espd=1.1 gold=1 hp=1 zoom=1.15 camscale=1.193 destr=3)
+reset hero=Neave Blacktalon weapon=Tempest Axes lv=1 player_level=1 hp=142 speed=109 magnet=30 pos=1285,1468 open=1 roam=0
+hero death atlas hero=22 app0:hdeath22.lzt load=0
+map objects: 14 of 23
+arcana: XVI - The Realm of Ghyran
+ARC WS_AOS_THE_REALM_OF_GHYRAN taken: hs=0
+ARC WS_AOS_THE_REALM_OF_GHYRAN level: hp+5.000 reg+0.050 curse+0.050 hs=0
+Armand Callis follows with Brace of Pistols
+ARC WS_AOS_THE_REALM_OF_GHYRAN follower: hs=0
+13 guards at map object 13
+ARC WS_AOS_THE_REALM_OF_GHYRAN 10 s: hs=0
+ARC WS_AOS_THE_REALM_OF_GHYRAN critical: hs=0
+ARC WS_AOS_THE_REALM_OF_GHYRAN 30 s: hs=0
+ARC   level 2 kills 1126 hp 24/147 fever 0.0 damage 2210
+REDEPLOYMENT revive at 50% HP (kills=1126 t=30s, 0 left)
+ARC WS_AOS_THE_REALM_OF_GHYRAN redeployed: hs=0
+walls: stage 6, 64x64 cells, repeats 1, 43 shapes in 371 places, walkable 0 flyable 0 runs
+stage 6: The Great Parch (timelimit=1500s clock=1 pspd=1.1 espd=1.1 gold=1 hp=1 zoom=1.15 camscale=1.193 destr=3)
+reset hero=Neave Blacktalon weapon=Tempest Axes lv=1 player_level=1 hp=142 speed=109 magnet=30 pos=1285,1468 open=1 roam=0
+hero death atlas hero=22 app0:hdeath22.lzt load=0
+map objects: 14 of 23
+arcana: II - The Twin-Tailed Comet
+ARC WS_AOS_THE_TWIN_TAILED_COMET taken: greed+1.000 hs=0
+ARC WS_AOS_THE_TWIN_TAILED_COMET level: hs=0
+Armand Callis follows with Brace of Pistols
+ARC WS_AOS_THE_TWIN_TAILED_COMET follower: hs=0
+13 guards at map object 13
+ARC WS_AOS_THE_TWIN_TAILED_COMET 10 s: hp-14.233 curse+0.100 hs=2
+ARC WS_AOS_THE_TWIN_TAILED_COMET critical: grow+1.000 luck+0.100 hp+14.233 greed-1.000 curse-0.100 hs=1
+LEVEL UP -> level 3, choices: D6 Dice | Nuln Oil | Tempest Axes | 
+choice applied: Tempest Axes (weapons=1 hp=33/142 might=1.12)
+ARC WS_AOS_THE_TWIN_TAILED_COMET 30 s: hs=1
+ARC   level 3 kills 1130 hp 33/142 fever 0.0 damage 2486
+REDEPLOYMENT revive at 50% HP (kills=1130 t=29s, 0 left)
+ARC WS_AOS_THE_TWIN_TAILED_COMET redeployed: hs=1
+walls: stage 6, 64x64 cells, repeats 1, 43 shapes in 371 places, walkable 0 flyable 0 runs
+stage 6: The Great Parch (timelimit=1500s clock=1 pspd=1.1 espd=1.1 gold=1 hp=1 zoom=1.15 camscale=1.193 destr=3)
+reset hero=Neave Blacktalon weapon=Tempest Axes lv=1 player_level=1 hp=142 speed=109 magnet=30 pos=1285,1468 open=1 roam=0
+hero death atlas hero=22 app0:hdeath22.lzt load=0
+map objects: 14 of 23
+arcana: I - Dracothian
+ARC WS_AOS_DRACOTHIAN taken: hs=0
+ARC WS_AOS_DRACOTHIAN level: hs=0
+Armand Callis follows with Brace of Pistols
+ARC WS_AOS_DRACOTHIAN follower: hs=0
+13 guards at map object 13
+ARC WS_AOS_DRACOTHIAN 10 s: hs=0
+ARC WS_AOS_DRACOTHIAN critical: hs=0
+LEVEL UP -> level 3, choices: Tempest Axes | D6 Dice | Nuln Oil | 
+choice applied: Tempest Axes (weapons=1 hp=21/142 might=1.12)
+ARC WS_AOS_DRACOTHIAN 30 s: hs=0
+ARC   level 3 kills 1128 hp 21/142 fever 0.0 damage 2014
+REDEPLOYMENT revive at 50% HP (kills=1128 t=29s, 0 left)
+ARC WS_AOS_DRACOTHIAN redeployed: hs=0
+walls: stage 6, 64x64 cells, repeats 1, 43 shapes in 371 places, walkable 0 flyable 0 runs
+stage 6: The Great Parch (timelimit=1500s clock=1 pspd=1.1 espd=1.1 gold=1 hp=1 zoom=1.15 camscale=1.193 destr=3)
+reset hero=Neave Blacktalon weapon=Tempest Axes lv=1 player_level=1 hp=142 speed=109 magnet=30 pos=1285,1468 open=1 roam=0
+hero death atlas hero=22 app0:hdeath22.lzt load=0
+map objects: 14 of 23
+arcana: XIII - Cursed Skies
+ARC WS_AOS_CURSED_SKIES taken: move+0.010 hs=0
+ARC WS_AOS_CURSED_SKIES level: curse+0.010 hs=0
+Armand Callis follows with Brace of Pistols
+ARC WS_AOS_CURSED_SKIES follower: hs=0
+13 guards at map object 13
+ARC WS_AOS_CURSED_SKIES 10 s: hs=0
+ARC WS_AOS_CURSED_SKIES critical: hs=0
+LEVEL UP -> level 3, choices: Nuln Oil | D6 Dice | Boltstorm Pistol | 
+choice applied: Nuln Oil (weapons=2 hp=21/142 might=1.12)
+ARC WS_AOS_CURSED_SKIES 30 s: curse+0.010 hs=0
+ARC   level 3 kills 1144 hp 21/142 fever 0.0 damage 2798
+REDEPLOYMENT revive at 50% HP (kills=1144 t=29s, 0 left)
+ARC WS_AOS_CURSED_SKIES redeployed: hs=0
+milestone t=30s kills=1144 level=3 hp=71 enemies=18
+TOUR 1 arccheck state=11
+effects of universe 0 in video memory: 8 pages moved in 48 ms, video_kb=79872 main_kb=166400
+walls: stage 0, 64x64 cells, repeats 1, 83 shapes in 770 places, walkable 0 flyable 0 runs
+map mesh: stage 0 quads=7544 chunks=4x4 353 KB
+music: track app0:music_0.wav (stage 0)
+stage 0: Imperial Bastion (timelimit=1500s clock=1 pspd=1.35 espd=1.25 gold=1.3 hp=1 zoom=1.15 camscale=1.193 destr=0)
+reset hero=Malum Caedo weapon=Chainsword lv=1 player_level=1 hp=120 speed=111 magnet=30 pos=908,1050 open=1 roam=0
+hero death atlas hero=0 app0:hdeath0.lzt load=0
+map objects: 15 of 28
+gold fever 10.0s
+objective complete: WS_40K_Survive_Small
+objective complete: WS_40K_Collect_MunitorumDataslate
+gold fever over: 1300 coins x 1.500 in 10s, 620 kills
+gold fever 10.0s
+FEVER OK: 10.0 s, 1950 coins at once out of 1300 x 1.5, from 4.0 s after its end; 163 when the run ends, 0 bad
+milestone t=212s kills=768 level=9 hp=354 enemies=0
+boss Termagant (at 60s) spawned at time=212s hp=800 speed=40 chest=1
+boss Termagant (at 180s) spawned at time=212s hp=800 speed=40 chest=0
+8 guards at map object 12
+milestone t=212s kills=768 level=9 hp=354 enemies=48
+milestone t=212s kills=768 level=9 hp=354 enemies=48
+milestone t=212s kills=768 level=9 hp=354 enemies=48
+milestone t=212s kills=768 level=9 hp=354 enemies=48
+milestone t=212s kills=768 level=9 hp=354 enemies=48
+milestone t=212s kills=768 level=9 hp=354 enemies=48
+TOUR 2 fevercheck state=11
+SIMHASH 4f6f7567 rng=29aa5667 kills=768
+TEXMEM count=59 failed=0 cdram_kb=88064 main_kb=166912; with buffers: video 96256 KB now, 110592 at most, of 114688, refused 4 times; main 176360 KB at most; heap 40985 of 49152 KB
+exit clean frames=179 draw_calls=13 tris=5824 vertex_kb=4/1024

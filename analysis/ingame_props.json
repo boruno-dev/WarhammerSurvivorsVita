@@ -1,0 +1,175 @@
+{
+ "ripper": [
+  34,
+  23
+ ],
+ "ripperdeath": [
+  37,
+  28
+ ],
+ "tyrant": [
+  124,
+  112
+ ],
+ "tyrantdeath": [
+  128,
+  119
+ ],
+ "norn": [
+  184,
+  136
+ ],
+ "norndeath": [
+  186,
+  145
+ ],
+ "props": [
+  {
+   "file": "prop_Prop_Mountain_C_01.png",
+   "w": 100,
+   "h": 100,
+   "bundle": "desert"
+  },
+  {
+   "file": "prop_Prop_DeadTree_B_01.png",
+   "w": 66,
+   "h": 134,
+   "bundle": "desert"
+  },
+  {
+   "file": "prop_Prop_Mountain_B_01.png",
+   "w": 168,
+   "h": 134,
+   "bundle": "desert"
+  },
+  {
+   "file": "prop_Prop_Mountain_A_01.png",
+   "w": 202,
+   "h": 168,
+   "bundle": "desert"
+  },
+  {
+   "file": "prop_Prop_DeadTree_A_01.png",
+   "w": 100,
+   "h": 134,
+   "bundle": "desert"
+  },
+  {
+   "file": "prop_Prop_DeadTree_C_01.png",
+   "w": 66,
+   "h": 66,
+   "bundle": "desert"
+  },
+  {
+   "file": "prop_Prop_GestationSac_B_01.png",
+   "w": 96,
+   "h": 64,
+   "bundle": "tyranid"
+  },
+  {
+   "file": "prop_Prop_CapillaryTower_C_01.png",
+   "w": 64,
+   "h": 96,
+   "bundle": "tyranid"
+  },
+  {
+   "file": "prop_Prop_HiveNode_B_01.png",
+   "w": 96,
+   "h": 64,
+   "bundle": "tyranid"
+  },
+  {
+   "file": "prop_Prop_CapillaryTower_E_01.png",
+   "w": 64,
+   "h": 96,
+   "bundle": "tyranid"
+  },
+  {
+   "file": "prop_Prop_HiveNode_A_01.png",
+   "w": 96,
+   "h": 64,
+   "bundle": "tyranid"
+  },
+  {
+   "file": "prop_Prop_CapillaryTower_B_01.png",
+   "w": 64,
+   "h": 96,
+   "bundle": "tyranid"
+  },
+  {
+   "file": "prop_Prop_CapillaryTower_A_01.png",
+   "w": 96,
+   "h": 128,
+   "bundle": "tyranid"
+  },
+  {
+   "file": "prop_Prop_CapillaryTower_D_01.png",
+   "w": 96,
+   "h": 128,
+   "bundle": "tyranid"
+  },
+  {
+   "file": "prop_Prop_CapillaryTower_F_01.png",
+   "w": 64,
+   "h": 96,
+   "bundle": "tyranid"
+  },
+  {
+   "file": "prop_Prop_GestationSac_A_01.png",
+   "w": 96,
+   "h": 64,
+   "bundle": "tyranid"
+  },
+  {
+   "file": "prop_Prop_BroodNest_B_01.png",
+   "w": 128,
+   "h": 96,
+   "bundle": "tyranid"
+  },
+  {
+   "file": "prop_Prop_BroodNest_A_01.png",
+   "w": 128,
+   "h": 96,
+   "bundle": "tyranid"
+  },
+  {
+   "file": "prop_creep0.png",
+   "w": 192,
+   "h": 128,
+   "bundle": "creep"
+  },
+  {
+   "file": "prop_creep1.png",
+   "w": 192,
+   "h": 128,
+   "bundle": "creep"
+  },
+  {
+   "file": "prop_creep2.png",
+   "w": 192,
+   "h": 128,
+   "bundle": "creep"
+  }
+ ],
+ "creep": [
+  {
+   "file": "prop_creep0.png",
+   "w": 192,
+   "h": 128,
+   "bundle": "creep"
+  },
+  {
+   "file": "prop_creep1.png",
+   "w": 192,
+   "h": 128,
+   "bundle": "creep"
+  },
+  {
+   "file": "prop_creep2.png",
+   "w": 192,
+   "h": 128,
+   "bundle": "creep"
+  }
+ ],
+ "ground_tile": "TileMap_40K_Desert_1_125"
+}

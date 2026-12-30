@@ -1,0 +1,22 @@
+{
+	"m_Components": [
+		{
+			"m_Component": { "m_FileID": 0, "m_PathID": 2953 }
+		},
+		{
+			"m_Component": { "m_FileID": 0, "m_PathID": 7861 }
+		}
+	],
+	"m_CorrespondingSourceObject": { "m_FileID": 0, "m_PathID": 0 },
+	"m_HideFlags": 0,
+	"m_Icon": { "m_FileID": 0, "m_PathID": 0 },
+	"m_IsActive": true,
+	"m_Layer": 7,
+	"m_Name": "Enemy - GretchinAssistant",
+	"m_NavMeshLayer": 0,
+	"m_PrefabAsset": { "m_FileID": 0, "m_PathID": 0 },
+	"m_PrefabInstance": { "m_FileID": 0, "m_PathID": 0 },
+	"m_StaticEditorFlags": 0,
+	"m_Tag": 0,
+	"m_TagString": "Untagged"
+}

@@ -1,0 +1,55 @@
+View - ArcanaMainSelection [0,0 960x544] 
+  Background [0,0 960x544] 
+   ShadowedBackground [0,0 960x544] IMG white t0 s240.00 | COL 40K:691300 AOS:004669
+   PFX_40K [0,508 960x50] ONLY[1]
+   PFX_AOS [0,508 960x50] ONLY[2]
+  Desktop [0,2 960x540] 
+   PageContents [20,14 920x472] 
+    T-Standard Title [367,14 226x37] TXT "Emperor's Tarot" 32 al2 c0.00,1.00,0.38,1.00 | COL 0:ffffff 40K:00ff60 AOS:00a3f2
+    MainFrame [20,59 920x428] IMG Frame_Mini_Winged t1 s1.00
+     AOS BG Texture [28,65 904x418] IMG Frame_Main_BGTexture t0 s1.88 | ONLY[2]
+        Background [40,79 275x396] IMG Frame_Filled t1 s1.00
+         Mask [45,480 -10x-10] IMG UIMask t1 s0.25
+          Content [45,474 -10x18] GRID [72, 90] sp[8, 8] con1/3
+        Scrollbar Vertical [294,91 10x371] IMG Element_Scrollbar t1 s1.00
+          Handle [294,452 10x10] IMG Element_Slider t1 s1.00
+      T-Title [484,84 148x24] TXT '0 - Arcana Name' 21 al2 c0.00,1.00,0.38,1.00 | COL 0:ffffff 40K:00ff60 AOS:0050aa
+      Divider - Horizontal Short [523,115 71x6] IMG Element_Divider_HorizontalShort t0 s1.00 | COL 40K:ebefda AOS:91581f
+      Arcana Card Image [454,136 210x130] IMG Arcana_EmperorsTarot_0_Fool t0 s0.22
+      T-Statistics [345,281 427x44] TXT 'Lorem ipsum dolor sit amet, consectetur adipiscing' 13 al2 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:2a281f
+      T-Statistics (1) [525,340 68x18] TXT 'Synergies' 16 al1 c0.00,1.00,0.38,1.00 | COL 0:ffffff 40K:00ff60 AOS:0050aa
+      Synergy Image Grid [345,366 427x104] GRID [24, 24] sp[5, 2] con0/2
+       Image [358,366 24x24] IMG W_ZangromThaz t0 s1.33
+       Image (1) [387,366 24x24] IMG W_ZangromThaz t0 s1.33
+       Image (2) [416,366 24x24] IMG W_ZangromThaz t0 s1.33
+       Image (3) [445,366 24x24] IMG W_ZangromThaz t0 s1.33
+       Image (4) [474,366 24x24] IMG W_ZangromThaz t0 s1.33
+       Image (5) [503,366 24x24] IMG W_ZangromThaz t0 s1.33
+       Image (6) [532,366 24x24] IMG W_ZangromThaz t0 s1.33
+       Image (7) [561,366 24x24] IMG W_ZangromThaz t0 s1.33
+       Image (8) [590,366 24x24] IMG W_ZangromThaz t0 s1.33
+       Image (9) [619,366 24x24] IMG W_ZangromThaz t0 s1.33
+       Image (10) [648,366 24x24] IMG W_ZangromThaz t0 s1.33
+       Image (11) [677,366 24x24] IMG W_ZangromThaz t0 s1.33
+       Image (12) [706,366 24x24] IMG W_ZangromThaz t0 s1.33
+       Image (13) [735,366 24x24] IMG W_ZangromThaz t0 s1.33
+       Image (14) [358,392 24x24] IMG W_ZangromThaz t0 s1.33
+       Right Divider [803,79 3x395] IMG Element_Divider_DashedLine_Vertical t2 s1.43 c0.03,0.25,0.11,1.00 | COL 40K:08421d AOS:91581f@0.50
+       ActiveArcanasContainer [810,79 110x396] GRID [80, 114] sp[0, 10] con1/1
+   BottomBorderButtonRow [20,497 920x40] 
+    LeftButtons [20,497 426x40] 
+     Reroll [20,497 113x40] IMG Button_Dataslate_Destructive t1 s1.00 c1.00,1.00,1.00,0.50
+      B-Reroll [20,497 72x40] IMG Button_Dataslate_Destructive t1 s1.00
+       Glyph BASE [28,504 20x25] IMG Glyph_XBox_A t0 s0.16
+       Icon [52,504 32x25] COL  {hover 40K:000000 AOS:000000} | IMG Icon_Reroll t0 s0.78
+      T-Reroll Count [92,507 41x21] TXT '100' 18 al2 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:cdbd78
+     B-Skip [146,497 72x40] IMG Button_Dataslate_Destructive t1 s1.00
+      Glyph BASE [153,504 20x25] IMG Glyph_XBox_A t0 s0.16
+      Icon [178,504 32x25] IMG Icon_Skip t0 s0.78 | COL  {hover 40K:000000 AOS:000000}
+    RightButtons [459,502 481x30] 
+     B-Armory [687,502 140x30] IMG Button_Dataslate_Default t1 s1.00
+      Glyph BASE [717,507 20x20] IMG Glyph_XBox_A t0 s0.16
+      Text [745,510 53x15] TXT 'Armoury' 16 al2 c1.00,1.00,1.00,1.00 | COL  {hover 40K:000000}
+     B-Get [840,502 100x30] IMG Button_Dataslate_Default t1 s1.00
+      Glyph BASE [865,507 20x20] IMG Glyph_XBox_A t0 s0.16
+      Text [892,510 23x15] TXT 'Get' 16 al2 c1.00,1.00,1.00,1.00 | COL  {hover 40K:000000}

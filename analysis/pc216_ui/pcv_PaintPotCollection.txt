@@ -1,0 +1,67 @@
+View - Paint Pot Collectio [0,0 960x544] 
+  SiloBackground [0,0 960x544] 
+   ExtendBeyondSafeArea [0,0 960x544] 
+    40k [0,0 960x544] IMG Frame_Main_BG t1 s1.00 c0.06,0.07,0.06,1.00 | ONLY[1]
+      Scanlines [0,0 960x544] IMG Frame_Main_Scanlines t2 s1.00
+      Cracks [-9,-11 480x272] IMG Frame_Main_Cracks t0 s1.40
+    AoS [0,0 960x544] ONLY[2] | IMG - t1 c0.10,0.10,0.12,1.00
+    Skulls Background [0,0 960x544] IMG Tile_Skulls t2 s1.00 c0.42,0.42,0.42,1.00
+  Desktop [0,0 960x544] 
+   PageContents [20,68 920x426] 
+       T-Collected Label [20,73 99x24] TXT 'Collected:' 21 al1 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:2a281f
+       T-Collected Value [129,73 99x24] TXT '100 of 240' 21 al1 c1.00,0.87,0.00,1.00 | COL 0:ffffff 40K:fedd00 AOS:9a7600
+       Background [20,103 533x391] IMG Frame_Filled t1 s1.00
+        Mask [25,499 -10x-10] IMG UIMask t1 s0.25
+         Content [25,494 -10x268] GRID [118, 118] sp[8, 8] con0/4
+          PaintPotCollectionGridItem [32,506 118x118] IMG Frame_Mini_Default t1 s1.00
+           T-Statistics [45,515 93x28] TXT 'Paint Colour Name' 16~9 al2 c0.00,1.00,0.38,1.00 | COL 0:ffffff 40K:00ff60 AOS:f4cd68
+           Icon Border [58,547 68x68] IMG Frame_Mini_Default t1 s1.00
+            Icon Underlay [68,557 48x48] IMG Relic_PaintPot_Internal t0 s2.97
+            Icon [68,557 48x48] IMG Relic_PaintPot_External t0 s2.97
+            LockIcon [73,562 38x38] IMG Element_Lock t0 s2.34
+          PaintPotCollectionGridItem [32,632 118x118] IMG Frame_Mini_Default t1 s1.00
+           T-Statistics [45,640 93x28] TXT 'Paint Colour Name' 16~9 al2 c0.00,1.00,0.38,1.00 | COL 0:ffffff 40K:00ff60 AOS:f4cd68
+           Icon Border [58,672 68x68] IMG Frame_Mini_Default t1 s1.00
+            Icon Underlay [68,682 48x48] IMG Relic_PaintPot_Internal t0 s2.97
+            Icon [68,682 48x48] IMG Relic_PaintPot_External t0 s2.97
+            LockIcon [73,687 38x38] IMG Element_Lock t0 s2.34
+          PaintPotCollectionGridItem [32,756 118x118] IMG Frame_Mini_Default t1 s1.00
+           T-Statistics [45,765 93x28] TXT 'Paint Colour Name' 16~9 al2 c0.00,1.00,0.38,1.00 | COL 0:ffffff 40K:00ff60 AOS:f4cd68
+           Icon Border [58,797 68x68] IMG Frame_Mini_Default t1 s1.00
+            Icon Underlay [68,807 48x48] IMG Relic_PaintPot_Internal t0 s2.97
+            Icon [68,807 48x48] IMG Relic_PaintPot_External t0 s2.97
+            LockIcon [73,812 38x38] IMG Element_Lock t0 s2.34
+          PaintPotCollectionGridItem [32,882 118x118] IMG Frame_Mini_Default t1 s1.00
+           T-Statistics [45,890 93x28] TXT 'Paint Colour Name' 16~9 al2 c0.00,1.00,0.38,1.00 | COL 0:ffffff 40K:00ff60 AOS:f4cd68
+           Icon Border [58,922 68x68] IMG Frame_Mini_Default t1 s1.00
+            Icon Underlay [68,932 48x48] IMG Relic_PaintPot_Internal t0 s2.97
+            Icon [68,932 48x48] IMG Relic_PaintPot_External t0 s2.97
+            LockIcon [73,937 38x38] IMG Element_Lock t0 s2.34
+          PaintPotCollectionGridItem [32,1006 118x118] IMG Frame_Mini_Default t1 s1.00
+           T-Statistics [45,1015 93x28] TXT 'Paint Colour Name' 16~9 al2 c0.00,1.00,0.38,1.00 | COL 0:ffffff 40K:00ff60 AOS:f4cd68
+           Icon Border [58,1047 68x68] IMG Frame_Mini_Default t1 s1.00
+            Icon Underlay [68,1057 48x48] IMG Relic_PaintPot_Internal t0 s2.97
+            Icon [68,1057 48x48] IMG Relic_PaintPot_External t0 s2.97
+            LockIcon [73,1062 38x38] IMG Element_Lock t0 s2.34
+          PaintPotCollectionGridItem [32,1132 118x118] IMG Frame_Mini_Default t1 s1.00
+           T-Statistics [45,1140 93x28] TXT 'Paint Colour Name' 16~9 al2 c0.00,1.00,0.38,1.00 | COL 0:ffffff 40K:00ff60 AOS:f4cd68
+           Icon Border [58,1172 68x68] IMG Frame_Mini_Default t1 s1.00
+            Icon Underlay [68,1182 48x48] IMG Relic_PaintPot_Internal t0 s2.97
+            Icon [68,1182 48x48] IMG Relic_PaintPot_External t0 s2.97
+            LockIcon [73,1187 38x38] IMG Element_Lock t0 s2.34
+       Scrollbar Vertical [532,116 10x366] IMG Element_Scrollbar t1 s1.00
+         Handle [532,472 10x10] IMG Element_Slider t1 s1.00
+        Decal [553,28 400x292] COL 40K:ffffff@0.04 AOS:543a21@0.15 | IMG Element_Decal_1 t0 s1.44 c1.00,1.00,1.00,0.05
+        Icon Frame [698,128 110x110] IMG Frame_Mini_Default t1 s1.00
+         IconUnderlay [705,136 95x95] IMG Relic_PaintPot_Internal t0 s5.94
+         Icon [705,136 95x95] IMG Relic_PaintPot_External t0 s5.94
+         LockIcon [715,146 75x75] IMG Element_Lock t0 s4.69
+        T-Paint Name [578,256 350x21] TXT 'Paint Pot Colour Name' 18 al1 c0.00,1.00,0.38,1.00 | COL 0:ffffff 40K:00fe60 AOS:2a281f
+       Divider - Basic [578,281 350x3] IMG Element_Divider_DashedLine_Horizontal t2 s1.43 c0.03,0.25,0.11,1.00 | COL 40K:08421d AOS:91581f@0.50
+        T-Description [578,292 350x53] TXT 'Lorem ipsum dolor sit amet, consectetur adipiscing' 13 al1 c1.00,1.00,1.00,1.00 | COL 0:ffffff 40K:ffffff AOS:2a281f
+   BottomBorderButtonRow [20,504 920x40] 
+    LeftButtons [20,512 498x30] 
+     B-Back [20,512 88x30] IMG Button_Dataslate_Destructive t1 s1.00
+      Glyph BASE [35,516 20x20] IMG Glyph_XBox_A t0 s0.16
+      Text [62,519 30x15] TXT 'Back' 16 al2 c1.00,1.00,1.00,1.00 | COL  {hover AOS:000000@0.00 40K:000000@0.00}
+    RightButtons [530,526 410x0] 

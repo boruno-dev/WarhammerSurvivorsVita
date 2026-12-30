@@ -1,0 +1,38 @@
+  Desktop [0,0 960x544] 
+   Background Container [0,0 960x544] 
+     Background [-180,-25 1320x594] IMG 40K_MMU_MobileLandscape_BG_0 t0 s2.20
+     CharacterBG [-180,-25 1320x594] IMG 40K_MMU_MobileLandscape_Char_0 t0 s2.20
+   PageContents [20,68 920x426] 
+    LayoutFitter [20,68 920x426] 
+        Seal 1 [-8,99 51x80] IMG Decal_Frame_HangingChainL t0 s1.03
+        Seal 2 [249,99 47x67] IMG Decal_Frame_HangingChainR t0 s0.74
+       Button Group - Start [20,92 250x81] IMG Frame_Start_Bottom t1 s1.00
+        B-Start [32,105 225x56] IMG Button_Start_Default t1 s1.00
+         Text [119,130 53x18] TXT 'COMEÇAR' 16 al2 c1.00,1.00,1.00,1.00 | COL  {hover 40K:000000}
+         Header [20,72 250x28] IMG Frame_Start t1 s1.00
+          Banner [20,60 250x42] IMG Frame_Start_Skull t0 s0.55
+          Seal 1 [7,87 27x83] s1.98 IMG Decal_Seal4_1 t0 s0.56
+          Seal 2 [257,87 24x60] s2.11 IMG Decal_Seal1_1 t0 s0.50
+       Button Group - Left Group [20,186 250x290] IMG Frame_Mini_Winged t1 s1.00
+        B-Power Ups [40,206 210x30] IMG Button_Dataslate_Default t1 s1.00
+         Icon [50,213 16x16] COL  {hover 40K:000000} | IMG Icon_Powerups t0 s0.50
+         Text [111,213 68x15] TXT 'Melhorias' 16 al2 c1.00,1.00,1.00,1.00 | COL  {hover 40K:000000}
+        B-Unlocks [40,243 210x30] IMG Button_Dataslate_Default t1 s1.00
+         Icon [50,250 16x16] IMG Icon_Unlocks t0 s0.50 | COL  {hover 40K:000000}
+         Text [111,251 68x15] TXT 'Objetivos' 16 al2 c1.00,1.00,1.00,1.00 | COL  {hover 40K:000000}
+        B-Bestiary [40,281 210x30] IMG Button_Dataslate_Default t1 s1.00
+         Icon [50,288 16x16] IMG Icon_Bestiary t0 s0.50 | COL  {hover 40K:000000}
+         Text [111,288 68x15] TXT 'Bestiário' 16 al2 c1.00,1.00,1.00,1.00 | COL  {hover 40K:000000}
+        B-Collection [40,318 210x30] IMG Button_Dataslate_Default t1 s1.00
+         Icon [50,325 16x16] IMG Icon_Collection t0 s0.50 | COL  {hover 40K:000000}
+         Text [96,326 98x15] TXT 'Caixa de bits' 16 al2 c1.00,1.00,1.00,1.00 | COL  {hover 40K:000000}
+        B-Paint Pot Collection [40,356 210x30] IMG Button_Dataslate_Default t1 s1.00
+         Icon [50,363 16x16] IMG Icon_PaintPots t0 s0.50 | COL  {hover 40K:000000}
+         Text [92,363 105x15] TXT 'Potes de Tinta' 16 al2 c1.00,1.00,1.00,1.00 | COL  {hover 40K:000000}
+        B-Secrets [40,393 210x30] IMG Button_Dataslate_Default t1 s1.00
+         Icon [50,400 16x16] COL  {hover 40K:000000} | IMG Icon_SecretsMenu t0 s0.50
+         Text [115,401 60x15] TXT 'Segredos' 16 al2 c1.00,1.00,1.00,1.00 | COL  {hover 40K:000000}
+        B-Credits [40,431 210x30] IMG Button_Dataslate_Default t1 s1.00
+         Icon [50,438 16x16] IMG Icon_Credits t0 s0.50 | COL  {hover 40K:000000}
+         Text [115,438 60x15] TXT 'Créditos' 16 al2 c1.00,1.00,1.00,1.00 | COL  {hover 40K:000000}
+   BottomBorderButtonRow [20,504 920x40] 

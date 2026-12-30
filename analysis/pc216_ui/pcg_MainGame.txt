@@ -1,0 +1,69 @@
+ Level Frame [0,0 960x46] 
+  LevelFrameBackground [0,0 960x31] IMG HUD_TopFrame_Slimline t1 s1.00
+  LevelBar [38,9 884x14] IMG Element_LevelUpBar_Empty t1 s0.62
+   LevelBarMask [38,9 884x14] IMG Element_LevelUpBar_Empty t3 s55.25
+    ProgressFill [39,10 882x12] IMG HUD_LevelProgressBar t1 s1.00
+    ProgressGlow [380,10 100x12] IMG HUD_LevelProgressBar_Glow t0 s1.56
+  LevelShadow [457,8 45x19] 
+   Shadow [432,3 95x27] IMG BG_Splash_Mobile_TextShadow_0 t0 s0.09 c1.00,1.00,1.00,0.44
+   T-Level Text [457,8 45x18] TXT 'Lvl 16' 16 al2 c1.00,1.00,1.00,1.00
+ CheatsPanel [8,93 106x421] IMG Frame_Content_OpaqueDark t1 s1.00
+  Text (TMP) [12,98 96x13] TXT 'Cheats' 9~6 al2 c1.00,1.00,1.00,1.00
+  ForceTreasure [12,113 96x20] IMG Button_Dataslate_Default t1 s1.00
+   Text (TMP) [12,113 96x20] TXT 'Force Treasure 1' 6~6 al2 c1.00,1.00,1.00,1.00
+  ForceTreasure (1) [12,135 96x20] IMG Button_Dataslate_Default t1 s1.00
+   Text (TMP) [12,135 96x20] TXT 'Force Treasure 2' 6~6 al2 c1.00,1.00,1.00,1.00
+  ForceTreasure (2) [12,158 96x20] IMG Button_Dataslate_Default t1 s1.00
+   Text (TMP) [12,158 96x20] TXT 'Force Treasure 3' 6~6 al2 c1.00,1.00,1.00,1.00
+  Force Level Up [12,180 96x20] IMG Button_Dataslate_Default t1 s1.00
+   Text (TMP) [12,180 96x20] TXT 'Force Level Up' 6~6 al2 c1.00,1.00,1.00,1.00
+  Pause [12,203 96x20] IMG Button_Dataslate_Default t1 s1.00
+   Text (TMP) [12,203 96x20] TXT 'Pause\n' 6~6 al2 c1.00,1.00,1.00,1.00
+  PlayerDiedSignal [12,225 96x20] IMG Button_Dataslate_Default t1 s1.00
+   Text (TMP) [12,225 96x20] TXT 'Kill Player' 6~6 al2 c1.00,1.00,1.00,1.00
+  AddExperienceSignal [12,248 96x20] IMG Button_Dataslate_Default t1 s1.00
+   Text (TMP) [12,248 96x20] TXT 'Add Experience' 6~6 al2 c1.00,1.00,1.00,1.00
+  Find item [12,270 96x20] IMG Button_Dataslate_Default t1 s1.00
+   Text (TMP) [12,270 96x20] TXT 'Find Item' 6~6 al2 c1.00,1.00,1.00,1.00
+  Next Minute [12,293 96x20] IMG Button_Dataslate_Default t1 s1.00
+   Text (TMP) [12,293 96x20] TXT 'Next Minute\n' 6~6 al2 c1.00,1.00,1.00,1.00
+  Toggle Invulnerable [12,315 96x20] IMG Button_Dataslate_Default t1 s1.00
+   Text (TMP) [12,315 96x20] TXT 'Toggle Invulnerable' 6~6 al2 c1.00,1.00,1.00,1.00
+  Spawn All Enemies [12,338 96x20] IMG Button_Dataslate_Default t1 s1.00
+   Text (TMP) [12,338 96x20] TXT 'Spawn All Enemies\n' 6~6 al2 c1.00,1.00,1.00,1.00
+  Give All Weapons [12,360 96x20] IMG Button_Dataslate_Default t1 s1.00
+   Text (TMP) [12,360 96x20] TXT 'Give All Weapons\n\n' 6~6 al2 c1.00,1.00,1.00,1.00
+  SpawnedEnemyCount [12,383 100x19] TXT 'SpawnedEnemies: 1000' 6 al1 c1.00,1.00,1.00,1.00
+  TemporaryEnemyCount [12,404 100x19] TXT 'TemporaryEnemies: 1000' 6 al1 c1.00,1.00,1.00,1.00
+  PermanentEnemyCount [12,425 100x19] TXT 'PermanentEnemies: 1000' 6 al1 c1.00,1.00,1.00,1.00
+  SliderLabel [12,447 100x19] TXT 'Performance Wrecker:' 6 al1 c1.00,1.00,1.00,1.00
+  Slider [12,468 96x10] 
+   Background [12,471 96x5] IMG Background t1 s0.25
+   Fill Area [15,471 86x5] 
+    Fill [12,476 5x0] IMG UISprite t1 s0.25
+    Handle [12,478 10x0] IMG Knob t0 s0.25
+  Time [12,481 96x13] TXT 'Time:' 9~6 al1 c1.00,1.00,1.00,1.00
+  AutomationCancel [12,496 96x15] IMG Button_Dataslate_Default t1 s1.00
+   Text (TMP) [12,496 96x15] TXT 'Cancel Automation' 6~6 al2 c1.00,1.00,1.00,1.00
+ T-Game Time Text [399,35 163x30] TXT '00:00' 29 al2 c1.00,1.00,1.00,1.00
+ WSStageNameFader [96,136 768x109] 
+  GameObject [325,136 310x109] IMG Element_Banner_Large t1 s1.00 c0.00,0.00,0.00,0.29
+   T-Stage Name [362,154 235x57] TXT 'STAGE NAME' 50 al2 c1.00,1.00,1.00,1.00
+   T-Stage Name (1) [480,211 0x22] TXT '' 19 al2 c1.00,1.00,1.00,1.00
+ StageStatCounts [-0,36 960x23] 
+  Spacer [-0,36 779x0] 
+  KillCount [786,36 82x23] 
+   Image [791,42 13x13] IMG Element_KillsSkull t0 s0.81
+   T-Kill Count Value [812,38 56x21] TXT '999999' 20 al1 c1.00,1.00,1.00,1.00
+  CoinCount [876,36 77x23] 
+   Image [876,42 13x13] IMG Pickup_Currency_Medium t0 s0.81
+   T-Coin Count Value [896,38 56x21] TXT '999999' 20 al1 c1.00,1.00,1.00,1.00
+ EquipmentPanelContainer [12,67 0x-25] 
+ PauseButtonGroup [894,66 66x98] 
+  PauseButtonContainer [898,96 62x62] IMG HUD_PauseFrame t1 s1.00
+   HUD Pause Button [904,104 50x48] IMG Button_Default t1 s1.00
+    Icon [919,112 20x29] IMG Icon_Pause t0 s1.00
+ WSMalevolentMoonUI [0,446 1920x65] 
+ WSGrimDarknessUI [0,0 960x544] 
+ WSWaaaghUI [0,0 960x544] 
+ BossUI [0,0 960x544] 

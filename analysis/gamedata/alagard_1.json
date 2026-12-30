@@ -1,0 +1,1565 @@
+{
+ "m_CorrespondingSourceObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_EditorClassIdentifier": "",
+ "m_EditorHideFlags": 0,
+ "m_Enabled": 1,
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_HideFlags": 0,
+ "m_Name": "Alagard SDF Default Scale - Bitmap",
+ "m_PrefabAsset": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_PrefabInstance": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Script": {
+  "m_FileID": 1,
+  "m_PathID": -3075889661304172018
+ },
+ "m_Structure": {
+  "m_Version": "1.1.0",
+  "m_FaceInfo": {
+   "m_FaceIndex": 0,
+   "m_FamilyName": "Alagard",
+   "m_StyleName": "Medium",
+   "m_PointSize": 199,
+   "m_Scale": 1,
+   "m_UnitsPerEM": 1024,
+   "m_LineHeight": 204.4414,
+   "m_AscentLine": 149.25,
+   "m_CapLine": 137,
+   "m_MeanLine": 100,
+   "m_Baseline": 0,
+   "m_DescentLine": -37.3125,
+   "m_SuperscriptOffset": 149.25,
+   "m_SuperscriptSize": 0.5,
+   "m_SubscriptOffset": -37.3125,
+   "m_SubscriptSize": 0.5,
+   "m_UnderlineOffset": -29.539062,
+   "m_UnderlineThickness": 9.911133,
+   "m_StrikethroughOffset": 40,
+   "m_StrikethroughThickness": 9.911133,
+   "m_TabWidth": 62
+  },
+  "m_Material": {
+   "m_FileID": 0,
+   "m_PathID": -8553401406350106383
+  },
+  "m_SourceFontFileGUID": "4882d72479c840946b6f6816e7743c78",
+  "m_CreationSettings": {
+   "sourceFontFileName": "",
+   "sourceFontFileGUID": "0bdded300329ae94f92f149c5f447f47",
+   "faceIndex": 0,
+   "pointSizeSamplingMode": 0,
+   "pointSize": 199,
+   "padding": 19,
+   "paddingMode": 1,
+   "packingMode": 0,
+   "atlasWidth": 2048,
+   "atlasHeight": 2048,
+   "characterSetSelectionMode": 6,
+   "characterSequence": "20-7E,A0-A7,A9-B0,B3-D1,D3,D5-DD,DF-E4,E7-EE,F1-F6,F9-FA,FC,105,107,119,11F,130-131,142,144,152-153,15B,15E-15F,17A,17C,287,28E,3DE,3E2,407,410-428,42B-42D,42F-44F,58D,1D09,1E9E,2013-2014,2018-2019,201C-201D,2022,2026,2122,2229,25A1,25AA,2665,266B",
+   "referencedFontAssetGUID": "b6a928c236e373f4e89e554e49733207",
+   "referencedTextAssetGUID": "",
+   "fontStyle": 0,
+   "fontStyleModifier": 0,
+   "renderMode": 4122,
+   "includeFontFeatures": 0
+  },
+  "m_SourceFontFile": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "m_SourceFontFilePath": "",
+  "m_AtlasPopulationMode": 0,
+  "InternalDynamicOS": 0,
+  "m_GlyphTable": [
+   {
+    "m_Index": 3,
+    "m_Metrics": {
+     "m_Width": 0,
+     "m_Height": 0,
+     "m_HorizontalBearingX": 0,
+     "m_HorizontalBearingY": 0,
+     "m_HorizontalAdvance": 62
+    },
+    "m_GlyphRect": {
+     "m_X": 206,
+     "m_Y": 194,
+     "m_Width": 1,
+     "m_Height": 1
+    },
+    "m_Scale": 1,
+    "m_AtlasIndex": 0,
+    "m_ClassDefinitionType": 0
+   },
+   {
+    "m_Index": 4,
+    "m_Metrics": {
+     "m_Width": 50,
+     "m_Height": 137,
+     "m_HorizontalBearingX": 0,
+     "m_HorizontalBearingY": 137,
+     "m_HorizontalAdvance": 62
+    },
+    "m_GlyphRect": {
+     "m_X": 992,
+     "m_Y": 1886,
+     "m_Width": 50,
+     "m_Height": 137
+    },
+    "m_Scale": 1,
+    "m_AtlasIndex": 0,
+    "m_ClassDefinitionType": 0
+   },
+   {
+    "m_Index": 5,
+    "m_Metrics": {
+     "m_Width": 88,
+     "m_Height": 63,
+     "m_HorizontalBearingX": 0,
+     "m_HorizontalBearingY": 137,
+     "m_HorizontalAdvance": 100
+    },
+    "m_GlyphRect": {
+     "m_X": 709,
+     "m_Y": 1477,
+     "m_Width": 87,
+     "m_Height": 62
+    },
+    "m_Scale": 1,
+    "m_AtlasIndex": 0,
+    "m_ClassDefinitionType": 0
+   },
+   {
+    "m_Index": 6,
+    "m_Metrics": {
+     "m_Width": 125,
+     "m_Height": 125,
+     "m_HorizontalBearingX": 0,
+     "m_HorizontalBearingY": 125,
+     "m_HorizontalAdvance": 137
+    },
+    "m_GlyphRect": {
+     "m_X": 1659,
+     "m_Y": 19,
+     "m_Width": 124,
+     "m_Height": 124
+    },
+    "m_Scale": 1,
+    "m_AtlasIndex": 0,
+    "m_ClassDefinitionType": 0
+   },
+   {
+    "m_Index": 7,
+    "m_Metrics": {
+     "m_Width": 100,
+     "m_Height": 175,
+     "m_HorizontalBearingX": 0,
+     "m_HorizontalBearingY": 150,
+     "m_HorizontalAdvance": 112
+    },
+    "m_GlyphRect": {
+     "m_X": 19,
+     "m_Y": 1104,
+     "m_Width": 100,
+     "m_Height": 174
+    },
+    "m_Scale": 1,
+    "m_AtlasIndex": 0,
+    "m_ClassDefinitionType": 0
+   },
+   {
+    "m_Index": 8,
+    "m_Metrics": {
+     "m_Width": 150,
+     "m_Height": 150,
+     "m_HorizontalBearingX": 0,
+     "m_HorizontalBearingY": 137,
+     "m_HorizontalAdvance": 162
+    },
+    "m_GlyphRect": {
+     "m_X": 662,
+     "m_Y": 19,
+     "m_Width": 149,
+     "m_Height": 149
+    },
+    "m_Scale": 1,
+    "m_AtlasIndex": 0,
+    "m_ClassDefinitionType": 0
+   },
+   {
+    "m_Index": 9,
+    "m_Metrics": {
+     "m_Width": 137,
+     "m_Height": 137,
+     "m_HorizontalBearingX": 0,
+     "m_HorizontalBearingY": 137,
+     "m_HorizontalAdvance": 149
+    },
+    "m_GlyphRect": {
+     "m_X": 206,
+     "m_Y": 358,
+     "m_Width": 137,
+     "m_Height": 137
+    },
+    "m_Scale": 1,
+    "m_AtlasIndex": 0,
+    "m_ClassDefinitionType": 0
+   },
+   {
+    "m_Index": 10,
+    "m_Metrics": {
+     "m_Width": 38,
+     "m_Height": 63,
+     "m_HorizontalBearingX": 0,
+     "m_HorizontalBearingY": 137,
+     "m_HorizontalAdvance": 50
+    },
+    "m_GlyphRect": {
+     "m_X": 1470,
+     "m_Y": 719,
+     "m_Width": 37,
+     "m_Height": 62
+    },
+    "m_Scale": 1,
+    "m_AtlasIndex": 0,
+    "m_ClassDefinitionType": 0
+   },
+   {
+    "m_Index": 11,
+    "m_Metrics": {
+     "m_Width": 75,
+     "m_Height": 175,
+     "m_HorizontalBearingX": 0,
+     "m_HorizontalBearingY": 137,
+     "m_HorizontalAdvance": 87
+    },
+    "m_GlyphRect": {
+     "m_X": 1953,
+     "m_Y": 444,
+     "m_Width": 75,
+     "m_Height": 174
+    },
+    "m_Scale": 1,
+    "m_AtlasIndex": 0,
+    "m_ClassDefinitionType": 0
+   },
+   {
+    "m_Index": 12,
+    "m_Metrics": {
+     "m_Width": 76,
+     "m_Height": 175,
+     "m_HorizontalBearingX": 12,
+     "m_HorizontalBearingY": 137,
+     "m_HorizontalAdvance": 100
+    },
+    "m_GlyphRect": {
+     "m_X": 331,
+     "m_Y": 957,
+     "m_Width": 75,
+     "m_Height": 174
+    },
+    "m_Scale": 1,
+    "m_AtlasIndex": 0,
+    "m_ClassDefinitionType": 0
+   },
+   {
+    "m_Index": 13,
+    "m_Metrics": {
+     "m_Width": 75,
+     "m_Height": 75,
+     "m_HorizontalBearingX": 0,
+     "m_HorizontalBearingY": 137,
+     "m_HorizontalAdvance": 87
+    },
+    "m_GlyphRect": {
+     "m_X": 295,
+     "m_Y": 1740,
+     "m_Width": 75,
+     "m_Height": 75
+    },
+    "m_Scale": 1,
+    "m_AtlasIndex": 0,
+    "m_ClassDefinitionType": 0
+   },
+   {
+    "m_Index": 14,
+    "m_Metrics": {
+     "m_Width": 125,
+     "m_Height": 125,
+     "m_HorizontalBearingX": 0,
+     "m_HorizontalBearingY": 125,
+     "m_HorizontalAdvance": 137
+    },
+    "m_GlyphRect": {
+     "m_X": 1821,
+     "m_Y": 19,
+     "m_Width": 124,
+     "m_Height": 124
+    },
+    "m_Scale": 1,
+    "m_AtlasIndex": 0,
+    "m_ClassDefinitionType": 0
+   },
+   {
+    "m_Index": 15,
+    "m_Metrics": {
+     "m_Width": 38,
+     "m_Height": 63,
+     "m_HorizontalBearingX": 0,
+     "m_HorizontalBearingY": 25,
+     "m_HorizontalAdvance": 50
+    },
+    "m_GlyphRect": {
+     "m_X": 1470,
+     "m_Y": 819,
+     "m_Width": 37,
+     "m_Height": 62
+    },
+    "m_Scale": 1,
+    "m_AtlasIndex": 0,
+    "m_ClassDefinitionType": 0
+   },
+   {
+    "m_Index": 16,
+    "m_Metrics": {
+     "m_Width": 75,
+     "m_Height": 13,
+     "m_HorizontalBearingX": 0,
+     "m_HorizontalBearingY": 50,
+     "m_HorizontalAdvance": 87
+    },
+    "m_GlyphRect": {
+     "m_X": 711,
+     "m_Y": 1998,
+     "m_Width": 75,
+     "m_Height": 13
+    },
+    "m_Scale": 1,
+    "m_AtlasIndex": 0,
+    "m_ClassDefinitionType": 0
+   },
+   {
+    "m_Index": 17,
+    "m_Metrics": {
+     "m_Width": 26,
+     "m_Height": 25,
+     "m_HorizontalBearingX": 12,
+     "m_HorizontalBearingY": 25,
+     "m_HorizontalAdvance": 50
+    },
+    "m_GlyphRect": {
+     "m_X": 2003,
+     "m_Y": 956,
+     "m_Width": 25,
+     "m_Height": 25
+    },
+    "m_Scale": 1,
+    "m_AtlasIndex": 0,
+    "m_ClassDefinitionType": 0
+   },
+   {
+    "m_Index": 18,
+    "m_Metrics": {
+     "m_Width": 125,
+     "m_Height": 125,
+     "m_HorizontalBearingX": 12,
+     "m_HorizontalBearingY": 125,
+     "m_HorizontalAdvance": 149
+    },
+    "m_GlyphRect": {
+     "m_X": 19,
+     "m_Y": 568,
+     "m_Width": 125,
+     "m_Height": 124
+    },
+    "m_Scale": 1,
+    "m_AtlasIndex": 0,
+    "m_ClassDefinitionType": 0
+   },
+   {
+    "m_Index": 19,
+    "m_Metrics": {
+     "m_Width": 88,
+     "m_Height": 137,
+     "m_HorizontalBearingX": 0,
+     "m_HorizontalBearingY": 137,
+     "m_HorizontalAdvance": 100
+    },
+    "m_GlyphRect": {
+     "m_X": 1536,
+     "m_Y": 1041,
+     "m_Width": 87,
+     "m_Height": 137
+    },
+    "m_Scale": 1,
+    "m_AtlasIndex": 0,
+    "m_ClassDefinitionType": 0
+   },
+   {
+    "m_Index": 20,
+    "m_Metrics": {
+     "m_Width": 50,
+     "m_Height": 137,
+     "m_HorizontalBearingX": 0,
+     "m_HorizontalBearingY": 137,
+     "m_HorizontalAdvance": 62
+    },
+    "m_GlyphRect": {
+     "m_X": 1080,
+     "m_Y": 1886,
+     "m_Width": 50,
+     "m_Height": 137
+    },
+    "m_Scale": 1,
+    "m_AtlasIndex": 0,
+    "m_ClassDefinitionType": 0
+   },
+   {
+    "m_Index": 21,
+    "m_Metrics": {
+     "m_Width": 75,
+     "m_Height": 137,
+     "m_HorizontalBearingX": 0,
+     "m_HorizontalBearingY": 137,
+     "m_HorizontalAdvance": 87
+    },
+    "m_GlyphRect": {
+     "m_X": 1412,
+     "m_Y": 1241,
+     "m_Width": 75,
+     "m_Height": 137
+    },
+    "m_Scale": 1,
+    "m_AtlasIndex": 0,
+    "m_ClassDefinitionType": 0
+   },
+   {
+    "m_Index": 22,
+    "m_Metrics": {
+     "m_Width": 88,
+     "m_Height": 137,
+     "m_HorizontalBearingX": 0,
+     "m_HorizontalBearingY": 137,
+     "m_HorizontalAdvance": 100
+    },
+    "m_GlyphRect": {
+     "m_X": 1287,
+     "m_Y": 1157,
+     "m_Width": 87,
+     "m_Height": 137
+    },
+    "m_Scale": 1,
+    "m_AtlasIndex": 0,
+    "m_ClassDefinitionType": 0
+   },
+   {
+    "m_Index": 23,
+    "m_Metrics": {
+     "m_Width": 112,
+     "m_Height": 137,
+     "m_HorizontalBearingX": 0,
+     "m_HorizontalBearingY": 137,
+     "m_HorizontalAdvance": 124
+    },
+    "m_GlyphRect": {
+     "m_X": 1761,
+     "m_Y": 619,
+     "m_Width": 112,
+     "m_Height": 137
+    },
+    "m_Scale": 1,
+    "m_AtlasIndex": 0,
+    "m_ClassDefinitionType": 0
+   },
+   {
+    "m_Index": 24,
+    "m_Metrics": {
+     "m_Width": 88,
+     "m_Height": 137,
+     "m_HorizontalBearingX": 0,
+     "m_HorizontalBearingY": 137,
+     "m_HorizontalAdvance": 100
+    },
+    "m_GlyphRect": {
+     "m_X": 1124,
+     "m_Y": 1201,
+     "m_Width": 87,
+     "m_Height": 137
+    },
+    "m_Scale": 1,
+    "m_AtlasIndex": 0,
+    "m_ClassDefinitionType": 0
+   },
+   {
+    "m_Index": 25,
+    "m_Metrics": {
+     "m_Width": 100,
+     "m_Height": 137,
+     "m_HorizontalBearingX": 0,
+     "m_HorizontalBearingY": 137,
+     "m_HorizontalAdvance": 112
+    },
+    "m_GlyphRect": {
+     "m_X": 1032,
+     "m_Y": 801,
+     "m_Width": 100,
+     "m_Height": 137
+    },
+    "m_Scale": 1,
+    "m_AtlasIndex": 0,
+    "m_ClassDefinitionType": 0
+   },
+   {
+    "m_Index": 26,
+    "m_Metrics": {
+     "m_Width": 100,
+     "m_Height": 137,
+     "m_HorizontalBearingX": 0,
+     "m_HorizontalBearingY": 137,
+     "m_HorizontalAdvance": 112
+    },
+    "m_GlyphRect": {
+     "m_X": 882,
+     "m_Y": 972,
+     "m_Width": 100,
+     "m_Height": 137
+    },
+    "m_Scale": 1,
+    "m_AtlasIndex": 0,
+    "m_ClassDefinitionType": 0
+   },
+   {
+    "m_Index": 27,
+    "m_Metrics": {
+     "m_Width": 100,
+     "m_Height": 137,
+     "m_HorizontalBearingX": 0,
+     "m_HorizontalBearingY": 137,
+     "m_HorizontalAdvance": 112
+    },
+    "m_GlyphRect": {
+     "m_X": 722,
+     "m_Y": 1127,
+     "m_Width": 100,
+     "m_Height": 137
+    },
+    "m_Scale": 1,
+    "m_AtlasIndex": 0,
+    "m_ClassDefinitionType": 0
+   },
+   {
+    "m_Index": 28,
+    "m_Metrics": {
+     "m_Width": 100,
+     "m_Height": 137,
+     "m_HorizontalBearingX": 0,
+     "m_HorizontalBearingY": 137,
+     "m_HorizontalAdvance": 112
+    },
+    "m_GlyphRect": {
+     "m_X": 577,
+     "m_Y": 1250,
+     "m_Width": 100,
+     "m_Height": 137
+    },
+    "m_Scale": 1,
+    "m_AtlasIndex": 0,
+    "m_ClassDefinitionType": 0
+   },
+   {
+    "m_Index": 29,
+    "m_Metrics": {
+     "m_Width": 26,
+     "m_Height": 88,
+     "m_HorizontalBearingX": 12,
+     "m_HorizontalBearingY": 88,
+     "m_HorizontalAdvance": 50
+    },
+    "m_GlyphRect": {
+     "m_X": 2003,
+     "m_Y": 831,
+     "m_Width": 25,
+     "m_Height": 87
+    },
+    "m_Scale": 1,
+    "m_AtlasIndex": 0,
+    "m_ClassDefinitionType": 0
+   },
+   {
+    "m_Index": 30,
+    "m_Metrics": {
+     "m_Width": 38,
+     "m_Height": 126,
+     "m_HorizontalBearingX": 0,
+     "m_HorizontalBearingY": 88,
+     "m_HorizontalAdvance": 50
+    },
+    "m_GlyphRect": {
+     "m_X": 1983,
+     "m_Y": 282,
+     "m_Width": 37,
+     "m_Height": 124
+    },
+    "m_Scale": 1,
+    "m_AtlasIndex": 0,
+    "m_ClassDefinitionType": 0
+   },
+   {
+    "m_Index": 31,
+    "m_Metrics": {
+     "m_Width": 63,
+     "m_Height": 112,
+     "m_HorizontalBearingX": 0,
+     "m_HorizontalBearingY": 112,
+     "m_HorizontalAdvance": 75
+    },
+    "m_GlyphRect": {
+     "m_X": 1871,
+     "m_Y": 1737,
+     "m_Width": 62,
+     "m_Height": 112
+    },
+    "m_Scale": 1,
+    "m_AtlasIndex": 0,
+    "m_ClassDefinitionType": 0
+   },
+   {
+    "m_Index": 32,
+    "m_Metrics": {
+     "m_Width": 88,
+     "m_Height": 51,
+     "m_HorizontalBearingX": 12,
+     "m_HorizontalBearingY": 75,
+     "m_HorizontalAdvance": 112
+    },
+    "m_GlyphRect": {
+     "m_X": 998,
+     "m_Y": 1151,
+     "m_Width": 88,
+     "m_Height": 50
+    },
+    "m_Scale": 1,
+    "m_AtlasIndex": 0,
+    "m_ClassDefinitionType": 0
+   },
+   {
+    "m_Index": 33,
+    "m_Metrics": {
+     "m_Width": 63,
+     "m_Height": 112,
+     "m_HorizontalBearingX": 12,
+     "m_HorizontalBearingY": 112,
+     "m_HorizontalAdvance": 87
+    },
+    "m_GlyphRect": {
+     "m_X": 1434,
+     "m_Y": 1091,
+     "m_Width": 63,
+     "m_Height": 112
+    },
+    "m_Scale": 1,
+    "m_AtlasIndex": 0,
+    "m_ClassDefinitionType": 0
+   },
+   {
+    "m_Index": 34,
+    "m_Metrics": {
+     "m_Width": 88,
+     "m_Height": 125,
+     "m_HorizontalBearingX": 0,
+     "m_HorizontalBearingY": 125,
+     "m_HorizontalAdvance": 100
+    },
+    "m_GlyphRect": {
+     "m_X": 19,
+     "m_Y": 1901,
+     "m_Width": 87,
+     "m_Height": 124
+    },
+    "m_Scale": 1,
+    "m_AtlasIndex": 0,
+    "m_ClassDefinitionType": 0
+   },
+   {
+    "m_Index": 35,
+    "m_Metrics": {
+     "m_Width": 150,
+     "m_Height": 163,
+     "m_HorizontalBearingX": 0,
+     "m_HorizontalBearingY": 125,
+     "m_HorizontalAdvance": 162
+    },
+    "m_GlyphRect": {
+     "m_X": 19,
+     "m_Y": 194,
+     "m_Width": 149,
+     "m_Height": 161
+    },
+    "m_Scale": 1,
+    "m_AtlasIndex": 0,
+    "m_ClassDefinitionType": 0
+   },
+   {
+    "m_Index": 36,
+    "m_Metrics": {
+     "m_Width": 100,
+     "m_Height": 137,
+     "m_HorizontalBearingX": 0,
+     "m_HorizontalBearingY": 137,
+     "m_HorizontalAdvance": 112
+    },
+    "m_GlyphRect": {
+     "m_X": 433,
+     "m_Y": 1387,
+     "m_Width": 100,
+     "m_Height": 137
+    },
+    "m_Scale": 1,
+    "m_AtlasIndex": 0,
+    "m_ClassDefinitionType": 0
+   },
+   {
+    "m_Index": 37,
+    "m_Metrics": {
+     "m_Width": 100,
+     "m_Height": 137,
+     "m_HorizontalBearingX": 0,
+     "m_HorizontalBearingY": 137,
+     "m_HorizontalAdvance": 112
+    },
+    "m_GlyphRect": {
+     "m_X": 1332,
+     "m_Y": 719,
+     "m_Width": 100,
+     "m_Height": 137
+    },
+    "m_Scale": 1,
+    "m_AtlasIndex": 0,
+    "m_ClassDefinitionType": 0
+   },
+   {
+    "m_Index": 38,
+    "m_Metrics": {
+     "m_Width": 100,
+     "m_Height": 137,
+     "m_HorizontalBearingX": 0,
+     "m_HorizontalBearingY": 137,
+     "m_HorizontalAdvance": 112
+    },
+    "m_GlyphRect": {
+     "m_X": 1545,
+     "m_Y": 866,
+     "m_Width": 100,
+     "m_Height": 137
+    },
+    "m_Scale": 1,
+    "m_AtlasIndex": 0,
+    "m_ClassDefinitionType": 0
+   },
+   {
+    "m_Index": 39,
+    "m_Metrics": {
+     "m_Width": 112,
+     "m_Height": 137,
+     "m_HorizontalBearingX": 0,
+     "m_HorizontalBearingY": 137,
+     "m_HorizontalAdvance": 124
+    },
+    "m_GlyphRect": {
+     "m_X": 1911,
+     "m_Y": 656,
+     "m_Width": 112,
+     "m_Height": 137
+    },
+    "m_Scale": 1,
+    "m_AtlasIndex": 0,
+    "m_ClassDefinitionType": 0
+   },
+   {
+    "m_Index": 40,
+    "m_Metrics": {
+     "m_Width": 112,
+     "m_Height": 137,
+     "m_HorizontalBearingX": 0,
+     "m_HorizontalBearingY": 137,
+     "m_HorizontalAdvance": 124
+    },
+    "m_GlyphRect": {
+     "m_X": 803,
+     "m_Y": 230,
+     "m_Width": 112,
+     "m_Height": 137
+    },
+    "m_Scale": 1,
+    "m_AtlasIndex": 0,
+    "m_ClassDefinitionType": 0
+   },
+   {
+    "m_Index": 41,
+    "m_Metrics": {
+     "m_Width": 112,
+     "m_Height": 137,
+     "m_HorizontalBearingX": 0,
+     "m_HorizontalBearingY": 137,
+     "m_HorizontalAdvance": 124
+    },
+    "m_GlyphRect": {
+     "m_X": 803,
+     "m_Y": 405,
+     "m_Width": 112,
+     "m_Height": 137
+    },
+    "m_Scale": 1,
+    "m_AtlasIndex": 0,
+    "m_ClassDefinitionType": 0
+   },
+   {
+    "m_Index": 42,
+    "m_Metrics": {
+     "m_Width": 100,
+     "m_Height": 137,
+     "m_HorizontalBearingX": 0,
+     "m_HorizontalBearingY": 137,
+     "m_HorizontalAdvance": 112
+    },
+    "m_GlyphRect": {
+     "m_X": 1170,
+     "m_Y": 825,
+     "m_Width": 100,
+     "m_Height": 137
+    },
+    "m_Scale": 1,
+    "m_AtlasIndex": 0,
+    "m_ClassDefinitionType": 0
+   },
+   {
+    "m_Index": 43,
+    "m_Metrics": {
+     "m_Width": 112,
+     "m_Height": 137,
+     "m_HorizontalBearingX": 0,
+     "m_HorizontalBearingY": 137,
+     "m_HorizontalAdvance": 124
+    },
+    "m_GlyphRect": {
+     "m_X": 606,
+     "m_Y": 415,
+     "m_Width": 112,
+     "m_Height": 137
+    },
+    "m_Scale": 1,
+    "m_AtlasIndex": 0,
+    "m_ClassDefinitionType": 0
+   },
+   {
+    "m_Index": 44,
+    "m_Metrics": {
+     "m_Width": 50,
+     "m_Height": 137,
+     "m_HorizontalBearingX": 0,
+     "m_HorizontalBearingY": 137,
+     "m_HorizontalAdvance": 62
+    },
+    "m_GlyphRect": {
+     "m_X": 1168,
+     "m_Y": 1886,
+     "m_Width": 50,
+     "m_Height": 137
+    },
+    "m_Scale": 1,
+    "m_AtlasIndex": 0,
+    "m_ClassDefinitionType": 0
+   },
+   {
+    "m_Index": 45,
+    "m_Metrics": {
+     "m_Width": 38,
+     "m_Height": 162,
+     "m_HorizontalBearingX": 0,
+     "m_HorizontalBearingY": 137,
+     "m_HorizontalAdvance": 50
+    },
+    "m_GlyphRect": {
+     "m_X": 1983,
+     "m_Y": 82,
+     "m_Width": 37,
+     "m_Height": 162
+    },
+    "m_Scale": 1,
+    "m_AtlasIndex": 0,
+    "m_ClassDefinitionType": 0
+   },
+   {
+    "m_Index": 46,
+    "m_Metrics": {
+     "m_Width": 112,
+     "m_Height": 137,
+     "m_HorizontalBearingX": 0,
+     "m_HorizontalBearingY": 137,
+     "m_HorizontalAdvance": 124
+    },
+    "m_GlyphRect": {
+     "m_X": 444,
+     "m_Y": 578,
+     "m_Width": 112,
+     "m_Height": 137
+    },
+    "m_Scale": 1,
+    "m_AtlasIndex": 0,
+    "m_ClassDefinitionType": 0
+   },
+   {
+    "m_Index": 47,
+    "m_Metrics": {
+     "m_Width": 88,
+     "m_Height": 137,
+     "m_HorizontalBearingX": 0,
+     "m_HorizontalBearingY": 137,
+     "m_HorizontalAdvance": 100
+    },
+    "m_GlyphRect": {
+     "m_X": 998,
+     "m_Y": 1239,
+     "m_Width": 87,
+     "m_Height": 137
+    },
+    "m_Scale": 1,
+    "m_AtlasIndex": 0,
+    "m_ClassDefinitionType": 0
+   },
+   {
+    "m_Index": 48,
+    "m_Metrics": {
+     "m_Width": 150,
+     "m_Height": 137,
+     "m_HorizontalBearingX": 0,
+     "m_HorizontalBearingY": 137,
+     "m_HorizontalAdvance": 162
+    },
+    "m_GlyphRect": {
+     "m_X": 454,
+     "m_Y": 194,
+     "m_Width": 149,
+     "m_Height": 137
+    },
+    "m_Scale": 1,
+    "m_AtlasIndex": 0,
+    "m_ClassDefinitionType": 0
+   },
+   {
+    "m_Index": 49,
+    "m_Metrics": {
+     "m_Width": 125,
+     "m_Height": 137,
+     "m_HorizontalBearingX": 0,
+     "m_HorizontalBearingY": 137,
+     "m_HorizontalAdvance": 137
+    },
+    "m_GlyphRect": {
+     "m_X": 1335,
+     "m_Y": 19,
+     "m_Width": 124,
+     "m_Height": 137
+    },
+    "m_Scale": 1,
+    "m_AtlasIndex": 0,
+    "m_ClassDefinitionType": 0
+   },
+   {
+    "m_Index": 50,
+    "m_Metrics": {
+     "m_Width": 100,
+     "m_Height": 137,
+     "m_HorizontalBearingX": 0,
+     "m_HorizontalBearingY": 137,
+     "m_HorizontalAdvance": 112
+    },
+    "m_GlyphRect": {
+     "m_X": 1020,
+     "m_Y": 976,
+     "m_Width": 100,
+     "m_Height": 137
+    },
+    "m_Scale": 1,
+    "m_AtlasIndex": 0,
+    "m_ClassDefinitionType": 0
+   },
+   {
+    "m_Index": 51,
+    "m_Metrics": {
+     "m_Width": 100,
+     "m_Height": 137,
+     "m_HorizontalBearingX": 0,
+     "m_HorizontalBearingY": 137,
+     "m_HorizontalAdvance": 112
+    },
+    "m_GlyphRect": {
+     "m_X": 860,
+     "m_Y": 1147,
+     "m_Width": 100,
+     "m_Height": 137
+    },
+    "m_Scale": 1,
+    "m_AtlasIndex": 0,
+    "m_ClassDefinitionType": 0
+   },
+   {
+    "m_Index": 52,
+    "m_Metrics": {
+     "m_Width": 112,
+     "m_Height": 162,
+     "m_HorizontalBearingX": 0,
+     "m_HorizontalBearingY": 137,
+     "m_HorizontalAdvance": 124
+    },
+    "m_GlyphRect": {
+     "m_X": 1461,
+     "m_Y": 344,
+     "m_Width": 112,
+     "m_Height": 162
+    },
+    "m_Scale": 1,
+    "m_AtlasIndex": 0,
+    "m_ClassDefinitionType": 0
+   },
+   {
+    "m_Index": 53,
+    "m_Metrics": {
+     "m_Width": 112,
+     "m_Height": 137,
+     "m_HorizontalBearingX": 0,
+     "m_HorizontalBearingY": 137,
+     "m_HorizontalAdvance": 124
+    },
+    "m_GlyphRect": {
+     "m_X": 953,
+     "m_Y": 415,
+     "m_Width": 112,
+     "m_Height": 137
+    },
+    "m_Scale": 1,
+    "m_AtlasIndex": 0,
+    "m_ClassDefinitionType": 0
+   },
+   {
+    "m_Index": 54,
+    "m_Metrics": {
+     "m_Width": 100,
+     "m_Height": 137,
+     "m_HorizontalBearingX": 0,
+     "m_HorizontalBearingY": 137,
+     "m_HorizontalAdvance": 112
+    },
+    "m_GlyphRect": {
+     "m_X": 715,
+     "m_Y": 1302,
+     "m_Width": 100,
+     "m_Height": 137
+    },
+    "m_Scale": 1,
+    "m_AtlasIndex": 0,
+    "m_ClassDefinitionType": 0
+   },
+   {
+    "m_Index": 55,
+    "m_Metrics": {
+     "m_Width": 112,
+     "m_Height": 137,
+     "m_HorizontalBearingX": 0,
+     "m_HorizontalBearingY": 137,
+     "m_HorizontalAdvance": 124
+    },
+    "m_GlyphRect": {
+     "m_X": 756,
+     "m_Y": 580,
+     "m_Width": 112,
+     "m_Height": 137
+    },
+    "m_Scale": 1,
+    "m_AtlasIndex": 0,
+    "m_ClassDefinitionType": 0
+   },
+   {
+    "m_Index": 56,
+    "m_Metrics": {
+     "m_Width": 125,
+     "m_Height": 137,
+     "m_HorizontalBearingX": 0,
+     "m_HorizontalBearingY": 137,
+     "m_HorizontalAdvance": 137
+    },
+    "m_GlyphRect": {
+     "m_X": 1497,
+     "m_Y": 19,
+     "m_Width": 124,
+     "m_Height": 137
+    },
+    "m_Scale": 1,
+    "m_AtlasIndex": 0,
+    "m_ClassDefinitionType": 0
+   },
+   {
+    "m_Index": 57,
+    "m_Metrics": {
+     "m_Width": 112,
+     "m_Height": 137,
+     "m_HorizontalBearingX": 0,
+     "m_HorizontalBearingY": 137,
+     "m_HorizontalAdvance": 124
+    },
+    "m_GlyphRect": {
+     "m_X": 594,
+     "m_Y": 590,
+     "m_Width": 112,
+     "m_Height": 137
+    },
+    "m_Scale": 1,
+    "m_AtlasIndex": 0,
+    "m_ClassDefinitionType": 0
+   },
+   {
+    "m_Index": 58,
+    "m_Metrics": {
+     "m_Width": 137,
+     "m_Height": 137,
+     "m_HorizontalBearingX": 0,
+     "m_HorizontalBearingY": 137,
+     "m_HorizontalAdvance": 149
+    },
+    "m_GlyphRect": {
+     "m_X": 19,
+     "m_Y": 393,
+     "m_Width": 137,
+     "m_Height": 137
+    },
+    "m_Scale": 1,
+    "m_AtlasIndex": 0,
+    "m_ClassDefinitionType": 0
+   },
+   {
+    "m_Index": 59,
+    "m_Metrics": {
+     "m_Width": 112,
+     "m_Height": 137,
+     "m_HorizontalBearingX": 0,
+     "m_HorizontalBearingY": 137,
+     "m_HorizontalAdvance": 124
+    },
+    "m_GlyphRect": {
+     "m_X": 444,
+     "m_Y": 753,
+     "m_Width": 112,
+     "m_Height": 137
+    },
+    "m_Scale": 1,
+    "m_AtlasIndex": 0,
+    "m_ClassDefinitionType": 0
+   },
+   {
+    "m_Index": 60,
+    "m_Metrics": {
+     "m_Width": 112,
+     "m_Height": 137,
+     "m_HorizontalBearingX": 0,
+     "m_HorizontalBearingY": 137,
+     "m_HorizontalAdvance": 124
+    },
+    "m_GlyphRect": {
+     "m_X": 181,
+     "m_Y": 878,
+     "m_Width": 112,
+     "m_Height": 137
+    },
+    "m_Scale": 1,
+    "m_AtlasIndex": 0,
+    "m_ClassDefinitionType": 0
+   },
+   {
+    "m_Index": 61,
+    "m_Metrics": {
+     "m_Width": 100,
+     "m_Height": 137,
+     "m_HorizontalBearingX": 0,
+     "m_HorizontalBearingY": 137,
+     "m_HorizontalAdvance": 112
+    },
+    "m_GlyphRect": {
+     "m_X": 571,
+     "m_Y": 1425,
+     "m_Width": 100,
+     "m_Height": 137
+    },
+    "m_Scale": 1,
+    "m_AtlasIndex": 0,
+    "m_ClassDefinitionType": 0
+   },
+   {
+    "m_Index": 62,
+    "m_Metrics": {
+     "m_Width": 51,
+     "m_Height": 162,
+     "m_HorizontalBearingX": 12,
+     "m_HorizontalBearingY": 137,
+     "m_HorizontalAdvance": 75
+    },
+    "m_GlyphRect": {
+     "m_X": 269,
+     "m_Y": 1862,
+     "m_Width": 50,
+     "m_Height": 162
+    },
+    "m_Scale": 1,
+    "m_AtlasIndex": 0,
+    "m_ClassDefinitionType": 0
+   },
+   {
+    "m_Index": 63,
+    "m_Metrics": {
+     "m_Width": 125,
+     "m_Height": 125,
+     "m_HorizontalBearingX": 0,
+     "m_HorizontalBearingY": 125,
+     "m_HorizontalAdvance": 137
+    },
+    "m_GlyphRect": {
+     "m_X": 1659,
+     "m_Y": 181,
+     "m_Width": 124,
+     "m_Height": 124
+    },
+    "m_Scale": 1,
+    "m_AtlasIndex": 0,
+    "m_ClassDefinitionType": 0
+   },
+   {
+    "m_Index": 64,
+    "m_Metrics": {
+     "m_Width": 50,
+     "m_Height": 162,
+     "m_HorizontalBearingX": 0,
+     "m_HorizontalBearingY": 137,
+     "m_HorizontalAdvance": 62
+    },
+    "m_GlyphRect": {
+     "m_X": 623,
+     "m_Y": 1837,
+     "m_Width": 50,
+     "m_Height": 162
+    },
+    "m_Scale": 1,
+    "m_AtlasIndex": 0,
+    "m_ClassDefinitionType": 0
+   },
+   {
+    "m_Index": 65,
+    "m_Metrics": {
+     "m_Width": 100,
+     "m_Height": 63,
+     "m_HorizontalBearingX": 0,
+     "m_HorizontalBearingY": 137,
+     "m_HorizontalAdvance": 112
+    },
+    "m_GlyphRect": {
+     "m_X": 521,
+     "m_Y": 1737,
+     "m_Width": 100,
+     "m_Height": 62
+    },
+    "m_Scale": 1,
+    "m_AtlasIndex": 0,
+    "m_ClassDefinitionType": 0
+   },
+   {
+    "m_Index": 66,
+    "m_Metrics": {
+     "m_Width": 125,
+     "m_Height": 13,
+     "m_HorizontalBearingX": -13,
+     "m_HorizontalBearingY": 13,
+     "m_HorizontalAdvance": 124
+    },
+    "m_GlyphRect": {
+     "m_X": 1335,
+     "m_Y": 194,
+     "m_Width": 124,
+     "m_Height": 12
+    },
+    "m_Scale": 1,
+    "m_AtlasIndex": 0,
+    "m_ClassDefinitionType": 0
+   },
+   {
+    "m_Index": 67,
+    "m_Metrics": {
+     "m_Width": 38,
+     "m_Height": 26,
+     "m_HorizontalBearingX": 6,
+     "m_HorizontalBearingY": 150,
+     "m_HorizontalAdvance": 50
+    },
+    "m_GlyphRect": {
+     "m_X": 1983,
+     "m_Y": 19,
+     "m_Width": 38,
+     "m_Height": 25
+    },
+    "m_Scale": 1,
+    "m_AtlasIndex": 0,
+    "m_ClassDefinitionType": 0
+   },
+   {
+    "m_Index": 68,
+    "m_Metrics": {
+     "m_Width": 88,
+     "m_Height": 100,
+     "m_HorizontalBearingX": 0,
+     "m_HorizontalBearingY": 100,
+     "m_HorizontalAdvance": 100
+    },
+    "m_GlyphRect": {
+     "m_X": 1228,
+     "m_Y": 1666,
+     "m_Width": 87,
+     "m_Height": 100
+    },
+    "m_Scale": 1,
+    "m_AtlasIndex": 0,
+    "m_ClassDefinitionType": 0
+   },
+   {
+    "m_Index": 69,
+    "m_Metrics": {
+     "m_Width": 100,
+     "m_Height": 137,
+     "m_HorizontalBearingX": 0,
+     "m_HorizontalBearingY": 137,
+     "m_HorizontalAdvance": 112
+    },
+    "m_GlyphRect": {
+     "m_X": 433,
+     "m_Y": 1562,
+     "m_Width": 100,
+     "m_Height": 137
+    },
+    "m_Scale": 1,
+    "m_AtlasIndex": 0,
+    "m_ClassDefinitionType": 0
+   },
+   {
+    "m_Index": 70,
+    "m_Metrics": {
+     "m_Width": 88,
+     "m_Height": 100,
+     "m_HorizontalBearingX": 0,
+     "m_HorizontalBearingY": 100,
+     "m_HorizontalAdvance": 100
+    },
+    "m_GlyphRect": {
+     "m_X": 1085,
+     "m_Y": 1708,
+     "m_Width": 87,
+     "m_Height": 100
+    },
+    "m_Scale": 1,
+    "m_AtlasIndex": 0,
+    "m_ClassDefinitionType": 0
+   },
+   {
+    "m_Index": 71,
+    "m_Metrics": {
+     "m_Width": 100,
+     "m_Height": 137,
+     "m_HorizontalBearingX": 0,
+     "m_HorizontalBearingY": 137,
+     "m_HorizontalAdvance": 112
+    },
+    "m_GlyphRect": {
+     "m_X": 295,
+     "m_Y": 1565,
+     "m_Width": 100,
+     "m_Height": 137
+    },
+    "m_Scale": 1,
+    "m_AtlasIndex": 0,
+    "m_ClassDefinitionType": 0
+   },
+   {
+    "m_Index": 72,
+    "m_Metrics": {
+     "m_Width": 88,
+     "m_Height": 100,
+     "m_HorizontalBearingX": 0,
+     "m_HorizontalBearingY": 100,
+     "m_HorizontalAdvance": 100
+    },
+    "m_GlyphRect": {
+     "m_X": 1624,
+     "m_Y": 1674,
+     "m_Width": 87,
+     "m_Height": 100
+    },
+    "m_Scale": 1,
+    "m_AtlasIndex": 0,
+    "m_ClassDefinitionType": 0
+   },
+   {
+    "m_Index": 73,
+    "m_Metrics": {
+     "m_Width": 88,
+     "m_Height": 137,
+     "m_HorizontalBearingX": 0,
+     "m_HorizontalBearingY": 137,
+     "m_HorizontalAdvance": 100
+    },
+    "m_GlyphRect": {
+     "m_X": 853,
+     "m_Y": 1322,
+     "m_Width": 87,
+     "m_Height": 137
+    },
+    "m_Scale": 1,
+    "m_AtlasIndex": 0,
+    "m_ClassDefinitionType": 0
+   },
+   {
+    "m_Index": 74,
+    "m_Metrics": {
+     "m_Width": 100,
+     "m_Height": 138,
+     "m_HorizontalBearingX": 0,
+     "m_HorizontalBearingY": 100,
+     "m_HorizontalAdvance": 112
+    },
+    "m_GlyphRect": {
+     "m_X": 157,
+     "m_Y": 1687,
+     "m_Width": 100,
+     "m_Height": 137
+    },
+    "m_Scale": 1,
+    "m_AtlasIndex": 0,
+    "m_ClassDefinitionType": 0
+   },
+   {
+    "m_Index": 75,
+    "m_Metrics": {
+     "m_Width": 112,
+     "m_Height": 137,
+     "m_HorizontalBearingX": 0,
+     "m_HorizontalBearingY": 137,
+     "m_HorizontalAdvance": 124
+    },
+    "m_GlyphRect": {
+     "m_X": 19,
+     "m_Y": 929,
+     "m_Width": 112,
+     "m_Height": 137
+    },
+    "m_Scale": 1,
+    "m_AtlasIndex": 0,
+    "m_ClassDefinitionType": 0
+   },
+   {
+    "m_Index": 76,
+    "m_Metrics": {
+     "m_Width": 50,
+     "m_Height": 137,
+     "m_HorizontalBearingX": 0,
+     "m_HorizontalBearingY": 137,
+     "m_HorizontalAdvance": 62
+    },
+    "m_GlyphRect": {
+     "m_X": 1256,
+     "m_Y": 1886,
+     "m_Width": 50,
+     "m_Height": 137
+    },
+    "m_Scale": 1,
+    "m_AtlasIndex": 0,
+    "m_ClassDefinitionType": 0
+   },
+   {
+    "m_Index": 77,
+    "m_Metrics": {
+     "m_Width": 38,
+     "m_Height": 175,
+     "m_HorizontalBearingX": 0,
+     "m_HorizontalBearingY": 137,
+     "m_HorizontalAdvance": 50
+    },
+    "m_GlyphRect": {
+     "m_X": 369,
+     "m_Y": 570,
+     "m_Width": 37,
+     "m_Height": 174
+    },
+    "m_Scale": 1,
+    "m_AtlasIndex": 0,
+    "m_ClassDefinitionType": 0
+   },
+   {
+    "m_Index": 78,
+    "m_Metrics": {
+     "m_Width": 112,
+     "m_Height": 137,
+     "m_HorizontalBearingX": 0,
+     "m_HorizontalBearingY": 137,
+     "m_HorizontalAdvance": 124
+    },
+    "m_GlyphRect": {
+     "m_X": 1103,
+     "m_Y": 415,
+     "m_Width": 112,
+     "m_Height": 137
+    },
+    "m_Scale": 1,
+    "m_AtlasIndex": 0,
+    "m_ClassDefinitionType": 0
+   },
+   {
+    "m_Index": 79,
+    "m_Metrics": {
+     "m_Width": 50,
+     "m_Height": 137,
+     "m_HorizontalBearingX": 0,
+     "m_HorizontalBearingY": 137,
+     "m_HorizontalAdvance": 62
+    },
+    "m_GlyphRect": {
+     "m_X": 1344,
+     "m_Y": 1886,
+     "m_Width": 50,
+     "m_Height": 137
+    },
+    "m_Scale": 1,
+    "m_AtlasIndex": 0,
+    "m_ClassDefinitionType": 0
+   },
+   {
+    "m_Index": 80,
+    "m_Metrics": {
+     "m_Width": 150,
+     "m_Height": 100,
+     "m_HorizontalBearingX": 0,
+     "m_HorizontalBearingY": 100,
+     "m_HorizontalAdvance": 162
+    },
+    "m_GlyphRect": {
+     "m_X": 245,
+     "m_Y": 220,
+     "m_Width": 149,
+     "m_Height": 100
+    },
+    "m_Scale": 1,
+    "m_AtlasIndex": 0,
+    

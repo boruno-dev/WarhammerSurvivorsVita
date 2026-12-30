@@ -1,0 +1,486 @@
+{
+ "40K_DEATHWORLD": {
+  "bundle": "biomes_40k_assets_tilemap_40k_deathworld.bundle",
+  "atlas": "TileMap_40K_Deathworld",
+  "tile": "TileMap_40K_Deathworld_1_124",
+  "rect": {
+   "x": 103.0,
+   "y": 923.0,
+   "width": 32.0,
+   "height": 32.0
+  },
+  "mean": [
+   53,
+   49,
+   38
+  ],
+  "opaque_tiles": 331,
+  "atlas_file": "40K_DEATHWORLD.png",
+  "atlas_size": [
+   2048,
+   1024
+  ]
+ },
+ "40K_DESERT": {
+  "bundle": "biomes_40k_assets_tilemap_40k_desert.bundle",
+  "atlas": "TileMap_40K_Desert",
+  "tile": "TileMap_40K_Desert_1_125",
+  "rect": {
+   "x": 137.0,
+   "y": 411.0,
+   "width": 32.0,
+   "height": 32.0
+  },
+  "mean": [
+   135,
+   78,
+   55
+  ],
+  "opaque_tiles": 37,
+  "atlas_file": "40K_DESERT.png",
+  "atlas_size": [
+   1024,
+   512
+  ]
+ },
+ "40K_GALLOWDARK": {
+  "bundle": "biomes_40k_assets_tilemap_40k_gallowdark.bundle",
+  "atlas": "TileMap_40K_Gallowdark",
+  "tile": "TileMap_40K_Gallowdark_1_163",
+  "rect": {
+   "x": 1429.0,
+   "y": 923.0,
+   "width": 32.0,
+   "height": 32.0
+  },
+  "mean": [
+   46,
+   51,
+   63
+  ],
+  "opaque_tiles": 455,
+  "atlas_file": "40K_GALLOWDARK.png",
+  "atlas_size": [
+   2048,
+   1024
+  ]
+ },
+ "40K_IMPERIALGOTHIC": {
+  "bundle": "biomes_40k_assets_tilemap_40k_imperialgothic.bundle",
+  "atlas": "TileMap_40K_ImperialGothic",
+  "tile": "TileMap_40K_ImperialGothic_1_2353",
+  "rect": {
+   "x": 409.0,
+   "y": 689.0,
+   "width": 32.0,
+   "height": 32.0
+  },
+  "mean": [
+   130,
+   136,
+   136
+  ],
+  "opaque_tiles": 439,
+  "atlas_file": "40K_IMPERIALGOTHIC.png",
+  "atlas_size": [
+   2048,
+   2048
+  ]
+ },
+ "40K_IMPERIALGUARD": {
+  "bundle": "biomes_40k_assets_tilemap_40k_imperialguard.bundle",
+  "atlas": "TileMap_40K_ImperialGuard",
+  "tile": "TileMap_40K_ImperialGuard_1_424",
+  "rect": {
+   "x": 103.0,
+   "y": 241.0,
+   "width": 32.0,
+   "height": 32.0
+  },
+  "mean": [
+   80,
+   77,
+   74
+  ],
+  "opaque_tiles": 48,
+  "atlas_file": "40K_IMPERIALGUARD.png",
+  "atlas_size": [
+   1024,
+   512
+  ]
+ },
+ "40K_IMPERIALSHIPYARD": {
+  "bundle": "biomes_40k_assets_tilemap_40k_imperialshipyard_a_01.bundle",
+  "atlas": "TileMap_40K_ImperialShipyard_A_01",
+  "tile": "TileMap_40K_ImperialShipyard_A_01_1_307",
+  "rect": {
+   "x": 205.0,
+   "y": 1845.0,
+   "width": 32.0,
+   "height": 32.0
+  },
+  "mean": [
+   74,
+   74,
+   74
+  ],
+  "opaque_tiles": 753,
+  "atlas_file": "40K_IMPERIALSHIPYARD.png",
+  "atlas_size": [
+   2048,
+   2048
+  ]
+ },
+ "40K_ORK": {
+  "bundle": "biomes_40k_assets_tilemap_40k_ork.bundle",
+  "atlas": "TileMap_40K_Ork",
+  "tile": "TileMap_40K_Ork_1_446",
+  "rect": {
+   "x": 851.0,
+   "y": 753.0,
+   "width": 32.0,
+   "height": 32.0
+  },
+  "mean": [
+   76,
+   70,
+   64
+  ],
+  "opaque_tiles": 305,
+  "atlas_file": "40K_ORK.png",
+  "atlas_size": [
+   2048,
+   1024
+  ]
+ },
+ "40K_THEWARP": {
+  "bundle": "biomes_40k_assets_tilemap_40k_thewarp_a.bundle",
+  "atlas": "TileMap_40K_TheWarp_A",
+  "tile": "TileMap_40K_TheWarp_A_1_265",
+  "rect": {
+   "x": 817.0,
+   "y": 1879.0,
+   "width": 32.0,
+   "height": 32.0
+  },
+  "mean": [
+   12,
+   13,
+   8
+  ],
+  "opaque_tiles": 1189,
+  "atlas_file": "40K_THEWARP.png",
+  "atlas_size": [
+   2048,
+   2048
+  ]
+ },
+ "40K_TYRANID": {
+  "bundle": "biomes_40k_assets_tilemap_40k_tyranid.bundle",
+  "atlas": "TileMap_40K_Tyranid",
+  "tile": "TileMap_40K_Tyranid_1_142",
+  "rect": {
+   "x": 715.0,
+   "y": 155.0,
+   "width": 32.0,
+   "height": 32.0
+  },
+  "mean": [
+   172,
+   50,
+   50
+  ],
+  "opaque_tiles": 4,
+  "atlas_file": "40K_TYRANID.png",
+  "atlas_size": [
+   1024,
+   256
+  ]
+ },
+ "40K_UTILITY": {
+  "bundle": "biomes_40k_assets_tilemap_40k_utility.bundle",
+  "atlas": "TileMap_40K_Utility",
+  "tile": "TileMap_Utility_1_1",
+  "rect": {
+   "x": 1.0,
+   "y": 991.0,
+   "width": 32.0,
+   "height": 32.0
+  },
+  "mean": [
+   19,
+   31,
+   31
+  ],
+  "opaque_tiles": 18,
+  "atlas_file": "40K_UTILITY.png",
+  "atlas_size": [
+   1024,
+   1024
+  ]
+ },
+ "AOS_AQSHY": {
+  "bundle": "biomes_aos_assets_tilemap_aos_aqshy.bundle",
+  "atlas": "TileMap_AOS_Aqshy",
+  "tile": "TileMap_AOS_Aqshy_1_124",
+  "rect": {
+   "x": 103.0,
+   "y": 923.0,
+   "width": 32.0,
+   "height": 32.0
+  },
+  "mean": [
+   58,
+   57,
+   64
+  ],
+  "opaque_tiles": 22,
+  "atlas_file": "AOS_AQSHY.png",
+  "atlas_size": [
+   1024,
+   1024
+  ]
+ },
+ "AOS_BLOODWINDSPOIL": {
+  "bundle": "biomes_aos_assets_tilemap_aos_bloodwindspoil.bundle",
+  "atlas": "TileMap_AOS_BloodwindSpoil",
+  "tile": "TileMap_AOS_BloodwindSpoil_1_305",
+  "rect": {
+   "x": 137.0,
+   "y": 309.0,
+   "width": 32.0,
+   "height": 32.0
+  },
+  "mean": [
+   70,
+   50,
+   49
+  ],
+  "opaque_tiles": 107,
+  "atlas_file": "AOS_BLOODWINDSPOIL.png",
+  "atlas_size": [
+   1024,
+   512
+  ]
+ },
+ "AOS_GNARLWOOD": {
+  "bundle": "biomes_aos_assets_tilemap_aos_gnarlwood.bundle",
+  "atlas": "TileMap_AOS_Gnarlwood",
+  "tile": "TileMap_AOS_Gnarlwood_1_6",
+  "rect": {
+   "x": 171.0,
+   "y": 991.0,
+   "width": 32.0,
+   "height": 32.0
+  },
+  "mean": [
+   148,
+   78,
+   57
+  ],
+  "opaque_tiles": 39,
+  "atlas_file": "AOS_GNARLWOOD.png",
+  "atlas_size": [
+   1024,
+   1024
+  ]
+ },
+ "AOS_HAMMERHAL_AQSHY": {
+  "bundle": "biomes_aos_assets_tilemap_aos_hammerhal_aqshy.bundle",
+  "atlas": "TileMap_AOS_Hammerhal_Aqshy",
+  "tile": "TileMap_AOS_Hammerhal_Aqshy_1_446",
+  "rect": {
+   "x": 851.0,
+   "y": 241.0,
+   "width": 32.0,
+   "height": 32.0
+  },
+  "mean": [
+   24,
+   20,
+   17
+  ],
+  "opaque_tiles": 207,
+  "atlas_file": "AOS_HAMMERHAL_AQSHY.png",
+  "atlas_size": [
+   1024,
+   512
+  ]
+ },
+ "AOS_HAMMERHAL_GHYRA": {
+  "bundle": "biomes_aos_assets_tilemap_aos_hammerhal_ghyra.bundle",
+  "atlas": "TileMap_AOS_Hammerhal_Ghyra",
+  "tile": "TileMap_AOS_Hammerhal_Ghyra_1_82",
+  "rect": {
+   "x": 715.0,
+   "y": 445.0,
+   "width": 32.0,
+   "height": 32.0
+  },
+  "mean": [
+   157,
+   143,
+   133
+  ],
+  "opaque_tiles": 143,
+  "atlas_file": "AOS_HAMMERHAL_GHYRA.png",
+  "atlas_size": [
+   1024,
+   512
+  ]
+ },
+ "AOS_NECROPOLIS": {
+  "bundle": "biomes_aos_assets_tilemap_aos_necropolis_a.bundle",
+  "atlas": "TileMap_AOS_Necropolis_A",
+  "tile": "TileMap_AOS_Necropolis_A_1_76",
+  "rect": {
+   "x": 511.0,
+   "y": 445.0,
+   "width": 32.0,
+   "height": 32.0
+  },
+  "mean": [
+   28,
+   21,
+   29
+  ],
+  "opaque_tiles": 107,
+  "atlas_file": "AOS_NECROPOLIS.png",
+  "atlas_size": [
+   1024,
+   512
+  ]
+ },
+ "AOS_SIGMAR": {
+  "bundle": "biomes_aos_assets_tilemap_aos_sigmar.bundle",
+  "atlas": "TileMap_AOS_Sigmar",
+  "tile": "TileMap_AOS_Sigmar_1_486",
+  "rect": {
+   "x": 171.0,
+   "y": 719.0,
+   "width": 32.0,
+   "height": 32.0
+  },
+  "mean": [
+   166,
+   135,
+   115
+  ],
+  "opaque_tiles": 6,
+  "atlas_file": "AOS_SIGMAR.png",
+  "atlas_size": [
+   1024,
+   1024
+  ]
+ },
+ "AOS_SKAVEN": {
+  "bundle": "biomes_aos_assets_tilemap_aos_skaven.bundle",
+  "atlas": "TileMap_AOS_Skaven",
+  "tile": "TileMap_AOS_Skaven_1_662",
+  "rect": {
+   "x": 35.0,
+   "y": 617.0,
+   "width": 32.0,
+   "height": 32.0
+  },
+  "mean": [
+   70,
+   67,
+   59
+  ],
+  "opaque_tiles": 121,
+  "atlas_file": "AOS_SKAVEN.png",
+  "atlas_size": [
+   2048,
+   1024
+  ]
+ },
+ "AOS_SKRAPPASPILL": {
+  "bundle": "biomes_aos_assets_tilemap_aos_skrappaspill_a_01.bundle",
+  "atlas": "TileMap_AOS_SkrappaSpill_A_01",
+  "tile": "TileMap_AOS_SkrappaSpill_A_01_1_62",
+  "rect": {
+   "x": 35.0,
+   "y": 445.0,
+   "width": 32.0,
+   "height": 32.0
+  },
+  "mean": [
+   45,
+   40,
+   46
+  ],
+  "opaque_tiles": 113,
+  "atlas_file": "AOS_SKRAPPASPILL.png",
+  "atlas_size": [
+   1024,
+   512
+  ]
+ },
+ "AOS_UTILITY": {
+  "bundle": "biomes_aos_assets_tilemap_aos_utility.bundle",
+  "atlas": "TileMap_AOS_Utility",
+  "tile": "TileMap_Utility_1_1",
+  "rect": {
+   "x": 1.0,
+   "y": 991.0,
+   "width": 32.0,
+   "height": 32.0
+  },
+  "mean": [
+   19,
+   31,
+   31
+  ],
+  "opaque_tiles": 18,
+  "atlas_file": "AOS_UTILITY.png",
+  "atlas_size": [
+   1024,
+   1024
+  ]
+ },
+ "BIOMES_SHARED_ASSETS_SHARED_GREYBOX": {
+  "bundle": "biomes_shared_assets_tilemap_shared_greybox.bundle",
+  "atlas": "TileMap_Shared_Greybox",
+  "tile": "Tilemap_Shared_Greybox_1_1587",
+  "rect": {
+   "x": 885.0,
+   "y": 1131.0,
+   "width": 32.0,
+   "height": 32.0
+  },
+  "mean": [
+   98,
+   68,
+   68
+  ],
+  "opaque_tiles": 163,
+  "atlas_file": "BIOMES_SHARED_ASSETS_SHARED_GREYBOX.png",
+  "atlas_size": [
+   2048,
+   2048
+  ]
+ },
+ "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE": {
+  "bundle": "biomes_shared_assets_tilemap_shared_hobbytable_a_01.bundle",
+  "atlas": "TileMap_Shared_HobbyTable_A_01",
+  "tile": "TileMap_Shared_HobbyTable_A_01_1_1412",
+  "rect": {
+   "x": 1056.0,
+   "y": 1232.0,
+   "width": 32.0,
+   "height": 32.0
+  },
+  "mean": [
+   122,
+   16,
+   25
+  ],
+  "opaque_tiles": 997,
+  "atlas_file": "BIOMES_SHARED_ASSETS_SHARED_HOBBYTABLE.png",
+  "atlas_size": [
+   2048,
+   2048
+  ]
+ }
+}

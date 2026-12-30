@@ -1,0 +1,106 @@
+{
+ "nob": [
+  62,
+  53
+ ],
+ "nobdeath": [
+  67,
+  65
+ ],
+ "plaguebearer": [
+  62,
+  43
+ ],
+ "plaguebearerdeath": [
+  59,
+  49
+ ],
+ "nurgling": [
+  42,
+  27
+ ],
+ "nurglingdeath": [
+  34,
+  33
+ ],
+ "leaper": [
+  67,
+  75
+ ],
+ "leaperdeath": [
+  70,
+  83
+ ],
+ "sporemine": [
+  27,
+  44
+ ],
+ "sporeminedeath": [
+  35,
+  47
+ ],
+ "warrior": [
+  81,
+  75
+ ],
+ "warriordeath": [
+  90,
+  81
+ ],
+ "clanrat": [
+  56,
+  28
+ ],
+ "clanratdeath": [
+  54,
+  41
+ ],
+ "stabba": [
+  30,
+  45
+ ],
+ "stabbadeath": [
+  40,
+  63
+ ],
+ "bloodreaver": [
+  43,
+  34
+ ],
+ "bloodreaverdeath": [
+  42,
+  44
+ ],
+ "bloodletter": [
+  84,
+  46
+ ],
+ "bloodletterdeath": [
+  63,
+  51
+ ],
+ "stormvermin": [
+  100,
+  38
+ ],
+ "stormvermindeath": [
+  105,
+  63
+ ],
+ "warbiker": [
+  105,
+  64
+ ],
+ "warbikerdeath": [
+  103,
+  68
+ ],
+ "vermin": [
+  56,
+  28
+ ],
+ "vermindeath": [
+  54,
+  41
+ ]
+}
