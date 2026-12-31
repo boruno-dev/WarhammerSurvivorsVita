@@ -36,7 +36,8 @@
 extern const SceGxmProgram clear_v_gxp_start;
 extern const SceGxmProgram clear_f_gxp_start;
 
-unsigned gfx_draw_calls, gfx_triangles, gfx_state_sets, gfx_wait_us, gfx_dropped_quads;
+unsigned gfx_draw_calls, gfx_triangles, gfx_state_sets, gfx_wait_us, gfx_dropped_quads, gfx_unloaded;
+const GfxPage *gfx_missed;
 unsigned gfx_tex_count, gfx_tex_failed, gfx_tex_cdram_kb, gfx_tex_main_kb;
 volatile unsigned gfx_flips[5];
 GfxBatch gfx_b;
@@ -75,7 +76,10 @@ static float ortho[16], view[16];
 // ---------------------------------------------------------------- memory
 unsigned gfx_mem_kb[2], gfx_mem_top[2], gfx_vram_refused;
 static struct { SceUID uid; unsigned kb; int vram; } gfx_blocks[128]; // what gfx_block_free gives back
-void *gfx_block_alloc(unsigned size, int vram, SceUID *uid) {
+static volatile int mem_lock_v; // the loader and the game both take and give back memory
+static void mem_lock(void) { while (__sync_lock_test_and_set(&mem_lock_v, 1)) sceKernelDelayThread(50); }
+static void mem_unlock(void) { __sync_lock_release(&mem_lock_v); }
+static void *block_alloc(unsigned size, int vram, SceUID *uid) {
   SceKernelMemBlockType type = vram ? SCE_KERNEL_MEMBLOCK_TYPE_USER_CDRAM_RW : SCE_KERNEL_MEMBLOCK_TYPE_USER_RW_UNCACHE;
   size = vram ? ALIGN(size, 256 * 1024) : ALIGN(size, 4 * 1024);
   if (vram && gfx_mem_kb[1] + size / 1024 > GFX_VRAM_KB) { gfx_vram_refused++; *uid = -1; return NULL; }
@@ -93,14 +97,17 @@ void *gfx_block_alloc(unsigned size, int vram, SceUID *uid) {
   for (int i = 0; i < 128; i++) if (!gfx_blocks[i].kb) { gfx_blocks[i].uid = *uid; gfx_blocks[i].kb = size / 1024; gfx_blocks[i].vram = vram; break; }
   return mem;
 }
+void *gfx_block_alloc(unsigned size, int vram, SceUID *uid) { mem_lock(); void *m = block_alloc(size, vram, uid); mem_unlock(); return m; }
 
 void gfx_block_free(SceUID uid) {
   if (uid < 0) return;
   sceGxmFinish(ctx);   // frames are drawn asynchronously and may still read it
+  mem_lock();
   void *mem = NULL;
   if (sceKernelGetMemBlockBase(uid, &mem) >= 0) sceGxmUnmapMemory(mem);
   sceKernelFreeMemBlock(uid);
   for (int i = 0; i < 128; i++) if (gfx_blocks[i].kb && gfx_blocks[i].uid == uid) { gfx_mem_kb[gfx_blocks[i].vram] -= gfx_blocks[i].kb; gfx_blocks[i].kb = 0; break; }
+  mem_unlock();
 }
 
 static void *usse_alloc(unsigned size, SceUID *uid, unsigned *offset, int vertex) {
@@ -429,6 +436,7 @@ void gfx_view(float cx, float cy, float scale, float rad) {
 VtxS *gfx_quads_slow(GfxPage *pg, int blend, int n) {
   static VtxS spill[64 * 4];
   gfx_flush();
+  if (!pg->mem) { gfx_unloaded++; gfx_missed = pg; return spill; } // a page that is not loaded: the real GPU crashes on it, the emulator draws nothing
   VtxS *limit = pool[backIdx] + FRAME_VERTS, *most = batchStart + MAX_QUADS_PER_DRAW * 4;
   gfx_b.page = pg;
   gfx_b.blend = blend;
@@ -440,6 +448,7 @@ VtxS *gfx_quads_slow(GfxPage *pg, int blend, int n) {
 
 void gfx_mesh(const GfxPage *pg, const VtxG *verts, unsigned nquads, const float *m) {
   gfx_flush();
+  if (!pg->mem) { gfx_unloaded++; return; }
   while (nquads) {
     unsigned n = nquads < MAX_QUADS_PER_DRAW ? nquads : MAX_QUADS_PER_DRAW;
     draw_quads(meshVP, BLEND_ALPHA, pg, m, verts, n);
@@ -488,9 +497,24 @@ static int read_all(SceUID fd, void *p, unsigned n) {
   return 0;
 }
 
+// Reads the blocks of a file one ahead of whoever unpacks them, so that the card and the processor work at the same time.
+typedef struct { SceUID fd, full, empty; const uint32_t *size; uint8_t *buf[2]; uint32_t n; volatile int bad, stop; } ReadAhead;
+static int read_ahead(SceSize len, void *arg) {
+  (void)len;
+  ReadAhead *a = *(ReadAhead **)arg;
+  for (uint32_t i = 0; i < a->n; i++) {
+    sceKernelWaitSema(a->empty, 1, NULL);
+    if (a->stop) break;
+    if (!a->bad && read_all(a->fd, a->buf[i & 1], a->size[i]) < 0) a->bad = 1;
+    __sync_synchronize();
+    sceKernelSignalSema(a->full, 1);
+  }
+  return 0;
+}
+
 static void tex_count(const GfxPage *pg, int sign) {
   unsigned bytes = (unsigned)(pg->w * pg->h) * 4;
-  if (pg->vram) gfx_tex_cdram_kb += (unsigned)sign * (ALIGN(bytes, 256 * 1024) / 1024); else gfx_tex_main_kb += (unsigned)sign * (ALIGN(bytes, 4096) / 1024);
+  if (pg->vram) __sync_fetch_and_add(&gfx_tex_cdram_kb, (unsigned)sign * (ALIGN(bytes, 256 * 1024) / 1024)); else __sync_fetch_and_add(&gfx_tex_main_kb, (unsigned)sign * (ALIGN(bytes, 4096) / 1024));
 }
 
 int gfx_page_load(GfxPage *pg, const char *path, int vram, int linear) {
@@ -498,7 +522,8 @@ int gfx_page_load(GfxPage *pg, const char *path, int vram, int linear) {
   pg->uid = -1;
   int r = -1;
   uint32_t *size = NULL;
-  uint8_t *in = NULL, *out = NULL;
+  uint8_t *in = NULL, *in2 = NULL, *out = NULL;
+  ReadAhead ra = {.full = -1, .empty = -1}; SceUID th = -1;
   SceUID fd = sceIoOpen(path, SCE_O_RDONLY, 0);
   LztHeader h;
   if (fd < 0 || read_all(fd, &h, sizeof h) < 0 || h.magic != LZT_MAGIC || h.order > LZT_SWIZZLED || !h.w || h.w > 4096 || !h.h || h.h > 4096) goto done;
@@ -509,12 +534,24 @@ int gfx_page_load(GfxPage *pg, const char *path, int vram, int linear) {
   in = malloc(maxin);
   out = malloc(LZT_BLOCK);   // decoding reads back what it wrote: do that in cached memory
   if (!size || !in || !out || read_all(fd, size, h.nblocks * 4) < 0) goto done;
+  for (uint32_t i = 0; i < h.nblocks; i++) if (size[i] > maxin) goto done;
   pg->mem = gfx_block_alloc(bytes, vram, &pg->uid);
   if (!pg->mem) pg->mem = gfx_block_alloc(bytes, vram = !vram, &pg->uid);
   if (!pg->mem) goto done;
+  if (h.nblocks > 2 && (in2 = malloc(maxin))) { // without the helper it reads and unpacks in turn
+    ra.fd = fd; ra.size = size; ra.n = h.nblocks; ra.buf[0] = in; ra.buf[1] = in2;
+    ra.full = sceKernelCreateSema("lzt_full", 0, 0, 2, NULL); ra.empty = sceKernelCreateSema("lzt_empty", 0, 2, 2, NULL);
+    if (ra.full >= 0 && ra.empty >= 0) th = sceKernelCreateThread("lzt_read", read_ahead, 0x9F, 16 * 1024, 0, SCE_KERNEL_CPU_MASK_USER_2, NULL);
+    ReadAhead *a = &ra;
+    if (th >= 0 && sceKernelStartThread(th, sizeof a, &a) < 0) { sceKernelDeleteThread(th); th = -1; }
+  }
   for (uint32_t i = 0; i < h.nblocks; i++) {
     unsigned at = i * LZT_BLOCK, n = bytes - at < LZT_BLOCK ? bytes - at : LZT_BLOCK;
-    if (size[i] > maxin || read_all(fd, in, size[i]) < 0 || lz4_decode(in, size[i], out, n) < 0) goto done;
+    const uint8_t *src = in;
+    if (th >= 0) { sceKernelWaitSema(ra.full, 1, NULL); __sync_synchronize(); if (ra.bad) goto done; src = ra.buf[i & 1]; }
+    else if (read_all(fd, in, size[i]) < 0) goto done;
+    if (lz4_decode(src, size[i], out, n) < 0) goto done;
+    if (th >= 0) sceKernelSignalSema(ra.empty, 1);
     memcpy((char *)pg->mem + at, out, n);
   }
   pg->w = (int)h.w; pg->h = (int)h.h;
@@ -526,17 +563,20 @@ int gfx_page_load(GfxPage *pg, const char *path, int vram, int linear) {
   sceGxmTextureSetMagFilter(&pg->tex, f);
   sceGxmTextureSetUAddrMode(&pg->tex, SCE_GXM_TEXTURE_ADDR_CLAMP);
   sceGxmTextureSetVAddrMode(&pg->tex, SCE_GXM_TEXTURE_ADDR_CLAMP);
-  gfx_tex_count++;
+  __sync_fetch_and_add(&gfx_tex_count, 1);
   pg->vram = vram;
   tex_count(pg, 1);
   r = 0;
 done:
+  if (th >= 0) { ra.stop = 1; __sync_synchronize(); sceKernelSignalSema(ra.empty, 1); sceKernelWaitThreadEnd(th, NULL, NULL); sceKernelDeleteThread(th); }
+  if (ra.full >= 0) sceKernelDeleteSema(ra.full);
+  if (ra.empty >= 0) sceKernelDeleteSema(ra.empty);
   if (r < 0) {
     sceClibPrintf("[gfx] cannot load %s\n", path);
     gfx_tex_failed++;
     if (pg->mem) { gfx_block_free(pg->uid); pg->mem = NULL; }
   }
-  free(size); free(in); free(out);
+  free(size); free(in); free(in2); free(out);
   if (fd >= 0) sceIoClose(fd);
   return r;
 }

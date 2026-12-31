@@ -1,4 +1,4 @@
-"""owncheck.py [vpk]: tries the check of src/owner.h with the PC, Android and demo file, with fakes, without a file, and with one added while the
+"""owncheck.py [vpk [case ...]]: tries the check of src/owner.h with the PC, Android and demo file, with fakes, without a file, and with one added while the
 game asks for it. Three emulator copies side by side. Pictures -> caps/own_<case>.png"""
 import sys,os,shutil,subprocess,time,zipfile,ctypes,re,threading
 P='C:/Users/LocalUser/Documents/vid/WarhammerSurvivorsVita/'; S='C:/Users/LocalUser/AppData/Local/Temp/claude/s/212247788341/scratchpad/perf'; H=os.path.dirname(os.path.abspath(__file__))
@@ -12,7 +12,7 @@ mark=bytes.fromhex('af1bb1fa'); small=mark+'\0'.join(names).encode()+bytes(90000
 C={'none_then_added':(None,'no file',PC),'pc':(PC,'ok',0),'pc_again':('KEEP','ok',0),
    'apk':(APK,'ok',0),'note_without_file':('DROP','no file',0),'demo':(DEMO,'demo',0),
    'demo_with_note':('NOTE',"demo",0),'small_fake':(small,"not the game's file",0),'big_empty':(empty,"not the game's file",0)}
-K=list(C); bad=[]
+K=sys.argv[2:] or list(C); bad=[]
 def run(emu,cases):
     E=S+('/v3k' if emu==0 else '/v3k_%d'%emu); app=E+'/fs/ux0/app/WSUR00001'; data=E+'/fs/ux0/data/WSURV'; own=data+'/global-metadata.dat'
     tag='%s %d'%(os.path.abspath(vpk),os.stat(vpk).st_mtime_ns); st=E+'/installed.txt'
@@ -38,8 +38,12 @@ def run(emu,cases):
         ok=wait('owner: '+want); r='' if ok else 'expected "%s"'%want
         if ok and want!='ok':
             time.sleep(1); grab.window(p.pid,H+'/caps/own_%s.png'%c)
-            if 'textures loaded' in log(): r='went on without a file'
-        if ok and add: shutil.copy(add,own); key(p.pid,0x58); r='' if wait('owner: ok',15) else 'Cross did not check again'
+            if 'menus ready' in log(): r='went on without a file'
+        if ok and add:
+            shutil.copy(add,own); r='Cross did not check again'
+            for i in range(4): # a window that is not in front can miss a key
+                key(p.pid,0x58)
+                if wait('owner: ok',5): r=''; print('Cross worked at press',i+1); break
         if not r and (want=='ok' or add) and not wait('ready state'): r='did not start'
         p.kill(); p.wait()
         if r: bad.append(c)
@@ -57,5 +61,5 @@ def key(pid,v):
     time.sleep(0.25)
     for h in w: U.PostMessageW(h,0x101,v,1|sc<<16|0xC0000000)
 os.makedirs(H+'/caps',exist_ok=True)
-T=[threading.Thread(target=run,args=(i,K[i*3:i*3+3])) for i in range(3)]; [t.start() for t in T]; [t.join() for t in T]
+T=[threading.Thread(target=run,args=(i,K[i*3:i*3+3])) for i in range((len(K)+2)//3)]; [t.start() for t in T]; [t.join() for t in T]
 print('owncheck bad=%d'%len(bad)); sys.exit(bool(bad))

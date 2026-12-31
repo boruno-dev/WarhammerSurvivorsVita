@@ -5,7 +5,6 @@
 #define WALL_FOE 2
 #define WALL_SHOT 4
 #define WALL_ANY 7
-#define WALL_BIAS 4.0f                // Phaser's OVERLAP_BIAS: deeper than this plus the step just made, and a box lets you be
 typedef struct { short shape; signed char ox, oy; } WallRef; // ox, oy: which repeat of the map the shape belongs to
 static WallRef *wall_refs = NULL;
 static int *wall_first = NULL;        // cw * ch + 1
@@ -110,37 +109,43 @@ static int floor_at(float x, float y, int bit) { // is this point on the walkabl
   }
   return wall_floor[gy * coll_cw + gx] & bit;
 }
-// World.separate() of a circle that has just come from (ox, oy) with every wall it meets.
-// Circles: straight out. Boxes: beside the box, back along x or y; at a corner, away from the middle of the box.
-static int wall_push_once(float *x, float *y, float ox, float oy, float r, int who) {
-  float reach = r + 1; int met = 0;
-  WallLook w = wall_look(*x - reach, *y - reach, *x + reach, *y + reach, who);
+// Keeps a circle that has just come from (ox, oy) out of every wall, whatever the angle or the speed.
+// World.separate() of the PC game pushes away from a box's middle at its corners and lets a body be that is more than 4 px
+// in: a hero could sink in at a corner and then walk through. Here it is always straight out of the nearest side.
+static int wall_out(float *x, float *y, float ox, float oy, float r, int who) { // out of the wall it is deepest in
+  float px = 0, py = 0, most = 0.001f; int met = 0;
+  WallLook w = wall_look(*x - r, *y - r, *x + r, *y + r, who);
   while (wall_next(&w)) {
     if (!wall_meets(&w, *x, *y, r)) continue;
-    met++;
-    float W = w.s->w, H = w.s->h, cx = w.x + W * 0.5f, cy = w.y + H * 0.5f, over;
-    if (w.s->circle || ((*x < w.x || *x > w.x + W) && (*y < w.y || *y > w.y + H))) {
-      float dx = cx - *x, dy = cy - *y, d = sqrtf(dx * dx + dy * dy);
-      if (d < 0.001f) continue;
-      if (w.s->circle) over = r + W * 0.5f - d;
-      else { float ex = *x - (*x < cx ? w.x : w.x + W), ey = *y - (*y < cy ? w.y : w.y + H); over = r - sqrtf(ex * ex + ey * ey); }
-      *x -= dx / d * (over + 0.001f); *y -= dy / d * (over + 0.001f);
-      continue;
+    float W = w.s->w, H = w.s->h, dx, dy, over;
+    if (w.s->circle) { dx = *x - w.x - W * 0.5f; dy = *y - w.y - W * 0.5f; over = r + W * 0.5f; }
+    else { dx = *x - clampf(*x, w.x, w.x + W); dy = *y - clampf(*y, w.y, w.y + H); over = r; }
+    float d = sqrtf(dx * dx + dy * dy);
+    if (d > 0.001f) { over -= d; dx /= d; dy /= d; }
+    else if (w.s->circle) { dx = 0; dy = 1; }
+    else { // its middle is in the box: back through the side it came from, else through the nearest
+      float side[4] = {*x - w.x, w.x + W - *x, *y - w.y, w.y + H - *y}; int k = 0;
+      int from[4] = {ox <= w.x, ox >= w.x + W, oy <= w.y, oy >= w.y + H}, any = from[0] | from[1] | from[2] | from[3];
+      for (int i = 1; i < 4; i++) if (any ? from[i] && (!from[k] || side[i] < side[k]) : side[i] < side[k]) k = i;
+      dx = k == 0 ? -1 : k == 1 ? 1 : 0; dy = k == 2 ? -1 : k == 3 ? 1 : 0; over = r + side[k];
     }
-    float mx = *x - ox, my = *y - oy;
-    if (mx > 0) { over = *x + r - w.x; if (over <= mx + WALL_BIAS) *x -= over; }
-    else if (mx < 0) { over = w.x + W - *x + r; if (over <= -mx + WALL_BIAS) *x += over; }
-    if (!wall_meets(&w, *x, *y, r)) continue;
-    if (my > 0) { over = *y + r - w.y; if (over <= my + WALL_BIAS) *y -= over; }
-    else if (my < 0) { over = w.y + H - *y + r; if (over <= -my + WALL_BIAS) *y += over; }
+    met = 1;
+    if (over > most) { most = over; px = dx * over; py = dy * over; }
   }
+  *x += px; *y += py;
   return met;
 }
 static void wall_push(float *x, float *y, float ox, float oy, float r, int who) {
-  if (wall_push_once(x, y, ox, oy, r, who) < 2) return;
-  // pushed out of one into another: once more, and if there is no room at all it stays where it was
-  wall_push_once(x, y, ox, oy, r, who);
-  if (wall_at(*x, *y, r - 1.5f, who) && !wall_at(ox, oy, r - 1.5f, who)) { *x = ox; *y = oy; }
+  float mx = *x - ox, my = *y - oy, far = sqrtf(mx * mx + my * my);
+  int steps = far > r * 0.5f ? (int)(far / (r * 0.5f)) + 1 : 1; // never over a thin wall in one go
+  mx /= (float)steps; my /= (float)steps; *x = ox; *y = oy;
+  for (int s = 0; s < steps; s++) {
+    float bx = *x, by = *y; *x += mx; *y += my;
+    int i = 0;
+    while (i < 6 && wall_out(x, y, bx, by, r, who)) i++;
+    // no room between two walls: it stays where it was
+    if (i > 1 && wall_at(*x, *y, r - 0.5f, who) && !wall_at(bx, by, r - 0.5f, who)) { *x = bx; *y = by; return; }
+  }
 }
 // Clamps on bounded maps only: the others have no edge.
 static float csx(float v) { return coll_open ? v : clampf(v, 60.0f, (float)cur_world_w - 60.0f); }

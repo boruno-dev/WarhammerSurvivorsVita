@@ -159,7 +159,7 @@ static int popup_input(unsigned e) { // the question that was answered with yes,
 static void loading_page(float t) { // Curtain: black, with a nurgling in the corner
   gfx_rect(0, 0, SCREEN_W, SCREEN_H, HEX(0x000000));
   int e = UI_E_Dea_Nurgling_A_i01 + (int)(t * 8.0f) % 4; float s = 45.0f / 42.0f;
-  draw_sprite(ui(e), 904, 515 - ui_h(e) * s * 0.5f, s, s, 0, WHITE);
+  if (ui(e)->data && ui(e)->data->mem) draw_sprite(ui(e), 904, 515 - ui_h(e) * s * 0.5f, s, s, 0, WHITE);
   t_left(801, 497, 18.6f, WHITE, "Loading");
 }
 static void draw_loading(void) { // only the first page of pictures is there at boot
@@ -979,7 +979,7 @@ static void update_menus(float dt) {
     case ST_TITLE: title_input(e); break;
     case ST_HEROSEL: herosel_input(e); break;
     case ST_STAGESEL: stagesel_input(e); break;
-    case ST_LOADING: loading_t += dt; if (loading_t > 1.1f) reset_game(0); break;
+    case ST_LOADING: loading_t += dt; boot_hurry = 1; if (loading_t > 1.1f && boot_ready()) reset_game(0); break;
     case ST_SHOP: shop_input(e); break;
     case ST_OBJECTIVES: objectives_input(e); break;
     case ST_COLLECTION: collection_input(e); break;

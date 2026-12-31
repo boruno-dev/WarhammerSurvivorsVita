@@ -78,6 +78,7 @@ static inline uint16_t gfx_half(float f) {   // for 0 <= f < 2
 // ---- counters
 extern unsigned gfx_draw_calls, gfx_triangles, gfx_state_sets;                          // this frame
 extern unsigned gfx_wait_us;                                                            // this frame: blocked on GPU or display
+extern unsigned gfx_unloaded; extern const GfxPage *gfx_missed;                                                           // since start: draws from a page that is not loaded; must stay 0
 extern unsigned gfx_dropped_quads;                                                      // since start
 #define GFX_VRAM_KB (112u * 1024)   // what the Vita gives a game; the emulator gives more, so gfx_block_alloc holds to it itself
 extern unsigned gfx_mem_kb[2], gfx_mem_top[2], gfx_vram_refused; // all blocks, [0] main [1] video: now and at most

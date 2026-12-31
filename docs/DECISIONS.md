@@ -29,6 +29,8 @@ Each entry: what was decided, why, and what follows from it. Dates are December 
 | 22 | 30 | No coins for an evolution | The PC has no such rule |
 | 23 | 30 | Repository: private; see [REPOSITORY.md](REPOSITORY.md) for what is in it | Asked for as private by Bruno; it holds art and sound that belong to others |
 | 24 | 30 | The game starts only with `global-metadata.dat` from the player's own PC or Android copy (Bruno) | Judged by names inside the file, so that updates do not shut out owners; the demo is refused. It shows that somebody has the files, not that they paid, and it can be removed from the program. The .vpk still contains the original's art and sound, so the check gives no right to pass it on |
+| 25 | 31 | Walls push straight out of the nearest side, not by the PC's own rule | At corners the PC's rule lets a body sink in and then walk through (1,725 of the random test walks, now 0); reported by Bruno |
+| 26 | 31 | Only the pictures and sounds of the menus are loaded before the menus; the rest while the player is in them, and a mission waits for it | Loading took too long on the Vita |
 
 ## Decisions that were taken back
 

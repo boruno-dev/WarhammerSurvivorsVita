@@ -131,13 +131,14 @@ static void fx_pages_home(int silo) {
 }
 static int load_atlas_page(int i) {
   const AtlasPage *a = &ATLAS_PAGES[i];
-  GfxPage *pg = &atlas_pages[i];
+  GfxPage page, *pg = &page; // shown to the game only when it is complete: this may run beside it
   if (gfx_page_load(pg, a->file, a->in_vram && fx_page_silo(i) != SILO_AOS, 1) < 0) return -1;
   if (strstr(a->file, "atlas_bg")) sceGxmTextureSetMagFilter(&pg->tex, SCE_GXM_TEXTURE_FILTER_POINT); // menu art, shown enlarged
   pg->has_shapes = 1;
   pg->wu = gfx_half((float)a->white_x / (float)a->w); pg->wv = gfx_half((float)a->white_y / (float)a->h); pg->wfu = (float)a->white_x / (float)a->w; pg->wfv = (float)a->white_y / (float)a->h;
   pg->du0 = gfx_half((float)a->disc_x / (float)a->w); pg->dv0 = gfx_half((float)a->disc_y / (float)a->h);
   pg->du1 = gfx_half((float)(a->disc_x + ATLAS_DISC) / (float)a->w); pg->dv1 = gfx_half((float)(a->disc_y + ATLAS_DISC) / (float)a->h);
+  void *mem = page.mem; page.mem = NULL; atlas_pages[i] = page; __sync_synchronize(); atlas_pages[i].mem = mem;
   return 0;
 }
 
@@ -905,7 +906,9 @@ static Enemy *nearest_enemy(float x, float y, float maxd2) {
   return best;
 }
 
+static void boot_wait(void);
 static void reset_game(int go_title) {
+  if (!go_title) boot_wait();
   // current stage + its data mods (set before recompute_stats/spawning)
   cur_stage_idx = stage_force >= 0 ? stage_force : selected_stage_idx;
   if (cur_stage_idx < 0 || cur_stage_idx >= STAGE_COUNT_ALL) cur_stage_idx = 0;
@@ -1900,6 +1903,7 @@ static void draw_world(void) {
   if (player_dying) draw_hero_dying();
 }
 
+static volatile int boot_hurry; static int boot_ready(void); static void boot_wait(void); // loading at the start, below
 #include "menus.h"
 
 // ---------------------------------------------------------------- screenshot
@@ -2003,8 +2007,10 @@ static uint32_t rd_u32le(const unsigned char *p) {
 #define MUSIC_MEM (21u * 1024 * 1024)
 static unsigned char *music_mem; static unsigned music_used; static int wav_music; // wav_music: load_wav_sfx puts it there
 static void wav_free(void *p) { if ((unsigned char *)p < music_mem || (unsigned char *)p >= music_mem + MUSIC_MEM || !music_mem) free(p); }
+static SceUID boot_thread = -1;
+static int on_loader(void) { return sceKernelGetThreadId() == boot_thread; }
 static void *wav_alloc(unsigned n) {
-  if (!wav_music) return malloc(n);
+  if (!wav_music || on_loader()) return malloc(n);
   if (!music_mem) {
     SceUID id = sceKernelAllocMemBlock("music", SCE_KERNEL_MEMBLOCK_TYPE_USER_MAIN_PHYCONT_RW, MUSIC_MEM, NULL); void *m = NULL;
     if (id >= 0 && sceKernelGetMemBlockBase(id, &m) >= 0) music_mem = (unsigned char *)m; else { log_line("music: no block of its own (%08x)", (unsigned)id); wav_music = 0; }
@@ -2050,7 +2056,7 @@ static int load_wav_sfx(const char *path, SfxClip *out) {
     wav_free(buf);
     return -1;
   }
-  out->base = buf; out->samples = (unsigned char *)data; out->align = align; out->frames = fact;
+  out->base = buf; out->align = align; out->frames = fact; __sync_synchronize(); out->samples = (unsigned char *)data; // with samples it can be played
   return 0;
 }
 
@@ -2211,16 +2217,51 @@ static void sfx_trigger_wep(int wid) {
   if (ws < 0 || !wsfx_clips[ws].samples) sfx_trigger(SFX_FIRE); else sfx_start(SFX_COUNT + ws, SFX_FIRE);
 }
 
-static int sfx_init(void) {
-  int fails = 0;
-  for (int i = 0; i < SFX_COUNT; i++)
-    fails += load_wav_sfx(SFX_FILES[i], &sfx_clips[i]) < 0;
-  int wfails = 0;
-  for (int i = 0; i < WSFX_COUNT; i++) {
+// ---------------------------------------------------------------- loading at the start
+// The menus need five of the pages. The rest and the sounds are read while the player is in the menus; a mission waits for them.
+static volatile int boot_step = 0, boot_quit = 0, boot_hurry = 0; // boot_step: 1 the menus can be shown, 2 everything is there
+static int boot_bad = 0, boot_hold = 0; static unsigned boot_ms[4];
+static int menu_page(int i) { const char *f = ATLAS_PAGES[i].file; return strstr(f, "core") || strstr(f, "ui") || strstr(f, "menu") || strstr(f, "bg"); }
+static int menu_sound(int i) {
+  static const short m[] = {SFX_POPUP_HIDE, SFX_POPUP_SHOW, SFX_PRESS_ANY, SFX_SILO_40K, SFX_SILO_AOS, SFX_SILO_GO_40K, SFX_SILO_GO_AOS, SFX_UI_BACK, SFX_UI_BUY, SFX_UI_CHECK_OFF, SFX_UI_CHECK_ON, SFX_UI_CONFIRM,
+    SFX_UI_DENY, SFX_UI_HOVER, SFX_UI_OPT_DOWN, SFX_UI_OPT_UP, SFX_UI_RANK_DOWN, SFX_UI_RANK_MAX, SFX_UI_RANK_OFF, SFX_UI_RANK_ON, SFX_UI_RANK_UP, SFX_UI_SEAL, SFX_UI_SELECT, SFX_UI_START, SFX_UI_UNSEAL};
+  for (unsigned k = 0; k < sizeof m / sizeof *m; k++) if (m[k] == i) return 1;
+  return 0;
+}
+static int boot_main(SceSize args, void *argp) {
+  (void)args; (void)argp;
+  uint64_t t0 = sceKernelGetProcessTimeWide();
+  #define BOOT_MS(k) (boot_ms[k] = (unsigned)((sceKernelGetProcessTimeWide() - t0) / 1000))
+  for (int i = 1; i < ATLAS_PAGE_COUNT && !boot_quit; i++) if (menu_page(i)) boot_bad += load_atlas_page(i) < 0;
+  BOOT_MS(0);
+  for (int i = 0; i < SFX_COUNT && !boot_quit; i++) if (menu_sound(i)) boot_bad += load_wav_sfx(SFX_FILES[i], &sfx_clips[i]) < 0;
+  BOOT_MS(1); __sync_synchronize(); boot_step = 1;
+  while (boot_hold && !boot_hurry && !boot_quit) sceKernelDelayThread(10000); // test hook "slowload"
+  for (int i = 1; i < ATLAS_PAGE_COUNT && !boot_quit; i++) if (!menu_page(i)) boot_bad += load_atlas_page(i) < 0;
+  BOOT_MS(2);
+  for (int i = 0; i < SFX_COUNT && !boot_quit; i++) if (!menu_sound(i)) boot_bad += load_wav_sfx(SFX_FILES[i], &sfx_clips[i]) < 0;
+  for (int i = 0; i < WSFX_COUNT && !boot_quit; i++) {
     char wp[32];
     snprintf(wp, sizeof(wp), "app0:wsfx_%d.wav", i);
-    wfails += load_wav_sfx(wp, &wsfx_clips[i]) < 0;
+    boot_bad += load_wav_sfx(wp, &wsfx_clips[i]) < 0;
   }
+  BOOT_MS(3); __sync_synchronize(); boot_step = 2;
+  return 0;
+}
+static void boot_start(void) {
+  boot_thread = sceKernelCreateThread("boot_load", boot_main, 0xA8, 64 * 1024, 0, SCE_KERNEL_CPU_MASK_USER_1, NULL);
+  if (boot_thread < 0 || sceKernelStartThread(boot_thread, 0, NULL) < 0) { boot_thread = -1; boot_main(0, NULL); }
+}
+static int boot_ready(void) { // everything is there; says so once in the log
+  static int told = 0;
+  if (boot_step < 2) return 0;
+  if (!told) { told = 1; log_line("all loaded failures=%d unloaded_draws=%u video_kb=%u main_kb=%u; after ms: menu pictures %u, menu sounds %u, all pictures %u, all sounds %u", boot_bad, gfx_unloaded, gfx_tex_cdram_kb, gfx_tex_main_kb, boot_ms[0], boot_ms[1], boot_ms[2], boot_ms[3]); }
+  return 1;
+}
+static void boot_wait(void) { if (boot_hold) return; boot_hurry = 1; while (!boot_ready()) sceKernelDelayThread(5000); }
+static void boot_end(void) { boot_quit = 1; if (boot_thread >= 0) sceKernelWaitThreadEnd(boot_thread, NULL, NULL); }
+
+static int sfx_init(void) {
   set_music_track(0);
   for (int v = 0; v < SFX_VOICES; v++) sfx_voices[v] = (SfxVoice){.clip = -1};
   memset(sfx_last, 0, sizeof(sfx_last));
@@ -2228,7 +2269,7 @@ static int sfx_init(void) {
   sfx_port = sceAudioOutOpenPort(SCE_AUDIO_OUT_PORT_TYPE_MAIN, SFX_GRAIN, SFX_RATE,
                                  SCE_AUDIO_OUT_MODE_STEREO);
   if (sfx_port < 0) {
-    log_line("sfx: sceAudioOutOpenPort failed (%d), continuing silent (load failures=%d)", sfx_port, fails);
+    log_line("sfx: sceAudioOutOpenPort failed (%d), continuing silent", sfx_port);
     sfx_port = -1;
     return -1;
   }
@@ -2240,11 +2281,7 @@ static int sfx_init(void) {
     return -1;
   }
   sceKernelStartThread(sfx_thread, 0, NULL);
-  log_line("sfx ready: port=%d thread=%d load_failures=%d wsfx=%d wsfx_failures=%d frames=[fire=%d hit=%d hurt=%d pickup=%d levelup=%d boss=%d boom=%d]",
-    sfx_port, (int)sfx_thread, fails, WSFX_COUNT, wfails,
-    sfx_clips[SFX_FIRE].frames, sfx_clips[SFX_HIT].frames, sfx_clips[SFX_HURT].frames,
-    sfx_clips[SFX_PICKUP].frames, sfx_clips[SFX_LEVELUP].frames, sfx_clips[SFX_BOSS].frames,
-    sfx_clips[SFX_BOOM].frames);
+  log_line("sfx ready: port=%d thread=%d", sfx_port, (int)sfx_thread);
   return 0;
 }
 
@@ -2319,7 +2356,7 @@ static void perf_write(void) {
   for (int i = 0; i < MAX_GEMS; i++) if (gems[i].alive) { HASHF(gems[i].x); HASHF(gems[i].y); }
   HASHF(P.x); HASHF(P.y); HASHF(P.hp);
   log_line("SIMHASH %08x rng=%08x kills=%d", (unsigned)h, (unsigned)rng_state, kills);
-  log_line("TEXMEM count=%u failed=%u cdram_kb=%u main_kb=%u; with buffers: video %u KB now, %u at most, of %u, refused %u times; main %u KB at most; heap %u of %u KB", gfx_tex_count, gfx_tex_failed, gfx_tex_cdram_kb, gfx_tex_main_kb,
+  log_line("TEXMEM unloaded_draws=%u count=%u failed=%u cdram_kb=%u main_kb=%u; with buffers: video %u KB now, %u at most, of %u, refused %u times; main %u KB at most; heap %u of %u KB", gfx_unloaded, gfx_tex_count, gfx_tex_failed, gfx_tex_cdram_kb, gfx_tex_main_kb,
     gfx_mem_kb[1], gfx_mem_top[1], GFX_VRAM_KB, gfx_vram_refused, gfx_mem_top[0], (unsigned)mallinfo().uordblks / 1024, _newlib_heap_size_user / 1024);
   if (!perf_rec || perf_n < 1) return;
   log_line("PERF frames=%d", perf_n);
@@ -2459,16 +2496,17 @@ int main(void) {
     sceKernelExitProcess(1);
     return 1;
   }
+  boot_hold = dev_mode && sceIoGetstat(DATA_DIR "/slowload", &(SceIoStat){0}) >= 0;
+  boot_start();
   if (!own_gate()) { log_line("exit clean: no copy of the game"); sceKernelExitProcess(0); return 0; }
-  for (int i = 1; i < ATLAS_PAGE_COUNT; i++) {
+  while (!boot_step) {
     gfx_begin(0);
     draw_loading();
     font_flush();
     gfx_end();
     gfx_present();
-    lt += load_atlas_page(i) < 0;
   }
-  log_line("textures loaded failures=%d pages=%d video_kb=%u main_kb=%u in %u ms", lt, ATLAS_PAGE_COUNT,
+  log_line("menus ready failures=%d unloaded_draws=%u pages=%d video_kb=%u main_kb=%u in %u ms", lt, gfx_unloaded, ATLAS_PAGE_COUNT,
     gfx_tex_cdram_kb, gfx_tex_main_kb, (unsigned)((sceKernelGetProcessTimeWide() - t_boot) / 1000));
   sfx_init();
 
@@ -2496,6 +2534,7 @@ int main(void) {
   int shot_done = 0, held = 0;
 
   while (1) {
+    if (gfx_missed) { static unsigned seen; int pg = (int)((const GfxPage *)gfx_missed - atlas_pages); gfx_missed = NULL; if (pg >= 0 && pg < 32 && !(seen >> pg & 1)) { seen |= 1u << pg; log_line("MISSED page %d in state %d", pg, state); } }
     uint64_t now = sceKernelGetProcessTimeWide();
     float dt;
     if (autotest || hold_mode || film_mode || tour_n || demo_on) {
@@ -2588,8 +2627,9 @@ int main(void) {
   }
 
   perf_write();
-  log_line("exit clean frames=%d draw_calls=%u tris=%u vertex_kb=%u/%u", frame_no,
+  log_line("exit clean unloaded_draws=%u frames=%d draw_calls=%u tris=%u vertex_kb=%u/%u", gfx_unloaded, frame_no,
     gfx_draw_calls, gfx_triangles, gfx_frame_used() / 1024, gfx_frame_capacity() / 1024);
+  boot_end();
   bg_finish();
   sfx_fini();
   gfx_term();
