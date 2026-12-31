@@ -11,6 +11,7 @@ def one(emu,jobs):
     if not (os.path.exists(stamp) and open(stamp).read()==tag):
         shutil.rmtree(app,ignore_errors=True); os.makedirs(app); zipfile.ZipFile(vpk).extractall(app); open(stamp,"w").write(tag)
     shutil.rmtree(data,ignore_errors=True); os.makedirs(data)
+    shutil.copy('C:/Users/LocalUser/Downloads/Warhammer.Survivors.v2.1.6/WarhammerSurvivors_Data/il2cpp_data/Metadata/global-metadata.dat',data) # src/owner.h asks for it
     open(os.path.join(data,"dev"),"w").close(); open(os.path.join(data,"film"),"w").write("\n".join(" ".join(map(str,j)) for j in jobs))
     c=open(os.path.join(E,"config.yml"),encoding="utf8").read()
     for k,v in (("disable-surface-sync","false"),("v-sync","false"),("audio-volume","0"),("pref-path",fs.replace("\\","/")+"/"),("backend-renderer","Vulkan"),("initial-setup","true"),("show-welcome","false"),("check-for-updates-mode","0"),("discord-rich-presence","false")): c=re.sub(r"(?m)^%s:.*"%k,"%s: %s"%(k,v),c)

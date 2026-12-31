@@ -27,6 +27,11 @@ The finished `.vpk` is under the repository's Releases. Art and sound belong to 
 ### On a real PS Vita (HENkaku/h-encore + VitaShell)
 1. Copy `build/WarhammerSurvivorsVita.vpk` to the Vita (VitaShell USB or FTP).
 2. Install it from VitaShell → LiveArea. Launch **Warhammer Survivors Vita**.
+3. The game asks for one file from your own copy of Warhammer Survivors: copy `global-metadata.dat` (27 MB) to `ux0:data/WSURV/` and press Cross. It has to stay there.
+   - PC: `WarhammerSurvivors_Data/il2cpp_data/Metadata/` in the folder of the game.
+   - Android: `assets/bin/Data/Managed/Metadata/` inside the .apk (open it like a .zip).
+
+   The free demo's file is refused. Checked with PC 2.1.6 and Android 3.0.1; others are accepted if they still have half of the names `src/owner.h` looks for.
 
 ### In Vita3K
 In Vita3K use File > Install .vpk and pick `build/WarhammerSurvivorsVita.vpk`.
@@ -205,6 +210,7 @@ and without the weapon they need), `skillcheck`, `bulletcheck`, `rescheck` (resi
 `soundcheck` (the sounds of pickups and exploding enemies, as `SFX` lines),
 `musiccheck` (then `python tools/dev/musiccheck.py`), `runcheck@<mission>` (a whole
 mission; "bad" counts enemies far away, normal for guards and swarms left behind).
+`tools/dev/owncheck.py [vpk]` tries the ownership check (`src/owner.h`) with the PC, Android and demo file, with fakes and without a file. The other test tools put the PC's file in place themselves.
 Example: `python tools/dev/tour.py -v build/WarhammerSurvivorsVita.vpk fincheck:5`.
 `tools/dev/seam.py <project> <stage 0-15>` tests the turned map tiles.
 

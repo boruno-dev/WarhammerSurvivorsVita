@@ -1,368 +1,103 @@
-save loaded: coins 0 / 0, objectives 0, victories 0 / 0
+save loaded: coins 48250 / 48250, objectives 0, victories 0 / 0
+objective complete: WS_40K_Rescue_Kozlowski
+objective complete: WS_40K_Encounter_ExtremisBosses
+objective complete: WS_40K_UnlockAll_StandardCharacters
+objective complete: WS_40K_Collect_HellfireAmmo
+objective complete: WS_40K_Collect_Auspex
+objective complete: WS_40K_Collect_CodexAstartes
+objective complete: WS_40K_Collect_MunitorumDataslate
+objective complete: WS_40K_Collect_TomeOfEctolades
+objective complete: WS_40K_Collect_SignumArray
+objective complete: WS_40K_Collect_TacticalRock
+objective complete: WS_40K_Collect_MaelstromKey
+objective complete: WS_40K_Collect_BookOfTzeentch
+objective complete: WS_40K_Collect_BookOfWoe
+objective complete: WS_40K_Collect_ArdCoat
+objective complete: WS_40K_Rescue_Any
+objective complete: WS_40K_Rescue_LegendOfCatachan
+objective complete: WS_40K_Rescue_Any_LaudHailer
+objective complete: WS_40K_Rescue_K9
+objective complete: WS_40K_Rescue_CommissarYarrick
+objective complete: WS_40K_Rescue_SaintCelestine
+objective complete: WS_40K_Rescue_MarneusCalgar
+objective complete: WS_40K_Collect_GyrotemporalVault
+objective complete: WS_40K_Unlock_EavyMetal
+objective complete: WS_40K_Collect_EmperorsTarot_2
+objective complete: WS_40K_Collect_EmperorsTarot_1
+objective complete: WS_40K_Buy_Teleportarium
+objective complete: WS_40K_Buy_BrokenSword
+objective complete: WS_40K_Buy_HuntingTrap
+objective complete: WS_40K_Activate_AstropathicRelay_DeathWorldInvasion
+objective complete: WS_40K_Activate_AstropathicRelay_HobbyTable
+objective complete: WS_40K_Activate_AstropathicRelay_ImperialBastion
+objective complete: WS_40K_Activate_AstropathicRelay_ImperialShipyard
+objective complete: WS_40K_Activate_AstropathicRelay_OrkStronghold
+objective complete: WS_40K_Activate_AstropathicRelay_Gallowdark
+objective complete: WS_40K_UnlockAll_StandardEvolution
+objective complete: WS_40K_Collect_Relics
+objective complete: WS_40K_UnlockAll_StandardEvolution_2
+objective complete: WS_40K_CollectAll_EmperorsTarot
+objective complete: WS_40K_Activate_AstropathicRelay_All
+objective complete: WS_AOS_Rescue_Callis
+objective complete: WS_AOS_Encounter_ExtremisBosses
+objective complete: WS_AOS_Collect_ChronomanticCog
+objective complete: WS_AOS_Collect_Warscroll
+objective complete: WS_AOS_Collect_CreaturaMythologica
+objective complete: WS_AOS_Collect_MasterRune
+objective complete: WS_AOS_Collect_CartoArcanobulum
+objective complete: WS_AOS_Collect_TacticalRock
+objective complete: WS_AOS_Collect_Arcanoscope
+objective complete: WS_AOS_Collect_Amberbone
+objective complete: WS_AOS_Collect_EyeOfTzeentch
+objective complete: WS_AOS_Collect_Glimmering
+objective complete: WS_AOS_Collect_Ardcoat
+objective complete: WS_AOS_Rescue_Any
+objective complete: WS_AOS_Rescue_Toll
+objective complete: WS_AOS_Rescue_Gotrek
+objective complete: WS_AOS_Rescue_Oxenhammer
+objective complete: WS_AOS_Rescue_Ulgromthier
+objective complete: WS_AOS_Rescue_Verentia
+objective complete: WS_AOS_Collect_QuicksilverDraught
+objective complete: WS_AOS_Collect_WarpstoneCharm
+objective complete: WS_AOS_Unlock_EavyMetal
+objective complete: WS_AOS_Collect_CelestialOrrery_2
+objective complete: WS_AOS_Collect_CelestialOrrery_1
+objective complete: WS_AOS_Collect_AtmosphericAnatomiser
+objective complete: WS_AOS_Buy_BrokenSword
+objective complete: WS_AOS_Buy_HuntingTrap
+objective complete: WS_AOS_UnlockAll_StandardEvolution
+objective complete: WS_AOS_CollectAll_CelestialArcanas
 stage banners missing=0 (fallback rects drawn for those)
-textures loaded failures=0 pages=18 video_kb=79872 main_kb=165888 in 4393 ms
+owner: names=8 of 8 demo=0 read=27230 of 27230 kb in 545 ms
+owner: ok
+textures loaded failures=0 pages=18 video_kb=79872 main_kb=165888 in 8677 ms
 music: track app0:music_0.wav (stage 0)
 sfx ready: port=1 thread=1073741915 load_failures=0 wsfx=78 wsfx_failures=0 frames=[fire=37125 hit=3185 hurt=6998 pickup=52302 levelup=239587 boss=229720 boom=22992]
-boot dev=1 autotest=0 (file=0) stick=120,124
+boot dev=1 autotest=0 (file=0) stick=127,127
 walls: stage 0, 64x64 cells, repeats 1, 83 shapes in 770 places, walkable 0 flyable 0 runs
 map mesh: stage 0 quads=7544 chunks=4x4 353 KB
 stage 0: Imperial Bastion (timelimit=1500s clock=1 pspd=1.35 espd=1.25 gold=1.3 hp=1 zoom=1.15 camscale=1.193 destr=0)
-reset hero=Malum Caedo weapon=Chainsword lv=1 player_level=1 hp=120 speed=111 magnet=30 pos=908,1050 open=1 roam=0
+reset hero=Malum Caedo weapon=Chainsword lv=1 player_level=1 hp=135 speed=121 magnet=40 pos=908,1050 open=1 roam=0
 hero death atlas hero=0 app0:hdeath0.lzt load=0
-map objects: 15 of 28
-effects of universe 1 in video memory: 8 pages moved in 49 ms, video_kb=77824 main_kb=168960
+map objects: 20 of 28
+effects of universe 1 in video memory: 8 pages moved in 67 ms, video_kb=77824 main_kb=168960
 walls: stage 6, 64x64 cells, repeats 1, 43 shapes in 371 places, walkable 0 flyable 0 runs
 map mesh: stage 6 quads=4931 chunks=4x4 231 KB
 music: track app0:music_6.wav (stage 6)
 stage 6: The Great Parch (timelimit=1500s clock=1 pspd=1.1 espd=1.1 gold=1 hp=1 zoom=1.15 camscale=1.193 destr=3)
-reset hero=Neave Blacktalon weapon=Tempest Axes lv=1 player_level=1 hp=100 speed=109 magnet=30 pos=1285,1468 open=1 roam=0
+reset hero=Neave Blacktalon weapon=Tempest Axes lv=1 player_level=1 hp=112 speed=117 magnet=40 pos=1285,1468 open=1 roam=0
 hero death atlas hero=22 app0:hdeath22.lzt load=0
-map objects: 14 of 23
-evolved: Chainsword -> Eviscerator Chainsword
-chest: 1 prizes, 81 coins, first Eviscerator Chainsword
-objective complete: WS_AOS_Survive_Small
-objective complete: WS_AOS_Collect_Warscroll
-objective complete: WS_Shared_Evolve_AnyWeapon
-evolved: Lasgun -> Meltagun
-chest: 1 prizes, 82 coins, first Meltagun
-objective complete: WS_AOS_Collect_Chests
-evolved: Boltgun -> Heavy Bolter
-chest: 1 prizes, 107 coins, first Heavy Bolter
-evolved: Shield of Faith -> Emperor's Wrath
-chest: 1 prizes, 67 coins, first Emperor's Wrath
-evolved: Flamer -> Heavy Flamer
-chest: 1 prizes, 113 coins, first Heavy Flamer
-evolved: Combat Shotgun -> Executioner shotgun
-chest: 1 prizes, 88 coins, first Executioner shotgun
-evolved: Whirlwind Battery -> Orbital Bombardment
-chest: 1 prizes, 103 coins, first Orbital Bombardment
-evolved: Frag Grenade -> Ripper Pistol
-chest: 1 prizes, 94 coins, first Ripper Pistol
-evolved: Mechanical Bite -> Remote Detonation
-chest: 1 prizes, 92 coins, first Remote Detonation
-evolved: Power Klaw -> Bale Eye
-chest: 1 prizes, 89 coins, first Bale Eye
-evolved: Power Fist -> Gauntlets Of Ultramar
-chest: 1 prizes, 110 coins, first Gauntlets Of Ultramar
-evolved: Ardent Blade -> Weapon of the Matriarch
-chest: 1 prizes, 78 coins, first Weapon of the Matriarch
-objective complete: WS_AOS_ReachWeaponLevel_TacticalRock
-objective complete: WS_AOS_Collect_TacticalRock
-evolved: Storm Bolter -> Assault Cannon
-chest: 1 prizes, 102 coins, first Assault Cannon
-evolved: Battle Cannon -> Side Sponsons
-chest: 1 prizes, 109 coins, first Side Sponsons
-evolved: Spear of the Faithful -> Thorn of the White Rose
-chest: 1 prizes, 99 coins, first Thorn of the White Rose
-evolved: Crozius Arcanum -> Benediction of Fury
-chest: 1 prizes, 108 coins, first Benediction of Fury
-evolved: Smite -> Fury of the Ancients
-chest: 1 prizes, 105 coins, first Fury of the Ancients
-objective complete: WS_AOS_Collect_Ardcoat
-evolved: Fidelis -> Purgator Mirabilis
-chest: 1 prizes, 85 coins, first Purgator Mirabilis
-evolved: Tempest Axes -> Whirlwind Axes
-chest: 1 prizes, 75 coins, first Whirlwind Axes
-objective complete: WS_AOS_Evolve_TempestAxes
-evolved: Brace of Pistols -> Duelling Pistols
-chest: 1 prizes, 65 coins, first Duelling Pistols
-objective complete: WS_AOS_Evolve_BraceOfPistols
-evolved: Nebulous Sea-Fog -> Aquatic Illusions
-chest: 1 prizes, 72 coins, first Aquatic Illusions
-objective complete: WS_AOS_Evolve_NebulousSeaFog
-evolved: Fusil-Cannon -> Long-Fusil
-chest: 1 prizes, 85 coins, first Long-Fusil
-evolved: Boltstorm Pistol -> Typhoon Crossbow
-chest: 1 prizes, 114 coins, first Typhoon Crossbow
-objective complete: WS_AOS_ReachWeaponLevel_BoltstormPistol
-objective complete: WS_AOS_Evolve_BoltstormPistol
-evolved: Grandblade -> Celestial Greatsword
-chest: 1 prizes, 75 coins, first Celestial Greatsword
-objective complete: WS_AOS_Evolve_Grandblade
-evolved: Cyclone Sword -> Voice of the God-King
-chest: 1 prizes, 111 coins, first Voice of the God-King
-objective complete: WS_AOS_Evolve_CycloneSword
-evolved: Flintlock Pistols -> Aqshian Firestakes
-chest: 1 prizes, 110 coins, first Aqshian Firestakes
-objective complete: WS_AOS_Evolve_FlintlockPistol
-evolved: Fyrestorm Greataxe -> Zangrom-Thaz
-chest: 1 prizes, 109 coins, first Zangrom-Thaz
-objective complete: WS_AOS_Collect_MasterRune
-objective complete: WS_AOS_Evolve_FyrestormGreataxe
-evolved: Stormcharged Warhammer -> Uskavar the Sunderer
-chest: 1 prizes, 107 coins, first Uskavar the Sunderer
-objective complete: WS_AOS_Evolve_StormchargedWarhammer
-objective complete: WS_AOS_Evolve_StormchargedWarhammer_2
-evolved: Brazier Staff -> Master of Runes
-chest: 1 prizes, 91 coins, first Master of Runes
-objective complete: WS_AOS_Evolve_BrazierStaff
-evolved: Twin-Tailed Cat -> Enchanted Glove
-chest: 1 prizes, 135 coins, first Enchanted Glove
-objective complete: WS_AOS_Evolve_TwinTailedCat
-evolved: Uskavar the Sunderer -> Ghal Maraz
-chest: 1 prizes, 108 coins, first Ghal Maraz
-objective complete: WS_AOS_Evolve_UskavarTheSunderer
-objective complete: WS_AOS_Evolve_UskavarTheSunderer_2
-evolved: Blade of the High Heavens -> Thengavar
-chest: 1 prizes, 72 coins, first Thengavar
-objective complete: WS_AOS_Evolve_BladeOfTheHighHeavens
-evolved: Poisoned Throwing Knives -> Bladed Vortex
-chest: 1 prizes, 71 coins, first Bladed Vortex
-objective complete: WS_AOS_Evolve_PoisonedThrowingKnives
-objective complete: WS_Shared_Collect_Currency_InRun
-evolved: Rope & Grapnel -> Ghost of Rhea
-chest: 1 prizes, 87 coins, first Ghost of Rhea
-objective complete: WS_AOS_Evolve_RopeAndGrapnel
-evolved: Mystical Ward -> Warding Lantern
-chest: 1 prizes, 96 coins, first Warding Lantern
-objective complete: WS_AOS_Evolve_MysticalWard
-evolved: Nuln Oil -> Mordant Earth
-chest: 1 prizes, 71 coins, first Mordant Earth
-objective complete: WS_AOS_Evolve_NulnOil
-evolved: D6 Dice -> Sustained Fire Dice
-chest: 1 prizes, 109 coins, first Sustained Fire Dice
-objective complete: WS_AOS_Evolve_D6Dice
-objective complete: WS_AOS_UnlockAll_StandardEvolution
-evolved: Storm Eagle Rocket -> Deathstrike Missile
-chest: 1 prizes, 86 coins, first Deathstrike Missile
-EVO 38 of 38 evolutions happen
-ready state=11 xp_next=50
-milestone t=212s kills=148 level=9 hp=142 enemies=0
-boss Clanrat (at 60s) spawned at time=212s hp=400 speed=23 chest=1
-boss Clanrat (at 180s) spawned at time=212s hp=600 speed=30 chest=0
-13 guards at map object 13
-milestone t=212s kills=148 level=9 hp=142 enemies=103
-milestone t=212s kills=148 level=9 hp=142 enemies=103
-milestone t=212s kills=148 level=9 hp=142 enemies=103
-milestone t=212s kills=148 level=9 hp=142 enemies=103
-milestone t=212s kills=148 level=9 hp=142 enemies=103
-milestone t=212s kills=148 level=9 hp=142 enemies=103
-TOUR 0 evocheck state=11
-effects of universe 0 in video memory: 8 pages moved in 50 ms, video_kb=79872 main_kb=166400
-walls: stage 0, 64x64 cells, repeats 1, 83 shapes in 770 places, walkable 0 flyable 0 runs
-map mesh: stage 0 quads=7544 chunks=4x4 353 KB
-music: track app0:music_0.wav (stage 0)
-stage 0: Imperial Bastion (timelimit=1500s clock=1 pspd=1.35 espd=1.25 gold=1.3 hp=1 zoom=1.15 camscale=1.193 destr=0)
-reset hero=Malum Caedo weapon=Chainsword lv=1 player_level=1 hp=120 speed=111 magnet=30 pos=908,1050 open=1 roam=0
-hero death atlas hero=0 app0:hdeath0.lzt load=0
-map objects: 15 of 28
-walls: stage 13, 124x128 cells, repeats 1, 0 shapes in 0 places, walkable 0 flyable 0 runs
-map mesh: stage 13 quads=16862 chunks=8x8 790 KB
-music: track app0:music_13.wav (stage 13)
-stage 13: Perils of the Warp (timelimit=1800s clock=1 pspd=1 espd=1 gold=1 hp=1 zoom=2.3 camscale=1.193 destr=0)
-reset hero=Malum Caedo weapon=Chainsword lv=1 player_level=1 hp=171 speed=82 magnet=30 pos=975,1525 open=1 roam=0
-hero death atlas hero=0 app0:hdeath0.lzt load=0
-map objects: 2 of 2
-finale 1 begins, relics put aside
-FIN phase 0 after 0 s
-finale 1: phase 1 at 26s (level 1, 1 weapons, 0 followers, kills 0)
-FIN phase 1 after 26 s
-finale 1: phase 2 at 30s (level 1, 1 weapons, 0 followers, kills 0)
-FIN phase 2 after 31 s
-milestone t=30s kills=0 level=1 hp=171 enemies=26
-LEVEL UP -> level 2, choices: D6 Dice | Boltgun | Chainsword | 
-choice applied: Chainsword (weapons=1 hp=171/171 might=1.15)
-LEVEL UP -> level 3, choices: Gauntlet | Nuln Oil | Boltgun | 
-choice applied: Nuln Oil (weapons=2 hp=171/171 might=1.18)
-LEVEL UP -> level 4, choices: Boltgun | Chainsword | Nuln Oil | 
-choice applied: Chainsword (weapons=2 hp=171/171 might=1.18)
-LEVEL UP -> level 5, choices: D6 Dice | Liquid Green Stuff | Nuln Oil | 
-choice applied: Nuln Oil (weapons=2 hp=171/171 might=1.18)
-LEVEL UP -> level 6, choices: Nuln Oil | Liquid Green Stuff | Chainsword | 
-choice applied: Nuln Oil (weapons=2 hp=171/171 might=1.18)
-LEVEL UP -> level 7, choices: Boltgun | Liquid Green Stuff | D6 Dice | 
-choice applied: Boltgun (weapons=3 hp=171/171 might=1.21)
-LEVEL UP -> level 8, choices: Gauntlet | D6 Dice | Nuln Oil | 
-choice applied: Nuln Oil (weapons=3 hp=171/171 might=1.21)
-LEVEL UP -> level 9, choices: Liquid Green Stuff | Chainsword | Boltgun | 
-choice applied: Chainsword (weapons=3 hp=171/171 might=1.21)
-LEVEL UP -> level 10, choices: Chainsword | D6 Dice | Boltgun | 
-choice applied: Chainsword (weapons=3 hp=171/171 might=1.31)
-LEVEL UP -> level 11, choices: Nuln Oil | D6 Dice | Boltgun | 
-choice applied: Nuln Oil (weapons=3 hp=171/171 might=1.31)
-LEVEL UP -> level 12, choices: Gauntlet | Liquid Green Stuff | Chainsword | 
-choice applied: Chainsword (weapons=3 hp=171/171 might=1.31)
-LEVEL UP -> level 13, choices: Liquid Green Stuff | Nuln Oil | Boltgun | 
-choice applied: Nuln Oil (weapons=3 hp=171/171 might=1.31)
-LEVEL UP -> level 14, choices: Chainsword | Liquid Green Stuff | Boltgun | 
-choice applied: Chainsword (weapons=3 hp=171/171 might=1.31)
-LEVEL UP -> level 15, choices: Liquid Green Stuff | Chainsword | Nuln Oil | 
-choice applied: Chainsword (weapons=3 hp=171/171 might=1.31)
-LEVEL UP -> level 16, choices: Gauntlet | Nuln Oil | Boltgun | 
-choice applied: Nuln Oil (weapons=3 hp=171/171 might=1.31)
-LEVEL UP -> level 17, choices: Boltgun | Gauntlet | Nuln Oil | 
-choice applied: Boltgun (weapons=3 hp=171/171 might=1.31)
-LEVEL UP -> level 18, choices: D6 Dice | Liquid Green Stuff | Boltgun | 
-choice applied: Boltgun (weapons=3 hp=171/171 might=1.31)
-LEVEL UP -> level 19, choices: Nuln Oil | Liquid Green Stuff | Boltgun | 
-choice applied: Nuln Oil (weapons=3 hp=171/171 might=1.31)
-LEVEL UP -> level 20, choices: Gauntlet | Liquid Green Stuff | Boltgun | 
-choice applied: Boltgun (weapons=3 hp=171/171 might=1.41)
-LEVEL UP -> level 21, choices: D6 Dice | Boltgun | Gauntlet | 
-choice applied: Boltgun (weapons=3 hp=171/171 might=1.41)
-LEVEL UP -> level 22, choices: Gauntlet | D6 Dice | Boltgun | 
-choice applied: Boltgun (weapons=3 hp=171/171 might=1.41)
-LEVEL UP -> level 23, choices: Liquid Green Stuff | D6 Dice | Boltgun | 
-choice applied: Boltgun (weapons=3 hp=171/171 might=1.41)
-LEVEL UP -> level 24, choices: Boltgun | Liquid Green Stuff | Gauntlet | 
-choice applied: Boltgun (weapons=3 hp=171/171 might=1.41)
-finale 1: phase 3 at 60s (level 24, 3 weapons, 0 followers, kills 75)
-Trooper Kozlowski follows with Lasgun
-FIN phase 3 after 78 s
-milestone t=60s kills=75 level=24 hp=171 enemies=110
-LEVEL UP -> level 25, choices: Liquid Green Stuff | D6 Dice | Gauntlet | 
-choice applied: D6 Dice (weapons=4 hp=171/171 might=1.44)
-milestone t=90s kills=258 level=25 hp=147 enemies=59
-finale 1: phase 4 at 90s (level 25, 4 weapons, 1 followers, kills 258)
-Brother Luca follows with Boltgun
-FIN phase 4 after 109 s
-milestone t=120s kills=400 level=25 hp=167 enemies=82
-finale 1: phase 5 at 135s (level 25, 4 weapons, 2 followers, kills 444)
-Trooper Kozlowski follows with Lasgun
-Brother Luca follows with Boltgun
-FIN phase 5 after 154 s
-finale: the Manreaper takes Trooper Kozlowski
-milestone t=150s kills=557 level=25 hp=103 enemies=77
-finale: the Manreaper takes Brother Luca
-LEVEL UP -> level 26, choices: Gauntlet | Liquid Green Stuff | D6 Dice | 
-choice applied: D6 Dice (weapons=4 hp=89/171 might=1.44)
-milestone t=180s kills=612 level=26 hp=168 enemies=125
-finale 1: phase 6 at 180s (level 26, 4 weapons, 2 followers, kills 612)
-Brother Luca follows with Boltgun
-FIN phase 6 after 199 s
-item weapon: Frag Grenade
-objective complete: WS_40K_Survive_Small
-objective complete: WS_40K_TakeDamage
-objective complete: WS_40K_DealDamage
-objective complete: WS_40K_HaveFollowers_Small
-objective complete: WS_40K_ReachWeaponLevel_Boltgun
-objective complete: WS_40K_ReachLevel
-objective complete: WS_40K_Collect_MunitorumDataslate
-finale: the Manreaper takes Brother Luca
-Brother Luca follows with Boltgun
-Brother Luca follows with Boltgun
-milestone t=210s kills=736 level=26 hp=148 enemies=156
-Brother Luca follows with Boltgun
-finale: the Manreaper takes Trooper Kozlowski
-boss slain (Mortarion) kills=764 time=218s
-finale 1: the boss has fallen at 218s
-LEVEL UP -> level 27, choices: Gauntlet | Bugman's Tankard | D6 Dice | 
-choice applied: D6 Dice (weapons=4 hp=162/171 might=1.44)
-LEVEL UP -> level 28, choices: Liquid Green Stuff | White Dwarf | D6 Dice | 
-choice applied: D6 Dice (weapons=4 hp=162/171 might=1.44)
-finale: 152 gems and 140 coins lie about, 2379 coins earned (gold 1.00 x 1.00)
-LEVEL UP -> level 29, choices: Tape Measure | Glue | D6 Dice | 
-choice applied: D6 Dice (weapons=4 hp=162/171 might=1.44)
-relic found: Standard of the Emperor Ascendant
-objective complete: WS_40K_Defeat_Enemy_Mortarion
-finale: 149 gems and 134 coins lie about, 3129 coins earned (gold 1.00 x 1.00)
-LEVEL UP -> level 30, choices: Liquid Green Stuff | White Dwarf | D6 Dice | 
-choice applied: D6 Dice (weapons=4 hp=162/171 might=1.54)
-LEVEL UP -> level 31, choices: Bandolier | Tape Measure | D6 Dice | 
-choice applied: D6 Dice (weapons=4 hp=162/171 might=1.54)
-LEVEL UP -> level 32, choices: Glue | White Dwarf | D6 Dice | 
-choice applied: D6 Dice (weapons=4 hp=162/171 might=1.54)
-LEVEL UP -> level 33, choices: Liquid Green Stuff | Tape Measure | Glue | 
-choice applied: Liquid Green Stuff (weapons=4 hp=196/205 might=1.57)
-finale: 32 gems and 0 coins lie about, 19879 coins earned (gold 1.00 x 1.00)
-milestone t=240s kills=932 level=33 hp=196 enemies=0
-objective complete: WS_40K_ReachWeaponLevel_D6Dice
-objective complete: WS_Shared_Collect_Currency_InRun
-run end won=1 coins earned=20379 purse=20379 objectives=10
-VICTORY: finale 1 won at 243s, kills 932, level 33, coins 20379
-FINCHECK 1: WON after 269 s of play, victory=1 coins=20379 followers=0 enemies=0 (2291 ms)
-TOUR 1 fincheck state=10
-walls: stage 0, 64x64 cells, repeats 1, 83 shapes in 770 places, walkable 0 flyable 0 runs
-map mesh: stage 0 quads=7544 chunks=4x4 353 KB
-music: track app0:music_0.wav (stage 0)
-stage 0: Imperial Bastion (timelimit=1500s clock=1 pspd=1.35 espd=1.25 gold=1.3 hp=1 zoom=1.15 camscale=1.193 destr=0)
-reset hero=Malum Caedo weapon=Chainsword lv=1 player_level=1 hp=120 speed=111 magnet=30 pos=908,1050 open=1 roam=0
-hero death atlas hero=0 app0:hdeath0.lzt load=0
-map objects: 15 of 28
-milestone t=212s kills=148 level=9 hp=354 enemies=0
-8 guards at map object 12
-milestone t=212s kills=148 level=9 hp=354 enemies=8
-milestone t=212s kills=148 level=9 hp=354 enemies=8
-milestone t=212s kills=148 level=9 hp=354 enemies=8
-milestone t=212s kills=148 level=9 hp=354 enemies=8
-milestone t=212s kills=148 level=9 hp=354 enemies=8
-milestone t=212s kills=148 level=9 hp=354 enemies=8
-SFX app0:sfx_hurt.wav0 at 212.70
-SFX app0:sfx_hit.wav0 at 213.70
-SFX app0:sfx_hit.wav0 at 214.37
-BULLET 0 OK: Wounds 320, hurt 22 after 42 frames, 0 bad
-SFX app0:sfx_hurt.wav0 at 215.12
-SFX app0:sfx_hit.wav0 at 216.12
-SFX app0:sfx_hit.wav0 at 216.78
-BULLET 1 OK: Wounds 4, hurt 22 after 45 frames, 0 bad
-SFX app0:sfx_hurt.wav0 at 217.50
-SFX app0:sfx_hit.wav0 at 218.50
-SFX app0:sfx_hit.wav0 at 219.16
-BULLET 2 OK: Wounds 400, hurt 7 after 43 frames, 0 bad
-SFX app0:sfx_warning.wav0 at 219.16
-SFX app0:sfx_missile.wav0 at 219.16
-SFX app0:sfx_missileboom.wav0 at 221.18
-SFX app0:sfx_warning.wav0 at 230.16
-SFX app0:sfx_missile.wav0 at 230.16
-SFX app0:sfx_hit.wav0 at 230.16
-SFX app0:sfx_missileboom.wav0 at 232.18
-BULLET 3 OK: lands and bursts
-SFX app0:sfx_hurt.wav0 at 232.78
-SFX app0:sfx_hit.wav0 at 233.78
-SFX app0:sfx_hit.wav0 at 234.44
-BULLET 4 OK: Wounds 200, hurt 12 after 36 frames, 0 bad
-SFX app0:sfx_hurt.wav0 at 235.13
-SFX app0:sfx_hit.wav0 at 236.13
-SFX app0:sfx_hit.wav0 at 236.79
-BULLET 5 OK: Wounds 21600, hurt 1 after 41 frames, 0 bad
-SFX app0:sfx_hurt.wav0 at 237.51
-SFX app0:sfx_hit.wav0 at 238.51
-SFX app0:sfx_hit.wav0 at 239.18
-BULLET 6 OK: Wounds 720, hurt 15 after 43 frames, 0 bad
-SFX app0:sfx_hurt.wav0 at 239.73
-milestone t=240s kills=148 level=9 hp=347 enemies=0
-SFX app0:sfx_hit.wav0 at 240.73
-SFX app0:sfx_hit.wav0 at 241.39
-BULLET 7 OK: Wounds 180, hurt 7 after 33 frames, 0 bad
-SFX app0:sfx_hurt.wav0 at 242.01
-SFX app0:sfx_hit.wav0 at 243.01
-SFX app0:sfx_hit.wav0 at 243.68
-BULLET 8 OK: Wounds 720, hurt 7 after 37 frames, 0 bad
-SFX app0:sfx_warning.wav0 at 243.68
-SFX app0:sfx_globethrow.wav0 at 243.68
-SFX app0:sfx_globewarn.wav0 at 245.19
-SFX app0:sfx_globehit.wav0 at 245.69
-SFX app0:sfx_warning.wav0 at 254.67
-SFX app0:sfx_globethrow.wav0 at 254.67
-SFX app0:sfx_hit.wav0 at 254.67
-SFX app0:sfx_globewarn.wav0 at 256.19
-SFX app0:sfx_globehit.wav0 at 256.69
-BULLET 9 OK: lands and bursts
-SFX app0:sfx_hurt.wav0 at 257.22
-SFX app0:sfx_hit.wav0 at 258.22
-SFX app0:sfx_hit.wav0 at 258.89
-BULLET 10 OK: Wounds 359999648, hurt 32 after 32 frames, 0 bad
-SFX app0:sfx_hurt.wav0 at 259.64
-SFX app0:sfx_hit.wav0 at 260.64
-SFX app0:sfx_hit.wav0 at 261.30
-BULLET 11 OK: Wounds 4, hurt 22 after 45 frames, 0 bad
-SFX app0:sfx_hurt.wav0 at 261.94
-SFX app0:sfx_rokkitboom.wav0 at 261.94
-SFX app0:sfx_hit.wav0 at 262.94
-SFX app0:sfx_hit.wav0 at 263.60
-SFX app0:sfx_rokkitboom.wav0 at 263.60
-BULLET 12 OK: Wounds 4, hurt 1 after 38 frames, 0 bad
-SFX app0:sfx_warning.wav0 at 263.60
-SFX app0:sfx_hurt.wav0 at 263.69
-SFX app0:sfx_warning.wav0 at 264.69
-SFX app0:sfx_hit.wav0 at 264.69
-SFX app0:sfx_hit.wav0 at 265.35
-SFX app0:sfx_enemyboom.wav0 at 265.35
-BULLET 13 OK: Wounds 4, hurt 7 after 5 frames, 0 bad
-boss Termagant (at 60s) spawned at time=265s hp=800 speed=40 chest=1
-boss Termagant (at 180s) spawned at time=265s hp=800 speed=40 chest=0
-boss Leaper (at 240s) spawned at time=265s hp=1600 speed=29 chest=0
-TOUR 2 bulletcheck state=11
-SIMHASH 5208f575 rng=a80bbcb0 kills=148
-TEXMEM count=28 failed=0 cdram_kb=88064 main_kb=166912; with buffers: video 96256 KB now, 110592 at most, of 114688, refused 4 times; main 175336 KB at most; heap 40985 of 49152 KB
-exit clean frames=179 draw_calls=14 tris=5840 vertex_kb=5/1024
+map objects: 21 of 23
+ready state=6 xp_next=50
+TOUR 0 shop state=6
+walls: stage 6, 64x64 cells, repeats 1, 43 shapes in 371 places, walkable 0 flyable 0 runs
+stage 6: The Great Parch (timelimit=1500s clock=1 pspd=1.1 espd=1.1 gold=1 hp=1 zoom=1.15 camscale=1.193 destr=3)
+reset hero=Neave Blacktalon weapon=Tempest Axes lv=1 player_level=1 hp=112 speed=117 magnet=40 pos=1285,1468 open=1 roam=0
+hero death atlas hero=22 app0:hdeath22.lzt load=0
+map objects: 21 of 23
+arcana: II - The Twin-Tailed Comet
+arcana: XIV - The Necroquake
+TOUR 1 arcana state=11
+SIMHASH 737075b8 rng=c0ffee11 kills=148
+TEXMEM count=23 failed=0 cdram_kb=79872 main_kb=168448; with buffers: video 88064 KB now, 110592 at most, of 114688, refused 2 times; main 175336 KB at most; heap 40983 of 49152 KB
+exit clean frames=119 draw_calls=26 tris=4488 vertex_kb=27/1024

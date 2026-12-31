@@ -219,6 +219,26 @@ static void dev_herocheck(void) { // every hero of this universe: what each even
 static void dev_step(void) { // one step of play, whatever page is up
   if (state == ST_PLAY && !panel) update_play(1.0f / 60.0f); else if (state == ST_PLAY) panel_update(1.0f / 60.0f, 0); else if (state == ST_LEVELUP) update_levelup(1.0f / 60.0f);
 }
+// "late<hero>_<seconds>": the end of a run for the pictures: that hero of the universe at level 70 with six evolved weapons, everything at its
+// highest level and two rescued heroes, 80% into the mission, played for so many seconds.
+static void dev_late(const char *n) {
+  int h = 0, sec = 10, film = film_mode, at = autotest; sscanf(n + 4, "%d_%d", &h, &sec);
+  hero_sel = h; reset_game(0); panel = PANEL_NONE; arc_want = 0; film_mode = 0; autotest = 1;
+  P.w_count = P.pas_n = 0; memset(P.pas_lvl, 0, sizeof(P.pas_lvl));
+  for (int k = 0; k < WEP_COUNT && P.w_count < 6; k++) { // starting at another weapon for every hero
+    int w = (k + h * 7) % WEP_COUNT, e = WEP_META[w].evo_into;
+    if (!WEP_META[w].pc || e < 0 || !WEP_META[e].evo || !in_silo(WEP_META[w].silos, silo_sel) || weapon_owned(w) >= 0 || weapon_owned(e) >= 0 || !weapon_give(w)) continue;
+    P.w_id[P.w_count - 1] = e; P.w_lvl[P.w_count - 1] = WEAPON_DEFS[e].max_level;
+  }
+  for (int p = 0, k = 0; p < PAS_COUNT && k < 6; p++) if (in_silo(PASSIVE_DEFS[p].silos, silo_sel) && passive_give(p)) { for (int i = 0; i < 9; i++) passive_give(p); k++; }
+  for (int i = 0; i < 2; i++) dev_rescue(i);
+  for (int k = 0; k < 12; k++) followers_level();
+  P.level = 70; P.xp = 0; P.xp_next = 1000000000; elapsed = 0.8f * (float)cur_timelimit; kills = 9000; heroes_level(); recompute_stats(); P.hp = P.maxhp;
+  for (int f = 0; f < sec * 60; f++) { dev_step(); P.hp = fmaxf(P.hp, P.maxhp * 0.7f); }
+  int alive = 0; for (int i = 0; i < MAX_ENEMIES; i++) alive += enemies[i].alive != 0;
+  log_line("LATE %s: weapons %d kills %d enemies %d damage %ld state %d panel %d", HERO_DEFS[h].name, P.w_count, kills, alive, (long)run_counts.damage, state, panel);
+  film_mode = film; autotest = at; state = ST_PLAY; panel = PANEL_NONE; note_n = 0;
+}
 // "fin<phase>_<seconds>": a last battle that far on. "fincheck": all of it, played by the machine with a strong hero.
 static void dev_finale(const char *n) {
   int at = autotest, film = film_mode, last = strcmp(n, "finlast") == 0, ph = last ? FIN_FIGHT + 1 : n[3] - '0', /* finlast: the hero falls for good */ sec = strlen(n) > 5 ? atoi(n + 5) : 0, all = strcmp(n, "fincheck") == 0;
@@ -611,6 +631,7 @@ static void dev_screen(void) {
   { float off = IS("lines") ? 0.6f : IS("linesb") ? -0.6f : 0; if (off != map_uv_off) { map_uv_off = off; map_mesh.stage = -1; map_mesh_build(cur_stage_idx, coll_open); } }
   if (IS("wallcheck")) dev_wallcheck();
   if (strncmp(n, "fin", 3) == 0) dev_finale(n);
+  if (strncmp(n, "late", 4) == 0) dev_late(n);
   if (strncmp(n, "waaagh", 6) == 0) dev_waaagh(n);
   if (strncmp(n, "bullet", 6) == 0) dev_bullets(n);
   if (strncmp(n, "skill", 5) == 0) dev_skills(n);

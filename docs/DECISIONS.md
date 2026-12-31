@@ -28,6 +28,7 @@ Each entry: what was decided, why, and what follows from it. Dates are December 
 | 21 | 30 | Leave out Condemnor, Narthecium, Battle Horn, Heartseeker, Greyfax, Kyrae and others | They belong to content whose list is empty in PC 2.1.6, so the game never loads it |
 | 22 | 30 | No coins for an evolution | The PC has no such rule |
 | 23 | 30 | Repository: private; see [REPOSITORY.md](REPOSITORY.md) for what is in it | Asked for as private by Bruno; it holds art and sound that belong to others |
+| 24 | 30 | The game starts only with `global-metadata.dat` from the player's own PC or Android copy (Bruno) | Judged by names inside the file, so that updates do not shut out owners; the demo is refused. It shows that somebody has the files, not that they paid, and it can be removed from the program. The .vpk still contains the original's art and sound, so the check gives no right to pass it on |
 
 ## Decisions that were taken back
 

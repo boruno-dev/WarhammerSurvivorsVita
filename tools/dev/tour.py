@@ -20,6 +20,7 @@ def one(emu,jobs):
     if not (os.path.exists(stamp) and open(stamp).read()==tag):
         shutil.rmtree(app,ignore_errors=True); os.makedirs(app); zipfile.ZipFile(vpk).extractall(app); open(stamp,'w').write(tag)
     shutil.rmtree(data,ignore_errors=True); os.makedirs(data)
+    shutil.copy('C:/Users/LocalUser/Downloads/Warhammer.Survivors.v2.1.6/WarhammerSurvivors_Data/il2cpp_data/Metadata/global-metadata.dat',data) # src/owner.h asks for it
     open(os.path.join(data,'tour'),'w').write('\n'.join('%s %d %d %d %s'%j[:5] for j in jobs))
     open(os.path.join(data,'dev'),'w').close() # the test files count only with this one
     if save: shutil.copy(save,os.path.join(data,'save.txt'))

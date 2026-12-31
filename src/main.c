@@ -2255,6 +2255,7 @@ static void sfx_fini(void) {
 
 // (framebuffer/rendertarget screenshot helpers removed in the gfx.c pivot)
 
+#include "owner.h"
 #include "dev_film.h"
 #include "dev_screens.h"
 // ---------------------------------------------------------------- performance log + stress hooks
@@ -2451,6 +2452,7 @@ int main(void) {
     sceKernelExitProcess(1);
     return 1;
   }
+  if (!own_gate()) { log_line("exit clean: no copy of the game"); sceKernelExitProcess(0); return 0; }
   for (int i = 1; i < ATLAS_PAGE_COUNT; i++) {
     gfx_begin(0);
     draw_loading();

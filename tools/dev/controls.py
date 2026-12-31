@@ -7,6 +7,7 @@ vpk=sys.argv[2] if len(sys.argv)>2 else P+'dev.vpk'
 E=S+'/v3k_2'; fs=E+'/fs'; app=fs+'/ux0/app/WSUR00001'; data=fs+'/ux0/data/WSURV'
 shutil.rmtree(app,ignore_errors=True); os.makedirs(app); zipfile.ZipFile(vpk).extractall(app); open(E+'/installed.txt','w').write('%s %d'%(os.path.abspath(vpk),os.stat(vpk).st_mtime_ns))
 shutil.rmtree(data,ignore_errors=True); os.makedirs(data); open(data+'/autotest','w').close()
+shutil.copy('C:/Users/LocalUser/Downloads/Warhammer.Survivors.v2.1.6/WarhammerSurvivors_Data/il2cpp_data/Metadata/global-metadata.dat',data) # src/owner.h asks for it
 U=ctypes.windll.user32; VK={'X':0x58,'C':0x43,'V':0x56,'Z':0x5A,'START':0x0D,'UP':0x26,'DOWN':0x28,'LEFT':0x25,'RIGHT':0x27,'W':0x57,'A':0x41,'S':0x53,'D':0x44,'Q':0x51,'E':0x45}
 p=subprocess.Popen([E+'/Vita3K.exe','--frontend','sdl','-r','WSUR00001'],cwd=E,stdout=open(S+'/ctl.txt','w'),stderr=subprocess.STDOUT)
 def wins():

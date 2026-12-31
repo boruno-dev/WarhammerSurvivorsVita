@@ -7,6 +7,7 @@ stamp=os.path.join(E,"installed.txt"); tag="%s %d"%(os.path.abspath(vpk),os.stat
 if not (os.path.exists(stamp) and open(stamp).read()==tag):
     shutil.rmtree(app,ignore_errors=True); os.makedirs(app); zipfile.ZipFile(vpk).extractall(app); open(stamp,"w").write(tag)
 shutil.rmtree(data,ignore_errors=True); os.makedirs(data)
+shutil.copy('C:/Users/LocalUser/Downloads/Warhammer.Survivors.v2.1.6/WarhammerSurvivors_Data/il2cpp_data/Metadata/global-metadata.dat',data) # src/owner.h asks for it
 for f in flags: n,_,v=f.partition("="); open(os.path.join(data,n),"w").write(v)
 if os.environ.get("SAVE"): shutil.copy(os.environ["SAVE"],os.path.join(data,"save.txt"))
 cfgp=os.path.join(E,"config.yml"); c=open(cfgp,encoding="utf8").read()
