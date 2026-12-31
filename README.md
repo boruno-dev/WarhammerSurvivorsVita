@@ -103,7 +103,7 @@ step 3 also works without re-ripping.
 - `assets/real_*.raw` — source images (RGBA). `tools/pack_textures.c` trims and
   packs them into `assets/packed/*.lzt`, which is what the `.vpk` contains;
   `tools/build.sh` runs it whenever an image or `textures.h` changes
-- `assets/blade.raw`, `assets/icon0.png` — procedural orbit-blade + 8-bit icon
+- `assets/blade.raw`, `assets/icon0.png`, `assets/livearea/` — procedural orbit-blade; bubble icon and page from the PC art (`tools/make_bubble.py`)
   (`tools/make_assets.py`)
 - `assets/sfx_*.wav` — real clips (`tools/extract_sfx.py`)
 - `tools/` — asset pipelines, `build.sh` (WSL/VitaSDK), `dev/` (checks and pictures),

@@ -50,6 +50,9 @@ foreach(f ${VPK_ASSET_FILES})
   list(APPEND VPK_FILE_ARGS FILE ${f} ${fn})
 endforeach()
 list(APPEND VPK_FILE_ARGS FILE ${CMAKE_CURRENT_SOURCE_DIR}/assets/icon0.png sce_sys/icon0.png)
+foreach(f bg.png startup.png template.xml)
+  list(APPEND VPK_FILE_ARGS FILE ${CMAKE_CURRENT_SOURCE_DIR}/assets/livearea/${f} sce_sys/livearea/contents/${f})
+endforeach()
 vita_create_vpk(${PROJECT_NAME}.vpk ${VITA_TITLEID} eboot.bin
   VERSION ${VITA_VERSION}
   NAME ${VITA_APP_NAME}

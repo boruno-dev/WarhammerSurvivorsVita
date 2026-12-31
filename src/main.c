@@ -260,6 +260,7 @@ typedef struct { // playing death animation
 static Corpse corpses[48];
 static void draw_sprite_dir(Tex *t, float sx, float sy, float scale_x, float scale_y, float cs, float sn, unsigned int tint);
 static int film_mode = 0; // see dev_film.h
+static int demo_on = 0; static volatile int demo_due = 0, demo_samples = 0; // see dev_demo.h: samples of sound wanted and written
 static void film_input(float *x, float *y);
 static int player_dying = 0; // hero death animation playing (source deathAnim)
 static float player_death_timer = 0.0f;
@@ -2126,7 +2127,9 @@ static int sfx_thread_main(SceSize args, void *argp) {
   int32_t *mix = (int32_t *)malloc(SFX_GRAIN * 2 * sizeof(int32_t));
   int music_a[2] = {0}, music_b[2] = {0};
   if (!buf || !mix) return -1;
+  SceUID rec = -1;
   while (!sfx_stop) {
+    if (demo_on && demo_samples + SFX_GRAIN > demo_due) { sceKernelDelayThread(200); continue; } // no further than the pictures
     memset(mix, 0, SFX_GRAIN * 2 * sizeof(int32_t));
     for (int v = 0; v < SFX_VOICES; v++) {
       SfxVoice *o = &sfx_voices[v];
@@ -2163,8 +2166,10 @@ static int sfx_thread_main(SceSize args, void *argp) {
       music_pos = pos;
     }
     for (int i = 0; i < SFX_GRAIN * 2; i++) buf[i] = (int16_t)(mix[i] > 32767 ? 32767 : mix[i] < -32768 ? -32768 : mix[i]);
+    if (demo_on) { if (rec < 0) rec = sceIoOpen(DATA_DIR "/a.pcm", SCE_O_WRONLY | SCE_O_CREAT | SCE_O_TRUNC, 0777); sceIoWrite(rec, buf, SFX_GRAIN * 4); demo_samples += SFX_GRAIN; continue; }
     if (sceAudioOutOutput(sfx_port, buf) < 0) break;
   }
+  if (rec >= 0) sceIoClose(rec);
   free(buf);
   free(mix);
   return 0;
@@ -2258,6 +2263,7 @@ static void sfx_fini(void) {
 #include "owner.h"
 #include "dev_film.h"
 #include "dev_screens.h"
+#include "dev_demo.h"
 // ---------------------------------------------------------------- performance log + stress hooks
 // Dev hooks (files in ux0:data/WSURV/):
 //   perf    record per-frame CPU times and draw counts, written at exit to
@@ -2429,6 +2435,7 @@ int main(void) {
     film_load();
   }
   dev_screens_load();
+  demo_load();
   }
 
   if (gfx_init() < 0) {
@@ -2480,6 +2487,7 @@ int main(void) {
   if (silo_sel == SILO_AOS && hero_filtered_n) hero_sel = hero_filtered[0];
   reset_game(autotest ? 0 : 1);
   if (tour_n) tour_next();
+  if (demo_on) demo_start();
   log_line("ready state=%d xp_next=%d", state, P.xp_next);
 
   if (film_mode) film_next();
@@ -2490,7 +2498,7 @@ int main(void) {
   while (1) {
     uint64_t now = sceKernelGetProcessTimeWide();
     float dt;
-    if (autotest || hold_mode || film_mode || tour_n) {
+    if (autotest || hold_mode || film_mode || tour_n || demo_on) {
       dt = 1.0f / 60.0f; // deterministic simulated time
     } else {
       dt = frame_dt(now - last);
@@ -2500,6 +2508,7 @@ int main(void) {
     pad_old = pad;
     pad_read();
     if (tour_n) tour_keys();
+    if (demo_on) demo_pad();
     unsigned int edge = buttons_pressed();
     nav_update(dt, state * 100 + (state == ST_PLAY ? panel : 0),
                popup || (state == ST_PLAY ? panel == PANEL_CHEST || (panel != PANEL_NONE && !armoury_open()) : state != ST_SHOP && state != ST_OPTIONS && state != ST_PAUSE && !(state == ST_LEVELUP && armoury_open())));
@@ -2535,6 +2544,7 @@ int main(void) {
       update_menus(dt);
     }
     if (app_quit) break;
+    if (demo_on && demo_skip()) { frame_no++; continue; }
 
     uint64_t t_draw = sceKernelGetProcessTimeWide();
     gfx_begin(RGBA8(22, 20, 20, 255));
@@ -2552,6 +2562,7 @@ int main(void) {
       save_screenshot_gfx(DATA_DIR "/shot.ppm");
     }
     gfx_present();
+    if (demo_on) { demo_frame(); if (app_quit) break; }
     if (film_mode) { film_frame(); if (app_quit) break; }
     if (tour_n) { tour_frame(); if (app_quit) break; }
     if (hold_mode && !held && frame_no >= (hold_frame ? hold_frame : autotest ? autotest_shot_frame : 90)) {
